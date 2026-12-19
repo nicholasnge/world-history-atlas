@@ -659,7 +659,7 @@ let hits = [], hi = 0;
 $('search').addEventListener('input', ev => {
   const q = ev.target.value.trim().toLowerCase();
   if (q.length < 2) { $('results').classList.remove('on'); return; }
-  const all = [...P, ...PP, ...E, ...Object.values(L).flat()];
+  const all = [...P, ...PP, ...E, ...Object.entries(L).filter(([k]) => k !== 'modern').flatMap(([, v]) => v)];
   hits = all.filter(o => nameOf(o).toLowerCase().includes(q))
     .sort((a, b) => nameOf(b).toLowerCase().startsWith(q) - nameOf(a).toLowerCase().startsWith(q) || (a.tier ?? 1) - (b.tier ?? 1)).slice(0, 14);
   hi = 0; showHits();
