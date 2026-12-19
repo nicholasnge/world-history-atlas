@@ -1,0 +1,11073 @@
+[
+{
+"name": "Aachen",
+"lon": 6.08,
+"lat": 50.78,
+"kind": "city"
+},
+{
+"name": "Abkhazia",
+"lon": 41.0,
+"lat": 43.0,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Aberdeen",
+"lon": -2.1,
+"lat": 57.15,
+"kind": "city"
+},
+{
+"name": "Aceh",
+"lon": 95.3,
+"lat": 4.7,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Achaea",
+"lon": 22.0,
+"lat": 38.1,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Acoma",
+"lon": -107.58,
+"lat": 34.9,
+"kind": "site"
+},
+{
+"name": "Acre",
+"lon": 35.07,
+"lat": 32.92,
+"kind": "city"
+},
+{
+"name": "Addis Ababa",
+"lon": 38.75,
+"lat": 9.03,
+"kind": "city"
+},
+{
+"name": "Aden",
+"lon": 45.03,
+"lat": 12.8,
+"kind": "city"
+},
+{
+"name": "Adrianople",
+"aliases": [
+"Edirne"
+],
+"lon": 26.56,
+"lat": 41.68,
+"kind": "city"
+},
+{
+"name": "Adriatic",
+"lon": 15.5,
+"lat": 43.0,
+"kind": "sea",
+"r": 400
+},
+{
+"name": "Adulis",
+"lon": 39.66,
+"lat": 15.26,
+"kind": "site"
+},
+{
+"name": "Adwa",
+"lon": 38.9,
+"lat": 14.16,
+"kind": "city"
+},
+{
+"name": "Aegean",
+"lon": 25.0,
+"lat": 38.5,
+"kind": "sea",
+"r": 300
+},
+{
+"name": "Afghanistan",
+"lon": 66.0,
+"lat": 33.9,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Africa",
+"lon": 20.0,
+"lat": 5.0,
+"kind": "region",
+"r": 3500
+},
+{
+"name": "North Africa",
+"lon": 8.0,
+"lat": 31.0,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "West Africa",
+"lon": -5.0,
+"lat": 12.0,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "East Africa",
+"lon": 38.0,
+"lat": -3.0,
+"kind": "region",
+"r": 1200
+},
+{
+"name": "Central Africa",
+"lon": 20.0,
+"lat": 0.0,
+"kind": "region",
+"r": 1200
+},
+{
+"name": "South Africa",
+"lon": 25.0,
+"lat": -29.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Agadez",
+"lon": 7.99,
+"lat": 16.97,
+"kind": "city"
+},
+{
+"name": "Agincourt",
+"lon": 2.14,
+"lat": 50.46,
+"kind": "site"
+},
+{
+"name": "Agra",
+"lon": 78.01,
+"lat": 27.18,
+"kind": "city"
+},
+{
+"name": "Ahmadnagar",
+"lon": 74.74,
+"lat": 19.09,
+"kind": "city"
+},
+{
+"name": "Aihole",
+"lon": 75.88,
+"lat": 16.02,
+"kind": "site"
+},
+{
+"name": "Ajanta",
+"lon": 75.7,
+"lat": 20.55,
+"kind": "site"
+},
+{
+"name": "Ajmer",
+"lon": 74.64,
+"lat": 26.45,
+"kind": "city"
+},
+{
+"name": "Ajnadayn",
+"lon": 34.95,
+"lat": 31.7,
+"kind": "site"
+},
+{
+"name": "Ak-Saray",
+"lon": 66.83,
+"lat": 39.06,
+"kind": "site"
+},
+{
+"name": "Aksaray",
+"lon": 34.03,
+"lat": 38.37,
+"kind": "city"
+},
+{
+"name": "Akkad",
+"lon": 44.1,
+"lat": 33.1,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Aksum",
+"lon": 38.72,
+"lat": 14.13,
+"kind": "city"
+},
+{
+"name": "Al-Andalus",
+"aliases": [
+"al-Andalus",
+"Andalus"
+],
+"lon": -4.5,
+"lat": 37.5,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Qarawiyyin",
+"aliases": [
+"Al-Qarawiyyin"
+],
+"lon": -4.973,
+"lat": 34.065,
+"kind": "site"
+},
+{
+"name": "Alabama",
+"lon": -86.8,
+"lat": 32.8,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Alamut",
+"lon": 50.59,
+"lat": 36.44,
+"kind": "site"
+},
+{
+"name": "Alanya",
+"lon": 32.0,
+"lat": 36.54,
+"kind": "city"
+},
+{
+"name": "Alarcos",
+"lon": -3.97,
+"lat": 38.95,
+"kind": "site"
+},
+{
+"name": "Alaska",
+"lon": -150.0,
+"lat": 64.0,
+"kind": "region",
+"r": 1000
+},
+{
+"name": "Alba",
+"lon": -4.0,
+"lat": 56.8,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Albania",
+"lon": 20.0,
+"lat": 41.2,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Albany",
+"lon": -73.76,
+"lat": 42.65,
+"kind": "city"
+},
+{
+"name": "Alcacer Quibir",
+"lon": -5.9,
+"lat": 35.01,
+"kind": "site"
+},
+{
+"name": "Aleppo",
+"lon": 37.16,
+"lat": 36.2,
+"kind": "city"
+},
+{
+"name": "Alexandria",
+"lon": 29.92,
+"lat": 31.2,
+"kind": "city"
+},
+{
+"name": "Algarve",
+"lon": -8.2,
+"lat": 37.1,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Algeria",
+"lon": 2.6,
+"lat": 28.0,
+"kind": "country",
+"r": 900
+},
+{
+"name": "Alhambra",
+"lon": -3.588,
+"lat": 37.176,
+"kind": "site"
+},
+{
+"name": "Generalife",
+"lon": -3.582,
+"lat": 37.177,
+"kind": "site"
+},
+{
+"name": "Aljubarrota",
+"lon": -8.92,
+"lat": 39.57,
+"kind": "site"
+},
+{
+"name": "Allahabad",
+"aliases": [
+"Prayag",
+"Prayaga"
+],
+"lon": 81.85,
+"lat": 25.44,
+"kind": "city"
+},
+{
+"name": "Almaliq",
+"lon": 80.85,
+"lat": 43.95,
+"kind": "city"
+},
+{
+"name": "Almeria",
+"lon": -2.46,
+"lat": 36.84,
+"kind": "city"
+},
+{
+"name": "Alps",
+"aliases": [
+"Julian Alps"
+],
+"lon": 10.0,
+"lat": 46.4,
+"kind": "mountain",
+"r": 500
+},
+{
+"name": "Alpujarras",
+"lon": -3.25,
+"lat": 36.95,
+"kind": "region",
+"r": 40
+},
+{
+"name": "Alsace",
+"lon": 7.5,
+"lat": 48.3,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Altai",
+"lon": 88.0,
+"lat": 49.0,
+"kind": "mountain",
+"r": 600
+},
+{
+"name": "Amazon",
+"lon": -60.0,
+"lat": -3.5,
+"kind": "river",
+"r": 2000
+},
+{
+"name": "Amazonia",
+"lon": -62.0,
+"lat": -5.0,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "Amboise",
+"lon": 0.98,
+"lat": 47.41,
+"kind": "city"
+},
+{
+"name": "Amhara",
+"lon": 38.0,
+"lat": 11.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Amida",
+"aliases": [
+"Diyarbakır"
+],
+"lon": 40.22,
+"lat": 37.91,
+"kind": "city"
+},
+{
+"name": "Amiens",
+"lon": 2.3,
+"lat": 49.89,
+"kind": "city"
+},
+{
+"name": "Anagni",
+"lon": 13.16,
+"lat": 41.74,
+"kind": "city"
+},
+{
+"name": "Anakena",
+"lon": -109.32,
+"lat": -27.07,
+"kind": "site"
+},
+{
+"name": "Anatolia",
+"aliases": [
+"Anatolian plateau"
+],
+"lon": 32.5,
+"lat": 39.0,
+"kind": "region",
+"r": 450
+},
+{
+"name": "Andalusia",
+"lon": -4.5,
+"lat": 37.4,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Andes",
+"aliases": [
+"Colombian Andes"
+],
+"lon": -70.0,
+"lat": -15.0,
+"kind": "mountain",
+"r": 2500
+},
+{
+"name": "Andhra",
+"lon": 79.5,
+"lat": 16.5,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Angkor",
+"aliases": [
+"Yasodharapura"
+],
+"lon": 103.87,
+"lat": 13.41,
+"kind": "site"
+},
+{
+"name": "Angkor Wat",
+"lon": 103.867,
+"lat": 13.412,
+"kind": "site"
+},
+{
+"name": "Angkor Thom",
+"lon": 103.858,
+"lat": 13.444,
+"kind": "site"
+},
+{
+"name": "Bayon",
+"lon": 103.859,
+"lat": 13.441,
+"kind": "site"
+},
+{
+"name": "Phnom Bakheng",
+"aliases": [
+"Bakheng"
+],
+"lon": 103.856,
+"lat": 13.424,
+"kind": "site"
+},
+{
+"name": "Bakong",
+"lon": 103.97,
+"lat": 13.34,
+"kind": "site"
+},
+{
+"name": "Banteay Srei",
+"lon": 103.96,
+"lat": 13.6,
+"kind": "site"
+},
+{
+"name": "Koh Ker",
+"lon": 104.54,
+"lat": 13.78,
+"kind": "site"
+},
+{
+"name": "Phnom Kulen",
+"aliases": [
+"Mount Kulen"
+],
+"lon": 104.1,
+"lat": 13.57,
+"kind": "mountain"
+},
+{
+"name": "West Baray",
+"lon": 103.84,
+"lat": 13.44,
+"kind": "site"
+},
+{
+"name": "East Anglia",
+"lon": 1.0,
+"lat": 52.5,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Angola",
+"lon": 17.9,
+"lat": -11.2,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Anhui",
+"lon": 117.2,
+"lat": 31.8,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Anjou",
+"lon": -0.55,
+"lat": 47.47,
+"kind": "region",
+"r": 70
+},
+{
+"name": "Ankara",
+"lon": 32.85,
+"lat": 39.93,
+"kind": "city"
+},
+{
+"name": "Antequera",
+"lon": -4.56,
+"lat": 37.02,
+"kind": "city"
+},
+{
+"name": "Anti-Atlas",
+"lon": -8.5,
+"lat": 30.0,
+"kind": "mountain",
+"r": 250
+},
+{
+"name": "Middle Atlas",
+"lon": -5.0,
+"lat": 33.0,
+"kind": "mountain",
+"r": 200
+},
+{
+"name": "Atlas",
+"aliases": [
+"Atlas Mountains"
+],
+"lon": -5.0,
+"lat": 32.0,
+"kind": "mountain",
+"r": 700
+},
+{
+"name": "Antilles",
+"lon": -70.0,
+"lat": 19.0,
+"kind": "island",
+"r": 900
+},
+{
+"name": "Antioch",
+"lon": 36.16,
+"lat": 36.2,
+"kind": "city"
+},
+{
+"name": "Anuradhapura",
+"lon": 80.4,
+"lat": 8.31,
+"kind": "city"
+},
+{
+"name": "New Zealand",
+"aliases": [
+"Aotearoa"
+],
+"lon": 174.0,
+"lat": -41.0,
+"kind": "country",
+"r": 800
+},
+{
+"name": "North Island",
+"lon": 175.5,
+"lat": -38.5,
+"kind": "island",
+"r": 400
+},
+{
+"name": "South Island",
+"lon": 170.5,
+"lat": -43.5,
+"kind": "island",
+"r": 450
+},
+{
+"name": "Golden Bay",
+"lon": 172.8,
+"lat": -40.7,
+"kind": "sea"
+},
+{
+"name": "Wairau Bar",
+"lon": 174.07,
+"lat": -41.5,
+"kind": "site"
+},
+{
+"name": "Appalachians",
+"lon": -80.0,
+"lat": 38.0,
+"kind": "mountain",
+"r": 1000
+},
+{
+"name": "Aquileia",
+"lon": 13.37,
+"lat": 45.77,
+"kind": "city"
+},
+{
+"name": "Aquitaine",
+"lon": 0.0,
+"lat": 44.8,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Arabia",
+"lon": 45.0,
+"lat": 23.0,
+"kind": "region",
+"r": 1200
+},
+{
+"name": "Arabian Sea",
+"lon": 65.0,
+"lat": 15.0,
+"kind": "sea",
+"r": 1000
+},
+{
+"name": "Arachosia",
+"lon": 65.7,
+"lat": 31.6,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Aragon",
+"lon": -0.9,
+"lat": 41.6,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Aral Sea",
+"aliases": [
+"Aral"
+],
+"lon": 59.5,
+"lat": 45.0,
+"kind": "sea",
+"r": 200
+},
+{
+"name": "Arbroath",
+"lon": -2.58,
+"lat": 56.56,
+"kind": "city"
+},
+{
+"name": "Arctic",
+"lon": 0.0,
+"lat": 80.0,
+"kind": "region",
+"r": 2000
+},
+{
+"name": "Ardabil",
+"lon": 48.29,
+"lat": 38.25,
+"kind": "city"
+},
+{
+"name": "Argentina",
+"lon": -64.0,
+"lat": -34.0,
+"kind": "country",
+"r": 1400
+},
+{
+"name": "Argyll",
+"lon": -5.3,
+"lat": 56.3,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Arizona",
+"lon": -111.7,
+"lat": 34.3,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Arjona",
+"lon": -4.06,
+"lat": 37.94,
+"kind": "city"
+},
+{
+"name": "Armenia",
+"lon": 44.5,
+"lat": 40.0,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Arsuf",
+"lon": 34.81,
+"lat": 32.2,
+"kind": "site"
+},
+{
+"name": "Arwad",
+"lon": 35.86,
+"lat": 34.86,
+"kind": "island"
+},
+{
+"name": "Asia",
+"lon": 90.0,
+"lat": 40.0,
+"kind": "region",
+"r": 4000
+},
+{
+"name": "Central Asia",
+"aliases": [
+"Inner Asia"
+],
+"lon": 66.0,
+"lat": 42.0,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "East Asia",
+"lon": 118.0,
+"lat": 35.0,
+"kind": "region",
+"r": 1800
+},
+{
+"name": "South Asia",
+"lon": 78.0,
+"lat": 22.0,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "Southeast Asia",
+"lon": 110.0,
+"lat": 8.0,
+"kind": "region",
+"r": 2000
+},
+{
+"name": "Assisi",
+"lon": 12.61,
+"lat": 43.07,
+"kind": "city"
+},
+{
+"name": "Assyria",
+"lon": 43.2,
+"lat": 36.4,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Astrakhan",
+"lon": 48.03,
+"lat": 46.35,
+"kind": "city"
+},
+{
+"name": "Asturias",
+"lon": -5.9,
+"lat": 43.3,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Asuka",
+"lon": 135.82,
+"lat": 34.47,
+"kind": "site"
+},
+{
+"name": "Aswan",
+"lon": 32.9,
+"lat": 24.09,
+"kind": "city"
+},
+{
+"name": "Atacama",
+"lon": -69.2,
+"lat": -23.8,
+"kind": "desert",
+"r": 400
+},
+{
+"name": "San Pedro de Atacama",
+"lon": -68.2,
+"lat": -22.91,
+"kind": "city"
+},
+{
+"name": "Atbara",
+"lon": 35.0,
+"lat": 15.5,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Athelney",
+"lon": -2.93,
+"lat": 51.06,
+"kind": "site"
+},
+{
+"name": "Athens",
+"lon": 23.73,
+"lat": 37.98,
+"kind": "city"
+},
+{
+"name": "Athlit",
+"lon": 34.94,
+"lat": 32.69,
+"kind": "site"
+},
+{
+"name": "Athos",
+"aliases": [
+"Mount Athos"
+],
+"lon": 24.33,
+"lat": 40.16,
+"kind": "mountain"
+},
+{
+"name": "Atil",
+"lon": 47.9,
+"lat": 46.4,
+"kind": "city"
+},
+{
+"name": "Atlantic",
+"aliases": [
+"North Atlantic",
+"South Atlantic"
+],
+"lon": -35.0,
+"lat": 30.0,
+"kind": "sea",
+"r": 3000
+},
+{
+"name": "Augsburg",
+"lon": 10.9,
+"lat": 48.37,
+"kind": "city"
+},
+{
+"name": "Austerlitz",
+"lon": 16.76,
+"lat": 49.15,
+"kind": "site"
+},
+{
+"name": "Australia",
+"lon": 134.0,
+"lat": -25.0,
+"kind": "country",
+"r": 2000
+},
+{
+"name": "Austrasia",
+"lon": 6.5,
+"lat": 49.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Austria",
+"lon": 14.5,
+"lat": 47.5,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Ava",
+"aliases": [
+"Inwa"
+],
+"lon": 95.98,
+"lat": 21.85,
+"kind": "city"
+},
+{
+"name": "Avignon",
+"lon": 4.81,
+"lat": 43.95,
+"kind": "city"
+},
+{
+"name": "Avila",
+"lon": -4.7,
+"lat": 40.66,
+"kind": "city"
+},
+{
+"name": "Awdaghust",
+"lon": -10.37,
+"lat": 17.43,
+"kind": "site"
+},
+{
+"name": "Ayacucho",
+"lon": -74.22,
+"lat": -13.16,
+"kind": "city"
+},
+{
+"name": "Ayodhya",
+"aliases": [
+"Saketa"
+],
+"lon": 82.2,
+"lat": 26.8,
+"kind": "city"
+},
+{
+"name": "Ayutthaya",
+"lon": 100.57,
+"lat": 14.36,
+"kind": "city"
+},
+{
+"name": "Wat Phra Si Sanphet",
+"lon": 100.558,
+"lat": 14.356,
+"kind": "site"
+},
+{
+"name": "Wat Chaiwatthanaram",
+"lon": 100.542,
+"lat": 14.343,
+"kind": "site"
+},
+{
+"name": "Azcapotzalco",
+"lon": -99.19,
+"lat": 19.49,
+"kind": "city"
+},
+{
+"name": "Azerbaijan",
+"lon": 47.5,
+"lat": 40.3,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Azores",
+"lon": -28.0,
+"lat": 38.5,
+"kind": "island",
+"r": 300
+},
+{
+"name": "Sea of Azov",
+"lon": 36.5,
+"lat": 46.0,
+"kind": "sea",
+"r": 150
+},
+{
+"name": "Aïr",
+"aliases": [
+"Aïr Mountains"
+],
+"lon": 8.5,
+"lat": 18.5,
+"kind": "mountain",
+"r": 200
+},
+{
+"name": "Baalbek",
+"lon": 36.2,
+"lat": 34.01,
+"kind": "city"
+},
+{
+"name": "Babylon",
+"lon": 44.42,
+"lat": 32.54,
+"kind": "city"
+},
+{
+"name": "Babylonia",
+"lon": 44.5,
+"lat": 32.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Bactria",
+"lon": 67.5,
+"lat": 36.7,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Badami",
+"aliases": [
+"Vatapi"
+],
+"lon": 75.68,
+"lat": 15.92,
+"kind": "city"
+},
+{
+"name": "Kunduz",
+"aliases": [
+"Badian"
+],
+"lon": 68.86,
+"lat": 36.73,
+"kind": "city"
+},
+{
+"name": "Badr",
+"lon": 38.78,
+"lat": 23.78,
+"kind": "site"
+},
+{
+"name": "Baekgang",
+"lon": 126.75,
+"lat": 36.0,
+"kind": "site"
+},
+{
+"name": "Baffin Island",
+"lon": -71.0,
+"lat": 68.0,
+"kind": "island",
+"r": 700
+},
+{
+"name": "Bagan",
+"aliases": [
+"Pagan"
+],
+"lon": 94.86,
+"lat": 21.17,
+"kind": "city"
+},
+{
+"name": "Baghdad",
+"lon": 44.36,
+"lat": 33.31,
+"kind": "city"
+},
+{
+"name": "Bago",
+"aliases": [
+"Pegu"
+],
+"lon": 96.48,
+"lat": 17.33,
+"kind": "city"
+},
+{
+"name": "Bahamas",
+"lon": -77.0,
+"lat": 24.5,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Bakhchysarai",
+"lon": 33.86,
+"lat": 44.75,
+"kind": "city"
+},
+{
+"name": "Balasagun",
+"lon": 75.2,
+"lat": 42.75,
+"kind": "city"
+},
+{
+"name": "Balaklava",
+"aliases": [
+"Cembalo"
+],
+"lon": 33.6,
+"lat": 44.5,
+"kind": "city"
+},
+{
+"name": "Balearic Islands",
+"aliases": [
+"Balearics"
+],
+"lon": 2.9,
+"lat": 39.6,
+"kind": "island",
+"r": 200
+},
+{
+"name": "Bali",
+"lon": 115.1,
+"lat": -8.4,
+"kind": "island",
+"r": 80
+},
+{
+"name": "Balkans",
+"lon": 22.0,
+"lat": 43.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Balkh",
+"lon": 66.9,
+"lat": 36.76,
+"kind": "city"
+},
+{
+"name": "Baltic",
+"aliases": [
+"Baltic Sea"
+],
+"lon": 19.0,
+"lat": 57.0,
+"kind": "sea",
+"r": 500
+},
+{
+"name": "Bambuk",
+"lon": -11.0,
+"lat": 13.5,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Bamiyan",
+"lon": 67.83,
+"lat": 34.82,
+"kind": "city"
+},
+{
+"name": "Bangka",
+"lon": 106.1,
+"lat": -2.1,
+"kind": "island",
+"r": 100
+},
+{
+"name": "Bangkok",
+"lon": 100.5,
+"lat": 13.75,
+"kind": "city"
+},
+{
+"name": "Bangladesh",
+"lon": 90.3,
+"lat": 23.7,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Bannockburn",
+"lon": -3.93,
+"lat": 56.09,
+"kind": "site"
+},
+{
+"name": "Banten",
+"lon": 106.15,
+"lat": -6.03,
+"kind": "city"
+},
+{
+"name": "Bar-sur-Aube",
+"lon": 4.7,
+"lat": 48.23,
+"kind": "city"
+},
+{
+"name": "Barcelona",
+"lon": 2.17,
+"lat": 41.39,
+"kind": "city"
+},
+{
+"name": "Bari",
+"lon": 16.87,
+"lat": 41.12,
+"kind": "city"
+},
+{
+"name": "Bharuch",
+"aliases": [
+"Barygaza"
+],
+"lon": 72.98,
+"lat": 21.7,
+"kind": "city"
+},
+{
+"name": "Kalyani",
+"aliases": [
+"Basavakalyan",
+"Kalyana"
+],
+"lon": 76.95,
+"lat": 17.87,
+"kind": "city"
+},
+{
+"name": "Basra",
+"lon": 47.81,
+"lat": 30.51,
+"kind": "city"
+},
+{
+"name": "Bavaria",
+"lon": 11.5,
+"lat": 48.8,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Bay of Bengal",
+"lon": 88.0,
+"lat": 15.0,
+"kind": "sea",
+"r": 700
+},
+{
+"name": "Bayeux",
+"lon": -0.7,
+"lat": 49.28,
+"kind": "city"
+},
+{
+"name": "Beauvais",
+"lon": 2.08,
+"lat": 49.43,
+"kind": "city"
+},
+{
+"name": "Beijing",
+"aliases": [
+"Beiping",
+"Khanbaliq",
+"Dadu",
+"Zhongdu"
+],
+"lon": 116.4,
+"lat": 39.9,
+"kind": "city"
+},
+{
+"name": "Beirut",
+"lon": 35.5,
+"lat": 33.89,
+"kind": "city"
+},
+{
+"name": "Bejaia",
+"lon": 5.08,
+"lat": 36.75,
+"kind": "city"
+},
+{
+"name": "Belarus",
+"lon": 28.0,
+"lat": 53.7,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Belgium",
+"lon": 4.5,
+"lat": 50.6,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Belgrade",
+"lon": 20.46,
+"lat": 44.82,
+"kind": "city"
+},
+{
+"name": "Belitung",
+"lon": 107.9,
+"lat": -2.9,
+"kind": "island",
+"r": 60
+},
+{
+"name": "Belize",
+"lon": -88.5,
+"lat": 17.2,
+"kind": "country",
+"r": 120
+},
+{
+"name": "Belur",
+"lon": 75.86,
+"lat": 13.16,
+"kind": "city"
+},
+{
+"name": "Belvoir",
+"lon": 35.52,
+"lat": 32.6,
+"kind": "site"
+},
+{
+"name": "Benevento",
+"lon": 14.78,
+"lat": 41.13,
+"kind": "city"
+},
+{
+"name": "Bengal",
+"lon": 89.0,
+"lat": 23.5,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Benin",
+"lon": 5.8,
+"lat": 6.6,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Benin City",
+"lon": 5.62,
+"lat": 6.34,
+"kind": "city"
+},
+{
+"name": "Berar",
+"lon": 77.5,
+"lat": 20.8,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Bergamo",
+"lon": 9.67,
+"lat": 45.7,
+"kind": "city"
+},
+{
+"name": "Bering Strait",
+"lon": -168.9,
+"lat": 65.9,
+"kind": "sea",
+"r": 80
+},
+{
+"name": "Berlin",
+"lon": 13.4,
+"lat": 52.52,
+"kind": "city"
+},
+{
+"name": "Bern",
+"lon": 7.45,
+"lat": 46.95,
+"kind": "city"
+},
+{
+"name": "Beshbalik",
+"lon": 89.18,
+"lat": 44.08,
+"kind": "city"
+},
+{
+"name": "Bethlehem",
+"lon": 35.2,
+"lat": 31.7,
+"kind": "city"
+},
+{
+"name": "Bezeklik",
+"lon": 89.54,
+"lat": 42.95,
+"kind": "site"
+},
+{
+"name": "Bharhut",
+"lon": 80.8,
+"lat": 24.45,
+"kind": "site"
+},
+{
+"name": "Bhinmal",
+"aliases": [
+"Bhillamala"
+],
+"lon": 72.27,
+"lat": 25.0,
+"kind": "city"
+},
+{
+"name": "Bhutan",
+"lon": 90.4,
+"lat": 27.5,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Bidar",
+"lon": 77.52,
+"lat": 17.91,
+"kind": "city"
+},
+{
+"name": "Bihar",
+"lon": 85.5,
+"lat": 25.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Bijapur",
+"lon": 75.71,
+"lat": 16.83,
+"kind": "city"
+},
+{
+"name": "Bilbao",
+"lon": -2.93,
+"lat": 43.26,
+"kind": "city"
+},
+{
+"name": "Bingen",
+"lon": 7.9,
+"lat": 49.97,
+"kind": "city"
+},
+{
+"name": "Birka",
+"lon": 17.54,
+"lat": 59.33,
+"kind": "site"
+},
+{
+"name": "Bismarck Archipelago",
+"lon": 150.0,
+"lat": -4.0,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Bithynia",
+"lon": 30.0,
+"lat": 40.5,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Black Sea",
+"lon": 34.0,
+"lat": 43.5,
+"kind": "sea",
+"r": 600
+},
+{
+"name": "Black Warrior River",
+"lon": -87.6,
+"lat": 33.1,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Bobastro",
+"lon": -4.75,
+"lat": 36.9,
+"kind": "site"
+},
+{
+"name": "Bogota",
+"aliases": [
+"Santa Fe de Bogota"
+],
+"lon": -74.07,
+"lat": 4.71,
+"kind": "city"
+},
+{
+"name": "Bohemia",
+"lon": 14.5,
+"lat": 49.8,
+"kind": "region",
+"r": 180
+},
+{
+"name": "Cape Bojador",
+"aliases": [
+"Bojador"
+],
+"lon": -14.49,
+"lat": 26.13,
+"kind": "site"
+},
+{
+"name": "Bolivia",
+"lon": -64.7,
+"lat": -16.7,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Bologna",
+"lon": 11.34,
+"lat": 44.49,
+"kind": "city"
+},
+{
+"name": "Lake Bolsena",
+"lon": 11.93,
+"lat": 42.6,
+"kind": "lake"
+},
+{
+"name": "Bolsena",
+"lon": 11.99,
+"lat": 42.64,
+"kind": "city"
+},
+{
+"name": "Bonampak",
+"lon": -91.07,
+"lat": 16.7,
+"kind": "site"
+},
+{
+"name": "Borneo",
+"lon": 114.0,
+"lat": 1.0,
+"kind": "island",
+"r": 700
+},
+{
+"name": "Borno",
+"aliases": [
+"Bornu"
+],
+"lon": 13.0,
+"lat": 12.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Borobudur",
+"lon": 110.2,
+"lat": -7.61,
+"kind": "site"
+},
+{
+"name": "Borsippa",
+"lon": 44.34,
+"lat": 32.39,
+"kind": "site"
+},
+{
+"name": "Bosnia",
+"lon": 17.8,
+"lat": 44.2,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Bosporus",
+"lon": 29.05,
+"lat": 41.12,
+"kind": "sea",
+"r": 30
+},
+{
+"name": "Golden Horn",
+"lon": 28.97,
+"lat": 41.03,
+"kind": "sea"
+},
+{
+"name": "Bosworth",
+"lon": -1.41,
+"lat": 52.59,
+"kind": "site"
+},
+{
+"name": "Botswana",
+"lon": 24.0,
+"lat": -22.0,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Bouvines",
+"lon": 3.18,
+"lat": 50.58,
+"kind": "site"
+},
+{
+"name": "Braga",
+"lon": -8.43,
+"lat": 41.55,
+"kind": "city"
+},
+{
+"name": "Brandenburg",
+"lon": 13.0,
+"lat": 52.4,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Brantas",
+"lon": 112.3,
+"lat": -7.6,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Brattahlid",
+"lon": -45.52,
+"lat": 61.15,
+"kind": "site"
+},
+{
+"name": "Brazil",
+"lon": -52.0,
+"lat": -10.0,
+"kind": "country",
+"r": 2000
+},
+{
+"name": "Brescia",
+"lon": 10.21,
+"lat": 45.54,
+"kind": "city"
+},
+{
+"name": "Brihadisvara",
+"aliases": [
+"Brihadeeswara",
+"Brihadeeswarar"
+],
+"lon": 79.132,
+"lat": 10.783,
+"kind": "site"
+},
+{
+"name": "Bristol",
+"lon": -2.59,
+"lat": 51.45,
+"kind": "city"
+},
+{
+"name": "Britain",
+"aliases": [
+"Great Britain"
+],
+"lon": -2.0,
+"lat": 54.0,
+"kind": "island",
+"r": 500
+},
+{
+"name": "Brittany",
+"lon": -3.0,
+"lat": 48.2,
+"kind": "region",
+"r": 130
+},
+{
+"name": "Bruges",
+"lon": 3.22,
+"lat": 51.21,
+"kind": "city"
+},
+{
+"name": "Brunei",
+"lon": 114.7,
+"lat": 4.5,
+"kind": "country",
+"r": 60
+},
+{
+"name": "Buda",
+"lon": 19.04,
+"lat": 47.5,
+"kind": "city"
+},
+{
+"name": "Bukhara",
+"lon": 64.42,
+"lat": 39.77,
+"kind": "city"
+},
+{
+"name": "Bulgaria",
+"lon": 25.5,
+"lat": 42.7,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Burgos",
+"lon": -3.7,
+"lat": 42.34,
+"kind": "city"
+},
+{
+"name": "Burgundy",
+"lon": 4.8,
+"lat": 47.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Burkhan Khaldun",
+"lon": 108.8,
+"lat": 48.75,
+"kind": "mountain"
+},
+{
+"name": "Burma",
+"aliases": [
+"Myanmar"
+],
+"lon": 96.0,
+"lat": 21.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Upper Burma",
+"lon": 95.5,
+"lat": 22.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Lower Burma",
+"lon": 96.0,
+"lat": 17.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Bursa",
+"lon": 29.06,
+"lat": 40.19,
+"kind": "city"
+},
+{
+"name": "Busento",
+"lon": 16.25,
+"lat": 39.3,
+"kind": "river"
+},
+{
+"name": "Busta Gallorum",
+"lon": 12.6,
+"lat": 43.4,
+"kind": "site"
+},
+{
+"name": "Butua",
+"lon": 28.0,
+"lat": -20.3,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Constantinople",
+"aliases": [
+"Byzantium",
+"Constantinopolis",
+"Istanbul",
+"New Rome"
+],
+"lon": 28.98,
+"lat": 41.01,
+"kind": "city"
+},
+{
+"name": "Hagia Sophia",
+"lon": 28.98,
+"lat": 41.0086,
+"kind": "site"
+},
+{
+"name": "Topkapi",
+"lon": 28.983,
+"lat": 41.0115,
+"kind": "site"
+},
+{
+"name": "Suleymaniye",
+"lon": 28.964,
+"lat": 41.016,
+"kind": "site"
+},
+{
+"name": "Theodosian Walls",
+"lon": 28.922,
+"lat": 41.02,
+"kind": "site"
+},
+{
+"name": "Rumeli Hisari",
+"lon": 29.056,
+"lat": 41.085,
+"kind": "site"
+},
+{
+"name": "Cacaxtla",
+"lon": -98.34,
+"lat": 19.25,
+"kind": "site"
+},
+{
+"name": "Cadiz",
+"lon": -6.29,
+"lat": 36.53,
+"kind": "city"
+},
+{
+"name": "Caen",
+"lon": -0.37,
+"lat": 49.18,
+"kind": "city"
+},
+{
+"name": "Caernarfon",
+"lon": -4.27,
+"lat": 53.14,
+"kind": "city"
+},
+{
+"name": "Caffa",
+"lon": 35.38,
+"lat": 45.03,
+"kind": "city"
+},
+{
+"name": "Cahokia",
+"aliases": [
+"Cahokia Mounds"
+],
+"lon": -90.06,
+"lat": 38.66,
+"kind": "site"
+},
+{
+"name": "Cairo",
+"aliases": [
+"Old Cairo"
+],
+"lon": 31.24,
+"lat": 30.04,
+"kind": "city"
+},
+{
+"name": "Fustat",
+"lon": 31.23,
+"lat": 30.01,
+"kind": "city"
+},
+{
+"name": "Caishi",
+"lon": 118.47,
+"lat": 31.65,
+"kind": "site"
+},
+{
+"name": "Caizhou",
+"lon": 114.36,
+"lat": 33.01,
+"kind": "city"
+},
+{
+"name": "Cajamarca",
+"lon": -78.52,
+"lat": -7.16,
+"kind": "city"
+},
+{
+"name": "Calais",
+"lon": 1.86,
+"lat": 50.95,
+"kind": "city"
+},
+{
+"name": "Calakmul",
+"lon": -89.74,
+"lat": 18.105,
+"kind": "site"
+},
+{
+"name": "Calatrava",
+"lon": -3.83,
+"lat": 38.89,
+"kind": "site"
+},
+{
+"name": "Calicut",
+"lon": 75.78,
+"lat": 11.25,
+"kind": "city"
+},
+{
+"name": "Cambay",
+"lon": 72.62,
+"lat": 22.31,
+"kind": "city"
+},
+{
+"name": "Cambodia",
+"lon": 104.9,
+"lat": 12.6,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Cambrai",
+"lon": 3.24,
+"lat": 50.18,
+"kind": "city"
+},
+{
+"name": "Cambridge",
+"lon": 0.12,
+"lat": 52.21,
+"kind": "city"
+},
+{
+"name": "Campaldino",
+"lon": 11.75,
+"lat": 43.75,
+"kind": "site"
+},
+{
+"name": "Canada",
+"aliases": [
+"Arctic Canada"
+],
+"lon": -100.0,
+"lat": 58.0,
+"kind": "country",
+"r": 2500
+},
+{
+"name": "Canaries",
+"lon": -15.5,
+"lat": 28.3,
+"kind": "island",
+"r": 250
+},
+{
+"name": "Cancuen",
+"lon": -90.03,
+"lat": 16.01,
+"kind": "site"
+},
+{
+"name": "Candia",
+"lon": 25.13,
+"lat": 35.34,
+"kind": "city"
+},
+{
+"name": "Cannae",
+"lon": 16.13,
+"lat": 41.31,
+"kind": "site"
+},
+{
+"name": "Canossa",
+"lon": 10.46,
+"lat": 44.58,
+"kind": "site"
+},
+{
+"name": "Canterbury",
+"lon": 1.08,
+"lat": 51.28,
+"kind": "city"
+},
+{
+"name": "Cape of Good Hope",
+"lon": 18.47,
+"lat": -34.36,
+"kind": "site"
+},
+{
+"name": "Cape Verde Islands",
+"aliases": [
+"Cape Verde"
+],
+"lon": -24.0,
+"lat": 16.0,
+"kind": "island",
+"r": 200
+},
+{
+"name": "Cape York",
+"lon": -66.9,
+"lat": 76.0,
+"kind": "site"
+},
+{
+"name": "Caracol",
+"lon": -89.12,
+"lat": 16.76,
+"kind": "site"
+},
+{
+"name": "Caribbean",
+"lon": -75.0,
+"lat": 15.0,
+"kind": "sea",
+"r": 1200
+},
+{
+"name": "Carpathians",
+"aliases": [
+"Carpathian"
+],
+"lon": 24.0,
+"lat": 47.5,
+"kind": "mountain",
+"r": 600
+},
+{
+"name": "Carpathian Basin",
+"aliases": [
+"Carpathian basin",
+"Hungarian plain"
+],
+"lon": 19.5,
+"lat": 47.0,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Carthage",
+"lon": 10.32,
+"lat": 36.85,
+"kind": "city"
+},
+{
+"name": "Casa Grande",
+"lon": -111.53,
+"lat": 32.99,
+"kind": "site"
+},
+{
+"name": "Caspian",
+"lon": 50.5,
+"lat": 41.5,
+"kind": "sea",
+"r": 550
+},
+{
+"name": "Monte Cassino",
+"aliases": [
+"Cassino"
+],
+"lon": 13.81,
+"lat": 41.49,
+"kind": "site"
+},
+{
+"name": "Castelfidardo",
+"lon": 13.55,
+"lat": 43.46,
+"kind": "site"
+},
+{
+"name": "Castile",
+"lon": -4.0,
+"lat": 41.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Castillon",
+"lon": -0.04,
+"lat": 44.85,
+"kind": "site"
+},
+{
+"name": "Catalaunian Plains",
+"lon": 4.4,
+"lat": 48.9,
+"kind": "site"
+},
+{
+"name": "Catalonia",
+"lon": 1.5,
+"lat": 41.8,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Caucasus",
+"aliases": [
+"North Caucasus"
+],
+"lon": 44.0,
+"lat": 42.5,
+"kind": "mountain",
+"r": 500
+},
+{
+"name": "Cayor",
+"lon": -16.3,
+"lat": 15.2,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Cerro Baul",
+"lon": -70.85,
+"lat": -17.12,
+"kind": "site"
+},
+{
+"name": "Joya de Ceren",
+"aliases": [
+"Ceren"
+],
+"lon": -89.37,
+"lat": 13.83,
+"kind": "site"
+},
+{
+"name": "Ceuta",
+"lon": -5.31,
+"lat": 35.89,
+"kind": "city"
+},
+{
+"name": "Chaco Canyon",
+"lon": -107.96,
+"lat": 36.06,
+"kind": "site"
+},
+{
+"name": "Pueblo Bonito",
+"lon": -107.962,
+"lat": 36.061,
+"kind": "site"
+},
+{
+"name": "Chad",
+"lon": 18.7,
+"lat": 15.5,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Lake Chad",
+"lon": 14.0,
+"lat": 13.2,
+"kind": "lake",
+"r": 150
+},
+{
+"name": "Chaldiran",
+"lon": 44.0,
+"lat": 39.1,
+"kind": "site"
+},
+{
+"name": "Champa",
+"lon": 108.5,
+"lat": 14.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Champagne",
+"lon": 4.0,
+"lat": 48.9,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Champasak",
+"lon": 105.87,
+"lat": 14.88,
+"kind": "city"
+},
+{
+"name": "Chan Chan",
+"lon": -79.07,
+"lat": -8.11,
+"kind": "site"
+},
+{
+"name": "Chandragiri",
+"lon": 79.3,
+"lat": 13.59,
+"kind": "city"
+},
+{
+"name": "Chandraketugarh",
+"lon": 88.69,
+"lat": 22.7,
+"kind": "site"
+},
+{
+"name": "Chang'an",
+"aliases": [
+"Daxing",
+"Xi'an"
+],
+"lon": 108.94,
+"lat": 34.34,
+"kind": "city"
+},
+{
+"name": "Changsha",
+"lon": 112.94,
+"lat": 28.23,
+"kind": "city"
+},
+{
+"name": "Chapultepec",
+"lon": -99.18,
+"lat": 19.42,
+"kind": "site"
+},
+{
+"name": "Chartres",
+"lon": 1.49,
+"lat": 48.45,
+"kind": "city"
+},
+{
+"name": "Chatham Islands",
+"lon": -176.5,
+"lat": -44.0,
+"kind": "island",
+"r": 60
+},
+{
+"name": "Chaul",
+"lon": 72.93,
+"lat": 18.55,
+"kind": "city"
+},
+{
+"name": "Chavin",
+"lon": -77.18,
+"lat": -9.59,
+"kind": "site"
+},
+{
+"name": "Chengdu",
+"lon": 104.07,
+"lat": 30.67,
+"kind": "city"
+},
+{
+"name": "Chenqiao",
+"lon": 114.43,
+"lat": 34.98,
+"kind": "site"
+},
+{
+"name": "Chennai",
+"lon": 80.27,
+"lat": 13.08,
+"kind": "city"
+},
+{
+"name": "Chernigov",
+"lon": 31.29,
+"lat": 51.49,
+"kind": "city"
+},
+{
+"name": "Chersonesos",
+"lon": 33.49,
+"lat": 44.61,
+"kind": "city"
+},
+{
+"name": "Chiang Mai",
+"lon": 98.98,
+"lat": 18.79,
+"kind": "city"
+},
+{
+"name": "Chiapas",
+"lon": -92.6,
+"lat": 16.5,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Chibuene",
+"lon": 35.33,
+"lat": -22.05,
+"kind": "site"
+},
+{
+"name": "Chicama",
+"lon": -79.15,
+"lat": -7.84,
+"kind": "region"
+},
+{
+"name": "Chichen Itza",
+"lon": -88.57,
+"lat": 20.68,
+"kind": "site"
+},
+{
+"name": "Chile",
+"lon": -71.0,
+"lat": -35.0,
+"kind": "country",
+"r": 1500
+},
+{
+"name": "Chillon",
+"lon": -77.1,
+"lat": -11.85,
+"kind": "region"
+},
+{
+"name": "China",
+"lon": 105.0,
+"lat": 34.0,
+"kind": "country",
+"r": 2000
+},
+{
+"name": "North China",
+"aliases": [
+"Northern China"
+],
+"lon": 115.0,
+"lat": 37.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "North China Plain",
+"lon": 116.0,
+"lat": 35.5,
+"kind": "region",
+"r": 500
+},
+{
+"name": "South China Sea",
+"lon": 114.0,
+"lat": 13.0,
+"kind": "sea",
+"r": 1000
+},
+{
+"name": "Chinon",
+"lon": 0.24,
+"lat": 47.17,
+"kind": "city"
+},
+{
+"name": "Chioggia",
+"lon": 12.28,
+"lat": 45.22,
+"kind": "city"
+},
+{
+"name": "Chios",
+"lon": 26.0,
+"lat": 38.37,
+"kind": "island",
+"r": 30
+},
+{
+"name": "Chippenham",
+"lon": -2.12,
+"lat": 51.46,
+"kind": "city"
+},
+{
+"name": "Chittor",
+"lon": 74.65,
+"lat": 24.89,
+"kind": "city"
+},
+{
+"name": "Gangaikonda Cholapuram",
+"aliases": [
+"Cholapuram"
+],
+"lon": 79.45,
+"lat": 11.21,
+"kind": "city"
+},
+{
+"name": "Citeaux",
+"lon": 5.1,
+"lat": 47.13,
+"kind": "site"
+},
+{
+"name": "Clairvaux",
+"lon": 4.79,
+"lat": 48.15,
+"kind": "site"
+},
+{
+"name": "Clermont",
+"lon": 3.08,
+"lat": 45.78,
+"kind": "city"
+},
+{
+"name": "Cluny",
+"lon": 4.66,
+"lat": 46.43,
+"kind": "site"
+},
+{
+"name": "Cochabamba",
+"lon": -66.16,
+"lat": -17.39,
+"kind": "city"
+},
+{
+"name": "Cofitachequi",
+"lon": -80.6,
+"lat": 34.25,
+"kind": "site"
+},
+{
+"name": "Coimbra",
+"lon": -8.43,
+"lat": 40.21,
+"kind": "city"
+},
+{
+"name": "Coixtlahuaca",
+"lon": -97.32,
+"lat": 17.72,
+"kind": "city"
+},
+{
+"name": "Cologne",
+"lon": 6.96,
+"lat": 50.94,
+"kind": "city"
+},
+{
+"name": "Colombia",
+"lon": -73.0,
+"lat": 4.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Colombo",
+"lon": 79.86,
+"lat": 6.93,
+"kind": "city"
+},
+{
+"name": "Colorado",
+"lon": -105.5,
+"lat": 39.0,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Comoros",
+"lon": 43.9,
+"lat": -11.9,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Compiegne",
+"lon": 2.83,
+"lat": 49.42,
+"kind": "city"
+},
+{
+"name": "Santiago de Compostela",
+"aliases": [
+"Compostela"
+],
+"lon": -8.54,
+"lat": 42.88,
+"kind": "city"
+},
+{
+"name": "Congo",
+"aliases": [
+"Congo River"
+],
+"lon": 18.0,
+"lat": -2.0,
+"kind": "river",
+"r": 1500
+},
+{
+"name": "Kongo",
+"lon": 14.5,
+"lat": -6.0,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Mbanza Kongo",
+"aliases": [
+"Sao Salvador",
+"São Salvador"
+],
+"lon": 14.25,
+"lat": -6.27,
+"kind": "city"
+},
+{
+"name": "Conwy",
+"lon": -3.83,
+"lat": 53.28,
+"kind": "city"
+},
+{
+"name": "Cook Islands",
+"lon": -159.8,
+"lat": -21.2,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Coosa",
+"lon": -84.9,
+"lat": 34.6,
+"kind": "region"
+},
+{
+"name": "Copan",
+"lon": -89.14,
+"lat": 14.84,
+"kind": "site"
+},
+{
+"name": "Copenhagen",
+"lon": 12.57,
+"lat": 55.68,
+"kind": "city"
+},
+{
+"name": "Corbie",
+"lon": 2.51,
+"lat": 49.91,
+"kind": "city"
+},
+{
+"name": "Cordoba",
+"aliases": [
+"Córdoba"
+],
+"lon": -4.78,
+"lat": 37.88,
+"kind": "city"
+},
+{
+"name": "Coricancha",
+"lon": -71.975,
+"lat": -13.52,
+"kind": "site"
+},
+{
+"name": "Corinth",
+"lon": 22.93,
+"lat": 37.91,
+"kind": "city"
+},
+{
+"name": "Gulf of Corinth",
+"lon": 22.5,
+"lat": 38.2,
+"kind": "sea",
+"r": 80
+},
+{
+"name": "Coron",
+"lon": 21.96,
+"lat": 36.8,
+"kind": "city"
+},
+{
+"name": "Corsica",
+"lon": 9.1,
+"lat": 42.1,
+"kind": "island",
+"r": 100
+},
+{
+"name": "Covadonga",
+"lon": -5.05,
+"lat": 43.31,
+"kind": "site"
+},
+{
+"name": "Crecy",
+"aliases": [
+"Crécy"
+],
+"lon": 1.88,
+"lat": 50.25,
+"kind": "site"
+},
+{
+"name": "Crete",
+"lon": 24.9,
+"lat": 35.2,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Crimea",
+"lon": 34.3,
+"lat": 45.3,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Croatia",
+"lon": 16.0,
+"lat": 45.2,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Ctesiphon",
+"aliases": [
+"Taq-i Kisra"
+],
+"lon": 44.58,
+"lat": 33.09,
+"kind": "city"
+},
+{
+"name": "Cuba",
+"lon": -79.0,
+"lat": 21.8,
+"kind": "island",
+"r": 600
+},
+{
+"name": "Culhuacan",
+"lon": -99.11,
+"lat": 19.33,
+"kind": "city"
+},
+{
+"name": "Cusco",
+"aliases": [
+"Cuzco"
+],
+"lon": -71.97,
+"lat": -13.53,
+"kind": "city"
+},
+{
+"name": "Cuttack",
+"lon": 85.88,
+"lat": 20.46,
+"kind": "city"
+},
+{
+"name": "Cyprus",
+"lon": 33.2,
+"lat": 35.0,
+"kind": "island",
+"r": 120
+},
+{
+"name": "Cyrene",
+"lon": 21.86,
+"lat": 32.82,
+"kind": "city"
+},
+{
+"name": "Dabiq",
+"aliases": [
+"Marj Dabiq"
+],
+"lon": 37.27,
+"lat": 36.53,
+"kind": "site"
+},
+{
+"name": "Daisen Kofun",
+"lon": 135.49,
+"lat": 34.56,
+"kind": "site"
+},
+{
+"name": "Dakkar",
+"lon": 42.12,
+"lat": 9.31,
+"kind": "city"
+},
+{
+"name": "Dali",
+"aliases": [
+"Taihe"
+],
+"lon": 100.16,
+"lat": 25.61,
+"kind": "city"
+},
+{
+"name": "Lake Erhai",
+"aliases": [
+"Erhai"
+],
+"lon": 100.19,
+"lat": 25.78,
+"kind": "lake"
+},
+{
+"name": "Dalmatia",
+"lon": 16.4,
+"lat": 43.5,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Damascus",
+"lon": 36.29,
+"lat": 33.51,
+"kind": "city"
+},
+{
+"name": "Umayyad Mosque",
+"lon": 36.307,
+"lat": 33.511,
+"kind": "site"
+},
+{
+"name": "Damietta",
+"lon": 31.81,
+"lat": 31.42,
+"kind": "city"
+},
+{
+"name": "Dan-no-ura",
+"lon": 130.96,
+"lat": 33.96,
+"kind": "site"
+},
+{
+"name": "Shimonoseki",
+"lon": 130.94,
+"lat": 33.96,
+"kind": "city"
+},
+{
+"name": "Dandanaqan",
+"lon": 62.0,
+"lat": 37.4,
+"kind": "site"
+},
+{
+"name": "Danhan Mountain",
+"lon": 114.0,
+"lat": 41.3,
+"kind": "mountain"
+},
+{
+"name": "Danube",
+"lon": 22.0,
+"lat": 44.5,
+"kind": "river",
+"r": 1400
+},
+{
+"name": "Danzig",
+"aliases": [
+"Gdansk"
+],
+"lon": 18.65,
+"lat": 54.35,
+"kind": "city"
+},
+{
+"name": "Daphni",
+"lon": 23.64,
+"lat": 38.01,
+"kind": "site"
+},
+{
+"name": "Dardanelles",
+"lon": 26.4,
+"lat": 40.2,
+"kind": "sea",
+"r": 50
+},
+{
+"name": "Darien",
+"lon": -77.9,
+"lat": 8.5,
+"kind": "region"
+},
+{
+"name": "Datong",
+"aliases": [
+"Pingcheng"
+],
+"lon": 113.3,
+"lat": 40.08,
+"kind": "city"
+},
+{
+"name": "Daulatabad",
+"aliases": [
+"Devagiri"
+],
+"lon": 75.21,
+"lat": 19.94,
+"kind": "city"
+},
+{
+"name": "Debal",
+"lon": 67.53,
+"lat": 24.75,
+"kind": "city"
+},
+{
+"name": "Debre Berhan",
+"lon": 39.53,
+"lat": 9.68,
+"kind": "city"
+},
+{
+"name": "Debre Damo",
+"lon": 39.29,
+"lat": 14.37,
+"kind": "site"
+},
+{
+"name": "Debre Libanos",
+"lon": 38.84,
+"lat": 9.71,
+"kind": "site"
+},
+{
+"name": "Deccan",
+"lon": 77.0,
+"lat": 17.0,
+"kind": "region",
+"r": 600
+},
+{
+"name": "Delhi",
+"lon": 77.21,
+"lat": 28.61,
+"kind": "city"
+},
+{
+"name": "Qutb Minar",
+"lon": 77.185,
+"lat": 28.524,
+"kind": "site"
+},
+{
+"name": "Lodhi Gardens",
+"lon": 77.22,
+"lat": 28.593,
+"kind": "site"
+},
+{
+"name": "Tughluqabad",
+"lon": 77.26,
+"lat": 28.51,
+"kind": "site"
+},
+{
+"name": "Firozabad",
+"lon": 77.24,
+"lat": 28.64,
+"kind": "city"
+},
+{
+"name": "Demak",
+"lon": 110.64,
+"lat": -6.89,
+"kind": "city"
+},
+{
+"name": "Denmark",
+"lon": 9.5,
+"lat": 56.0,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Deogarh",
+"lon": 78.24,
+"lat": 24.53,
+"kind": "site"
+},
+{
+"name": "Derbent",
+"lon": 48.29,
+"lat": 42.06,
+"kind": "city"
+},
+{
+"name": "Dhar",
+"lon": 75.3,
+"lat": 22.6,
+"kind": "city"
+},
+{
+"name": "Dhar Tichitt",
+"aliases": [
+"Tichitt"
+],
+"lon": -9.5,
+"lat": 18.4,
+"kind": "site"
+},
+{
+"name": "Didgori",
+"lon": 44.6,
+"lat": 41.78,
+"kind": "site"
+},
+{
+"name": "Diu",
+"lon": 70.98,
+"lat": 20.71,
+"kind": "city"
+},
+{
+"name": "Diyala",
+"lon": 45.1,
+"lat": 34.0,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Djenne",
+"aliases": [
+"Djenné"
+],
+"lon": -4.55,
+"lat": 13.91,
+"kind": "city"
+},
+{
+"name": "Jenne-jeno",
+"lon": -4.57,
+"lat": 13.89,
+"kind": "site"
+},
+{
+"name": "Djinguereber",
+"lon": -3.009,
+"lat": 16.775,
+"kind": "site"
+},
+{
+"name": "Sankore",
+"lon": -3.0,
+"lat": 16.776,
+"kind": "site"
+},
+{
+"name": "Dnieper",
+"lon": 32.0,
+"lat": 49.0,
+"kind": "river",
+"r": 1000
+},
+{
+"name": "Domremy",
+"lon": 5.68,
+"lat": 48.44,
+"kind": "city"
+},
+{
+"name": "Don",
+"lon": 41.0,
+"lat": 49.0,
+"kind": "river",
+"r": 900
+},
+{
+"name": "Old Dongola",
+"aliases": [
+"Dongola"
+],
+"lon": 30.74,
+"lat": 18.22,
+"kind": "city"
+},
+{
+"name": "Dorasamudra",
+"aliases": [
+"Halebidu"
+],
+"lon": 75.99,
+"lat": 13.21,
+"kind": "city"
+},
+{
+"name": "Dorylaeum",
+"lon": 30.52,
+"lat": 39.8,
+"kind": "site"
+},
+{
+"name": "Dos Pilas",
+"lon": -90.18,
+"lat": 16.43,
+"kind": "site"
+},
+{
+"name": "Drina",
+"lon": 19.3,
+"lat": 44.0,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Dryburgh",
+"lon": -2.65,
+"lat": 55.58,
+"kind": "site"
+},
+{
+"name": "Dublin",
+"lon": -6.26,
+"lat": 53.35,
+"kind": "city"
+},
+{
+"name": "Dubrovnik",
+"aliases": [
+"Ragusa"
+],
+"lon": 18.09,
+"lat": 42.65,
+"kind": "city"
+},
+{
+"name": "Duero",
+"lon": -4.5,
+"lat": 41.5,
+"kind": "river",
+"r": 350
+},
+{
+"name": "Dunhuang",
+"lon": 94.66,
+"lat": 40.14,
+"kind": "city"
+},
+{
+"name": "Mogao",
+"lon": 94.81,
+"lat": 40.04,
+"kind": "site"
+},
+{
+"name": "Dunkeld",
+"lon": -3.59,
+"lat": 56.57,
+"kind": "city"
+},
+{
+"name": "Dura-Europos",
+"lon": 40.73,
+"lat": 34.75,
+"kind": "site"
+},
+{
+"name": "Durham",
+"lon": -1.57,
+"lat": 54.78,
+"kind": "city"
+},
+{
+"name": "Dvin",
+"lon": 44.58,
+"lat": 40.0,
+"kind": "city"
+},
+{
+"name": "Dwarka",
+"lon": 68.97,
+"lat": 22.24,
+"kind": "city"
+},
+{
+"name": "Easter Island",
+"aliases": [
+"Rapa Nui"
+],
+"lon": -109.35,
+"lat": -27.12,
+"kind": "island"
+},
+{
+"name": "Hanga Roa",
+"lon": -109.43,
+"lat": -27.15,
+"kind": "city"
+},
+{
+"name": "Orongo",
+"lon": -109.43,
+"lat": -27.19,
+"kind": "site"
+},
+{
+"name": "Rano Raraku",
+"lon": -109.29,
+"lat": -27.12,
+"kind": "site"
+},
+{
+"name": "Ebro",
+"lon": -0.5,
+"lat": 41.5,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Ecuador",
+"lon": -78.0,
+"lat": -1.5,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Edessa",
+"lon": 38.79,
+"lat": 37.16,
+"kind": "city"
+},
+{
+"name": "Edinburgh",
+"lon": -3.19,
+"lat": 55.95,
+"kind": "city"
+},
+{
+"name": "Edington",
+"lon": -2.1,
+"lat": 51.28,
+"kind": "site"
+},
+{
+"name": "Egypt",
+"lon": 30.0,
+"lat": 26.5,
+"kind": "country",
+"r": 600
+},
+{
+"name": "El Salvador",
+"lon": -88.9,
+"lat": 13.8,
+"kind": "country",
+"r": 100
+},
+{
+"name": "El Tajin",
+"aliases": [
+"Tajin"
+],
+"lon": -97.38,
+"lat": 20.45,
+"kind": "site"
+},
+{
+"name": "Elam",
+"lon": 48.5,
+"lat": 32.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Elbistan",
+"lon": 37.2,
+"lat": 38.2,
+"kind": "site"
+},
+{
+"name": "Ellora",
+"lon": 75.18,
+"lat": 20.03,
+"kind": "site"
+},
+{
+"name": "Kailasa",
+"lon": 75.179,
+"lat": 20.024,
+"kind": "site"
+},
+{
+"name": "Elmina",
+"aliases": [
+"Sao Jorge da Mina",
+"São Jorge da Mina"
+],
+"lon": -1.35,
+"lat": 5.08,
+"kind": "city"
+},
+{
+"name": "Gold Coast",
+"lon": -1.5,
+"lat": 5.2,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Emesa",
+"aliases": [
+"Homs"
+],
+"lon": 36.72,
+"lat": 34.73,
+"kind": "city"
+},
+{
+"name": "England",
+"lon": -1.5,
+"lat": 52.8,
+"kind": "country",
+"r": 350
+},
+{
+"name": "Epirus",
+"lon": 20.7,
+"lat": 39.6,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Eritrea",
+"lon": 39.0,
+"lat": 15.2,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Esztergom",
+"lon": 18.74,
+"lat": 47.79,
+"kind": "city"
+},
+{
+"name": "Estonia",
+"lon": 25.5,
+"lat": 58.7,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Ethiopia",
+"lon": 39.5,
+"lat": 9.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Ethiopian highlands",
+"lon": 39.0,
+"lat": 10.5,
+"kind": "mountain",
+"r": 500
+},
+{
+"name": "Etowah",
+"lon": -84.81,
+"lat": 34.13,
+"kind": "site"
+},
+{
+"name": "Euboea",
+"aliases": [
+"Negroponte"
+],
+"lon": 23.8,
+"lat": 38.5,
+"kind": "island",
+"r": 80
+},
+{
+"name": "Euphrates",
+"lon": 41.0,
+"lat": 34.5,
+"kind": "river",
+"r": 1300
+},
+{
+"name": "Eurasia",
+"lon": 70.0,
+"lat": 50.0,
+"kind": "region",
+"r": 4000
+},
+{
+"name": "Eurasian steppe",
+"aliases": [
+"Pontic-Caspian steppe"
+],
+"lon": 60.0,
+"lat": 47.0,
+"kind": "region",
+"r": 2000
+},
+{
+"name": "Pontic steppe",
+"lon": 36.0,
+"lat": 47.5,
+"kind": "region",
+"r": 600
+},
+{
+"name": "Mongolian steppe",
+"lon": 105.0,
+"lat": 46.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "Europe",
+"lon": 15.0,
+"lat": 50.0,
+"kind": "region",
+"r": 2000
+},
+{
+"name": "Western Europe",
+"lon": 3.0,
+"lat": 48.0,
+"kind": "region",
+"r": 900
+},
+{
+"name": "Central Europe",
+"lon": 15.0,
+"lat": 50.0,
+"kind": "region",
+"r": 600
+},
+{
+"name": "Eastern Europe",
+"lon": 30.0,
+"lat": 52.0,
+"kind": "region",
+"r": 900
+},
+{
+"name": "Falaise",
+"lon": -0.2,
+"lat": 48.9,
+"kind": "city"
+},
+{
+"name": "Faras",
+"lon": 31.48,
+"lat": 22.2,
+"kind": "site"
+},
+{
+"name": "Faroe Islands",
+"aliases": [
+"Faroes"
+],
+"lon": -7.0,
+"lat": 62.0,
+"kind": "island",
+"r": 80
+},
+{
+"name": "Fars",
+"aliases": [
+"Pars"
+],
+"lon": 53.0,
+"lat": 29.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Fei River",
+"lon": 116.8,
+"lat": 32.5,
+"kind": "river",
+"r": 100
+},
+{
+"name": "Fergana",
+"lon": 71.8,
+"lat": 40.6,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Ferrara",
+"lon": 11.62,
+"lat": 44.84,
+"kind": "city"
+},
+{
+"name": "Fes",
+"aliases": [
+"Fez"
+],
+"lon": -4.98,
+"lat": 34.06,
+"kind": "city"
+},
+{
+"name": "Fezzan",
+"lon": 14.0,
+"lat": 26.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Fiji",
+"lon": 178.0,
+"lat": -17.8,
+"kind": "island",
+"r": 250
+},
+{
+"name": "Finger Lakes",
+"lon": -76.9,
+"lat": 42.6,
+"kind": "lake",
+"r": 60
+},
+{
+"name": "Finland",
+"lon": 26.0,
+"lat": 64.0,
+"kind": "country",
+"r": 450
+},
+{
+"name": "Firuzabad",
+"aliases": [
+"Ardashir-Khwarrah"
+],
+"lon": 52.53,
+"lat": 28.85,
+"kind": "city"
+},
+{
+"name": "Firozkoh",
+"lon": 64.52,
+"lat": 34.4,
+"kind": "city"
+},
+{
+"name": "Flanders",
+"lon": 3.2,
+"lat": 51.0,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Flodden",
+"lon": -2.13,
+"lat": 55.62,
+"kind": "site"
+},
+{
+"name": "Florence",
+"lon": 11.25,
+"lat": 43.77,
+"kind": "city"
+},
+{
+"name": "Formigny",
+"lon": -0.9,
+"lat": 49.33,
+"kind": "site"
+},
+{
+"name": "Fossanova",
+"lon": 13.19,
+"lat": 41.44,
+"kind": "site"
+},
+{
+"name": "France",
+"lon": 2.5,
+"lat": 46.6,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Francia",
+"lon": 4.0,
+"lat": 48.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "West Francia",
+"lon": 1.0,
+"lat": 47.5,
+"kind": "region",
+"r": 400
+},
+{
+"name": "East Francia",
+"lon": 10.5,
+"lat": 50.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Franconia",
+"lon": 10.5,
+"lat": 49.8,
+"kind": "region",
+"r": 130
+},
+{
+"name": "Frankfurt",
+"lon": 8.68,
+"lat": 50.11,
+"kind": "city"
+},
+{
+"name": "Frisia",
+"lon": 6.0,
+"lat": 53.0,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Friuli",
+"lon": 13.1,
+"lat": 46.1,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Fujian",
+"lon": 118.0,
+"lat": 26.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Fulda",
+"lon": 9.68,
+"lat": 50.55,
+"kind": "city"
+},
+{
+"name": "Funza",
+"aliases": [
+"Bacata"
+],
+"lon": -74.21,
+"lat": 4.72,
+"kind": "city"
+},
+{
+"name": "Gaegyeong",
+"aliases": [
+"Kaesong",
+"Songak"
+],
+"lon": 126.55,
+"lat": 37.97,
+"kind": "city"
+},
+{
+"name": "Galicia",
+"lon": -8.0,
+"lat": 42.75,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Galicia-Volhynia",
+"lon": 25.0,
+"lat": 49.8,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Galilee",
+"lon": 35.4,
+"lat": 32.8,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Gallipoli",
+"lon": 26.67,
+"lat": 40.41,
+"kind": "city"
+},
+{
+"name": "Gambia",
+"lon": -15.4,
+"lat": 13.45,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Gandhara",
+"lon": 72.0,
+"lat": 34.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Ganges",
+"lon": 83.0,
+"lat": 25.5,
+"kind": "river",
+"r": 1200
+},
+{
+"name": "Gangetic plain",
+"aliases": [
+"Ganges plain",
+"Ganges valley"
+],
+"lon": 82.0,
+"lat": 26.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "Ganghwa Island",
+"aliases": [
+"Ganghwa"
+],
+"lon": 126.45,
+"lat": 37.7,
+"kind": "island"
+},
+{
+"name": "Gansu",
+"lon": 103.8,
+"lat": 36.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Hexi",
+"aliases": [
+"Gansu Corridor"
+],
+"lon": 100.5,
+"lat": 39.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Zhangye",
+"aliases": [
+"Ganzhou"
+],
+"lon": 100.45,
+"lat": 38.93,
+"kind": "city"
+},
+{
+"name": "Gao",
+"lon": 0.04,
+"lat": 16.27,
+"kind": "city"
+},
+{
+"name": "Gao-Saney",
+"lon": 0.08,
+"lat": 16.29,
+"kind": "site"
+},
+{
+"name": "Gardar",
+"aliases": [
+"Igaliku"
+],
+"lon": -45.4,
+"lat": 61.0,
+"kind": "site"
+},
+{
+"name": "Gascony",
+"lon": -0.5,
+"lat": 43.8,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Gaul",
+"lon": 2.5,
+"lat": 46.5,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Gaur",
+"aliases": [
+"Gauda"
+],
+"lon": 88.14,
+"lat": 24.87,
+"kind": "city"
+},
+{
+"name": "Pandua",
+"aliases": [
+"Adina Mosque"
+],
+"lon": 88.16,
+"lat": 25.14,
+"kind": "city"
+},
+{
+"name": "Gaza",
+"lon": 34.47,
+"lat": 31.5,
+"kind": "city"
+},
+{
+"name": "Gebze",
+"lon": 29.43,
+"lat": 40.8,
+"kind": "city"
+},
+{
+"name": "Gelati",
+"lon": 42.77,
+"lat": 42.29,
+"kind": "site"
+},
+{
+"name": "Genoa",
+"lon": 8.93,
+"lat": 44.41,
+"kind": "city"
+},
+{
+"name": "Georgia",
+"lon": 43.5,
+"lat": 42.0,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Georgian Bay",
+"lon": -80.8,
+"lat": 45.3,
+"kind": "sea",
+"r": 100
+},
+{
+"name": "Germany",
+"lon": 10.4,
+"lat": 51.2,
+"kind": "country",
+"r": 350
+},
+{
+"name": "Ghana",
+"lon": -8.0,
+"lat": 15.5,
+"kind": "country",
+"r": 400
+},
+{
+"name": "Ghats",
+"lon": 75.0,
+"lat": 14.0,
+"kind": "mountain",
+"r": 800
+},
+{
+"name": "Ghazni",
+"aliases": [
+"Ghazna"
+],
+"lon": 68.42,
+"lat": 33.55,
+"kind": "city"
+},
+{
+"name": "Ghor",
+"aliases": [
+"Ghur"
+],
+"lon": 65.0,
+"lat": 34.3,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Gibraltar",
+"aliases": [
+"Jabal Tariq"
+],
+"lon": -5.35,
+"lat": 36.14,
+"kind": "site"
+},
+{
+"name": "Strait of Gibraltar",
+"lon": -5.6,
+"lat": 35.95,
+"kind": "sea",
+"r": 40
+},
+{
+"name": "Gila",
+"lon": -111.0,
+"lat": 33.0,
+"kind": "river",
+"r": 500
+},
+{
+"name": "Gilgit",
+"lon": 74.31,
+"lat": 35.92,
+"kind": "city"
+},
+{
+"name": "Giza",
+"lon": 31.13,
+"lat": 29.98,
+"kind": "site"
+},
+{
+"name": "Glasgow",
+"lon": -4.25,
+"lat": 55.86,
+"kind": "city"
+},
+{
+"name": "Gniezno",
+"lon": 17.6,
+"lat": 52.53,
+"kind": "city"
+},
+{
+"name": "Goa",
+"lon": 73.83,
+"lat": 15.5,
+"kind": "city"
+},
+{
+"name": "Gobi",
+"lon": 105.0,
+"lat": 43.0,
+"kind": "desert",
+"r": 800
+},
+{
+"name": "Gobir",
+"lon": 6.0,
+"lat": 13.6,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Godavari",
+"lon": 80.0,
+"lat": 18.5,
+"kind": "river",
+"r": 600
+},
+{
+"name": "Gokstad",
+"lon": 10.16,
+"lat": 59.14,
+"kind": "site"
+},
+{
+"name": "Golan",
+"aliases": [
+"Golan Heights"
+],
+"lon": 35.75,
+"lat": 33.0,
+"kind": "region",
+"r": 30
+},
+{
+"name": "Golconda",
+"lon": 78.4,
+"lat": 17.38,
+"kind": "city"
+},
+{
+"name": "Gondar",
+"lon": 37.47,
+"lat": 12.6,
+"kind": "city"
+},
+{
+"name": "Gongju",
+"aliases": [
+"Ungjin"
+],
+"lon": 127.12,
+"lat": 36.46,
+"kind": "city"
+},
+{
+"name": "Gorgan",
+"lon": 54.43,
+"lat": 36.84,
+"kind": "city"
+},
+{
+"name": "Goryeong",
+"lon": 128.26,
+"lat": 35.73,
+"kind": "city"
+},
+{
+"name": "Gimhae",
+"lon": 128.88,
+"lat": 35.23,
+"kind": "city"
+},
+{
+"name": "Gotland",
+"lon": 18.5,
+"lat": 57.5,
+"kind": "island",
+"r": 70
+},
+{
+"name": "Granada",
+"lon": -3.6,
+"lat": 37.18,
+"kind": "city"
+},
+{
+"name": "Grand Canal",
+"lon": 117.5,
+"lat": 34.5,
+"kind": "river",
+"r": 800
+},
+{
+"name": "Grand River",
+"lon": -80.3,
+"lat": 43.1,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Great Lakes",
+"lon": -84.0,
+"lat": 45.0,
+"kind": "lake",
+"r": 700
+},
+{
+"name": "Great Wall",
+"lon": 110.0,
+"lat": 39.5,
+"kind": "site"
+},
+{
+"name": "Great Zimbabwe",
+"aliases": [
+"Great Enclosure"
+],
+"lon": 30.93,
+"lat": -20.27,
+"kind": "site"
+},
+{
+"name": "Greece",
+"lon": 22.0,
+"lat": 39.0,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Greenland",
+"lon": -42.0,
+"lat": 72.0,
+"kind": "island",
+"r": 1200
+},
+{
+"name": "Eastern Settlement",
+"lon": -45.5,
+"lat": 61.0,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Western Settlement",
+"lon": -50.5,
+"lat": 64.2,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Grunwald",
+"aliases": [
+"Tannenberg"
+],
+"lon": 20.12,
+"lat": 53.48,
+"kind": "site"
+},
+{
+"name": "Guadalete",
+"lon": -5.9,
+"lat": 36.6,
+"kind": "site"
+},
+{
+"name": "Guam",
+"lon": 144.79,
+"lat": 13.44,
+"kind": "island"
+},
+{
+"name": "Guanahani",
+"aliases": [
+"San Salvador"
+],
+"lon": -74.5,
+"lat": 24.05,
+"kind": "island"
+},
+{
+"name": "Lake Guatavita",
+"aliases": [
+"Guatavita"
+],
+"lon": -73.78,
+"lat": 4.98,
+"kind": "lake"
+},
+{
+"name": "Guatemala",
+"lon": -90.3,
+"lat": 15.5,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Guimaraes",
+"lon": -8.29,
+"lat": 41.44,
+"kind": "city"
+},
+{
+"name": "Guinea",
+"lon": -10.0,
+"lat": 10.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "New Guinea",
+"lon": 143.0,
+"lat": -5.5,
+"kind": "island",
+"r": 1000
+},
+{
+"name": "Gujarat",
+"lon": 71.5,
+"lat": 22.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Gulbarga",
+"lon": 76.83,
+"lat": 17.33,
+"kind": "city"
+},
+{
+"name": "Gundeshapur",
+"lon": 48.52,
+"lat": 32.28,
+"kind": "city"
+},
+{
+"name": "Gungnae",
+"aliases": [
+"Ji'an"
+],
+"lon": 126.18,
+"lat": 41.13,
+"kind": "city"
+},
+{
+"name": "Gur-e Amir",
+"lon": 66.969,
+"lat": 39.649,
+"kind": "site"
+},
+{
+"name": "Gurganj",
+"aliases": [
+"Urgench"
+],
+"lon": 59.15,
+"lat": 42.33,
+"kind": "city"
+},
+{
+"name": "Gwalior",
+"lon": 78.18,
+"lat": 26.22,
+"kind": "city"
+},
+{
+"name": "Gwanghwamun",
+"lon": 126.977,
+"lat": 37.576,
+"kind": "site"
+},
+{
+"name": "Gyeongbokgung",
+"lon": 126.977,
+"lat": 37.579,
+"kind": "site"
+},
+{
+"name": "Gyeongju",
+"aliases": [
+"Seorabeol"
+],
+"lon": 129.22,
+"lat": 35.84,
+"kind": "city"
+},
+{
+"name": "Bulguksa",
+"lon": 129.33,
+"lat": 35.79,
+"kind": "site"
+},
+{
+"name": "Seokguram",
+"lon": 129.35,
+"lat": 35.79,
+"kind": "site"
+},
+{
+"name": "Cheomseongdae",
+"lon": 129.219,
+"lat": 35.835,
+"kind": "site"
+},
+{
+"name": "Haeinsa",
+"lon": 128.1,
+"lat": 35.8,
+"kind": "site"
+},
+{
+"name": "Hakata",
+"lon": 130.42,
+"lat": 33.59,
+"kind": "city"
+},
+{
+"name": "Hakata Bay",
+"lon": 130.35,
+"lat": 33.65,
+"kind": "sea"
+},
+{
+"name": "Hama",
+"lon": 36.75,
+"lat": 35.13,
+"kind": "city"
+},
+{
+"name": "Hamadan",
+"lon": 48.51,
+"lat": 34.8,
+"kind": "city"
+},
+{
+"name": "Hamburg",
+"lon": 9.99,
+"lat": 53.55,
+"kind": "city"
+},
+{
+"name": "Hampi",
+"aliases": [
+"Vijayanagara",
+"Vijayanagar"
+],
+"lon": 76.46,
+"lat": 15.33,
+"kind": "city"
+},
+{
+"name": "Han River",
+"lon": 127.5,
+"lat": 37.5,
+"kind": "river",
+"r": 250
+},
+{
+"name": "Hangzhou",
+"aliases": [
+"Lin'an"
+],
+"lon": 120.16,
+"lat": 30.27,
+"kind": "city"
+},
+{
+"name": "Hanoi",
+"aliases": [
+"Thang Long",
+"Thăng Long"
+],
+"lon": 105.85,
+"lat": 21.03,
+"kind": "city"
+},
+{
+"name": "Hanseong",
+"aliases": [
+"Wiryeseong"
+],
+"lon": 127.12,
+"lat": 37.52,
+"kind": "city"
+},
+{
+"name": "Harar",
+"lon": 42.12,
+"lat": 9.31,
+"kind": "city"
+},
+{
+"name": "Harlech",
+"lon": -4.11,
+"lat": 52.86,
+"kind": "city"
+},
+{
+"name": "Hastings",
+"lon": 0.487,
+"lat": 50.912,
+"kind": "site"
+},
+{
+"name": "Hattin",
+"aliases": [
+"Horns of Hattin"
+],
+"lon": 35.45,
+"lat": 32.8,
+"kind": "site"
+},
+{
+"name": "Hawaii",
+"aliases": [
+"Hawai'i"
+],
+"lon": -157.0,
+"lat": 20.5,
+"kind": "island",
+"r": 300
+},
+{
+"name": "Hebei",
+"lon": 115.0,
+"lat": 38.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Hebrides",
+"aliases": [
+"Western Isles"
+],
+"lon": -6.8,
+"lat": 57.5,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Hedeby",
+"lon": 9.57,
+"lat": 54.49,
+"kind": "city"
+},
+{
+"name": "Heilongjiang",
+"lon": 127.0,
+"lat": 48.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Hejaz",
+"aliases": [
+"Hijaz"
+],
+"lon": 39.5,
+"lat": 24.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Helluland",
+"lon": -65.0,
+"lat": 63.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Henan",
+"lon": 113.6,
+"lat": 34.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Herat",
+"lon": 62.2,
+"lat": 34.35,
+"kind": "city"
+},
+{
+"name": "Himalayas",
+"lon": 84.0,
+"lat": 28.5,
+"kind": "mountain",
+"r": 1200
+},
+{
+"name": "Himyar",
+"lon": 44.2,
+"lat": 14.5,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Hindu Kush",
+"lon": 70.0,
+"lat": 35.5,
+"kind": "mountain",
+"r": 400
+},
+{
+"name": "Hippo",
+"aliases": [
+"Hippo Regius",
+"Annaba"
+],
+"lon": 7.76,
+"lat": 36.88,
+"kind": "city"
+},
+{
+"name": "Mount Hira",
+"aliases": [
+"Hira"
+],
+"lon": 39.86,
+"lat": 21.46,
+"kind": "site"
+},
+{
+"name": "Hispaniola",
+"lon": -71.0,
+"lat": 19.0,
+"kind": "island",
+"r": 350
+},
+{
+"name": "Hoan Kiem Lake",
+"lon": 105.852,
+"lat": 21.029,
+"kind": "lake"
+},
+{
+"name": "Holland",
+"lon": 4.6,
+"lat": 52.3,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Holy Land",
+"lon": 35.2,
+"lat": 31.7,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Honduras",
+"lon": -86.5,
+"lat": 15.0,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Hong Kong",
+"lon": 114.17,
+"lat": 22.32,
+"kind": "city"
+},
+{
+"name": "Horn of Africa",
+"lon": 45.0,
+"lat": 8.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "Hormuz",
+"lon": 56.46,
+"lat": 27.09,
+"kind": "city"
+},
+{
+"name": "Horyuji",
+"aliases": [
+"Horyu-ji"
+],
+"lon": 135.73,
+"lat": 34.61,
+"kind": "site"
+},
+{
+"name": "Huai River",
+"lon": 117.0,
+"lat": 32.8,
+"kind": "river",
+"r": 500
+},
+{
+"name": "Huari",
+"aliases": [
+"Wari"
+],
+"lon": -74.2,
+"lat": -12.97,
+"kind": "site"
+},
+{
+"name": "Huarmey",
+"aliases": [
+"El Castillo de Huarmey"
+],
+"lon": -78.15,
+"lat": -10.07,
+"kind": "site"
+},
+{
+"name": "Huaca Rajada",
+"lon": -79.6,
+"lat": -6.8,
+"kind": "site"
+},
+{
+"name": "Sipan",
+"lon": -79.6,
+"lat": -6.8,
+"kind": "site"
+},
+{
+"name": "Hudaybiyya",
+"lon": 39.6,
+"lat": 21.44,
+"kind": "site"
+},
+{
+"name": "Hue",
+"lon": 107.58,
+"lat": 16.46,
+"kind": "city"
+},
+{
+"name": "Huining",
+"lon": 126.96,
+"lat": 45.51,
+"kind": "city"
+},
+{
+"name": "Hungary",
+"lon": 19.5,
+"lat": 47.2,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Hunza",
+"lon": 74.6,
+"lat": 36.3,
+"kind": "region"
+},
+{
+"name": "Husuni Kubwa",
+"lon": 39.51,
+"lat": -8.95,
+"kind": "site"
+},
+{
+"name": "Hvalsey",
+"lon": -45.35,
+"lat": 60.82,
+"kind": "site"
+},
+{
+"name": "Iberia",
+"aliases": [
+"Iberian Peninsula"
+],
+"lon": -4.0,
+"lat": 40.0,
+"kind": "region",
+"r": 600
+},
+{
+"name": "Iceland",
+"lon": -19.0,
+"lat": 65.0,
+"kind": "island",
+"r": 250
+},
+{
+"name": "Ife",
+"aliases": [
+"Ile-Ife"
+],
+"lon": 4.56,
+"lat": 7.48,
+"kind": "city"
+},
+{
+"name": "Ifriqiya",
+"lon": 9.5,
+"lat": 35.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Igbo-Ukwu",
+"lon": 7.02,
+"lat": 6.02,
+"kind": "site"
+},
+{
+"name": "Igboland",
+"lon": 7.3,
+"lat": 5.8,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Ile-de-France",
+"lon": 2.5,
+"lat": 48.7,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Ili",
+"aliases": [
+"Ili valley"
+],
+"lon": 79.0,
+"lat": 43.8,
+"kind": "river",
+"r": 500
+},
+{
+"name": "Illinois",
+"lon": -89.0,
+"lat": 40.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Lake Ilmen",
+"aliases": [
+"Ilmen"
+],
+"lon": 31.3,
+"lat": 58.27,
+"kind": "lake"
+},
+{
+"name": "Ilopango",
+"lon": -89.05,
+"lat": 13.67,
+"kind": "mountain"
+},
+{
+"name": "India",
+"aliases": [
+"North India",
+"South India"
+],
+"lon": 79.0,
+"lat": 22.0,
+"kind": "country",
+"r": 1500
+},
+{
+"name": "Indonesia",
+"lon": 115.0,
+"lat": -2.0,
+"kind": "country",
+"r": 1800
+},
+{
+"name": "Indus",
+"lon": 70.0,
+"lat": 28.0,
+"kind": "river",
+"r": 1300
+},
+{
+"name": "Indian Ocean",
+"lon": 75.0,
+"lat": -10.0,
+"kind": "sea",
+"r": 4000
+},
+{
+"name": "Iona",
+"lon": -6.41,
+"lat": 56.33,
+"kind": "island"
+},
+{
+"name": "Iran",
+"lon": 53.0,
+"lat": 32.5,
+"kind": "country",
+"r": 900
+},
+{
+"name": "Iranian plateau",
+"lon": 57.0,
+"lat": 33.0,
+"kind": "region",
+"r": 900
+},
+{
+"name": "Iraq",
+"lon": 44.0,
+"lat": 33.0,
+"kind": "country",
+"r": 400
+},
+{
+"name": "Ireland",
+"lon": -8.0,
+"lat": 53.4,
+"kind": "island",
+"r": 250
+},
+{
+"name": "Irrawaddy",
+"lon": 95.5,
+"lat": 20.0,
+"kind": "river",
+"r": 900
+},
+{
+"name": "Isfahan",
+"lon": 51.67,
+"lat": 32.65,
+"kind": "city"
+},
+{
+"name": "Isle of Man",
+"lon": -4.5,
+"lat": 54.23,
+"kind": "island",
+"r": 30
+},
+{
+"name": "Issyk-Kul",
+"aliases": [
+"Lake Issyk-Kul"
+],
+"lon": 77.3,
+"lat": 42.4,
+"kind": "lake",
+"r": 100
+},
+{
+"name": "Istakhr",
+"lon": 52.9,
+"lat": 29.98,
+"kind": "city"
+},
+{
+"name": "Italy",
+"lon": 12.5,
+"lat": 42.8,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Izu",
+"lon": 139.0,
+"lat": 34.9,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Jaen",
+"lon": -3.79,
+"lat": 37.77,
+"kind": "city"
+},
+{
+"name": "Jaffa",
+"lon": 34.75,
+"lat": 32.05,
+"kind": "city"
+},
+{
+"name": "Jamaica",
+"lon": -77.3,
+"lat": 18.1,
+"kind": "island",
+"r": 120
+},
+{
+"name": "Jambi",
+"lon": 103.61,
+"lat": -1.61,
+"kind": "city"
+},
+{
+"name": "Japan",
+"lon": 138.0,
+"lat": 36.5,
+"kind": "country",
+"r": 900
+},
+{
+"name": "Jarrow",
+"lon": -1.48,
+"lat": 54.98,
+"kind": "city"
+},
+{
+"name": "Jaunpur",
+"lon": 82.68,
+"lat": 25.75,
+"kind": "city"
+},
+{
+"name": "Java",
+"lon": 110.0,
+"lat": -7.4,
+"kind": "island",
+"r": 500
+},
+{
+"name": "Jazira",
+"lon": 41.0,
+"lat": 36.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Jeddah",
+"lon": 39.17,
+"lat": 21.49,
+"kind": "city"
+},
+{
+"name": "Jelling",
+"lon": 9.42,
+"lat": 55.76,
+"kind": "site"
+},
+{
+"name": "Jequetepeque",
+"lon": -79.4,
+"lat": -7.2,
+"kind": "region"
+},
+{
+"name": "Jerusalem",
+"lon": 35.23,
+"lat": 31.78,
+"kind": "city"
+},
+{
+"name": "Holy Sepulchre",
+"lon": 35.2296,
+"lat": 31.7784,
+"kind": "site"
+},
+{
+"name": "Jezreel Valley",
+"aliases": [
+"Jezreel"
+],
+"lon": 35.3,
+"lat": 32.6,
+"kind": "region",
+"r": 30
+},
+{
+"name": "Jhelum",
+"lon": 73.5,
+"lat": 32.5,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Yangzhou",
+"aliases": [
+"Jiangdu"
+],
+"lon": 119.42,
+"lat": 32.39,
+"kind": "city"
+},
+{
+"name": "Nanjing",
+"aliases": [
+"Jiankang",
+"Jianye"
+],
+"lon": 118.78,
+"lat": 32.06,
+"kind": "city"
+},
+{
+"name": "Jingdezhen",
+"lon": 117.18,
+"lat": 29.27,
+"kind": "city"
+},
+{
+"name": "Jibal",
+"lon": 48.0,
+"lat": 34.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Johor",
+"lon": 103.5,
+"lat": 2.0,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Jokhang",
+"lon": 91.13,
+"lat": 29.65,
+"kind": "site"
+},
+{
+"name": "Ramoche",
+"lon": 91.13,
+"lat": 29.66,
+"kind": "site"
+},
+{
+"name": "Potala",
+"lon": 91.117,
+"lat": 29.658,
+"kind": "site"
+},
+{
+"name": "Samye",
+"lon": 91.5,
+"lat": 29.33,
+"kind": "site"
+},
+{
+"name": "Jordan",
+"lon": 35.55,
+"lat": 32.2,
+"kind": "river",
+"r": 100
+},
+{
+"name": "Junagadh",
+"lon": 70.46,
+"lat": 21.52,
+"kind": "city"
+},
+{
+"name": "Jyotirmath",
+"lon": 79.56,
+"lat": 30.56,
+"kind": "city"
+},
+{
+"name": "Kaaba",
+"lon": 39.826,
+"lat": 21.4225,
+"kind": "site"
+},
+{
+"name": "Kabul",
+"lon": 69.18,
+"lat": 34.53,
+"kind": "city"
+},
+{
+"name": "Kabylie",
+"aliases": [
+"Little Kabylie"
+],
+"lon": 4.5,
+"lat": 36.6,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Kaifeng",
+"aliases": [
+"Bian",
+"Bianjing"
+],
+"lon": 114.31,
+"lat": 34.8,
+"kind": "city"
+},
+{
+"name": "Kailash",
+"aliases": [
+"Mount Kailash"
+],
+"lon": 81.31,
+"lat": 31.07,
+"kind": "mountain"
+},
+{
+"name": "Kailasanatha",
+"lon": 79.69,
+"lat": 12.84,
+"kind": "site"
+},
+{
+"name": "Kairouan",
+"lon": 10.1,
+"lat": 35.68,
+"kind": "city"
+},
+{
+"name": "Kalasan",
+"lon": 110.47,
+"lat": -7.77,
+"kind": "site"
+},
+{
+"name": "Kaladi",
+"lon": 76.44,
+"lat": 10.17,
+"kind": "city"
+},
+{
+"name": "Kalinga",
+"lon": 85.5,
+"lat": 20.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Kalinganagara",
+"lon": 84.05,
+"lat": 18.6,
+"kind": "city"
+},
+{
+"name": "Kalinganagari",
+"aliases": [
+"Sisupalgarh"
+],
+"lon": 85.86,
+"lat": 20.23,
+"kind": "city"
+},
+{
+"name": "Kalka River",
+"aliases": [
+"Kalka"
+],
+"lon": 37.6,
+"lat": 47.3,
+"kind": "river",
+"r": 80
+},
+{
+"name": "Kalmar",
+"lon": 16.36,
+"lat": 56.66,
+"kind": "city"
+},
+{
+"name": "Kamakura",
+"lon": 139.55,
+"lat": 35.32,
+"kind": "city"
+},
+{
+"name": "Kampili",
+"lon": 76.6,
+"lat": 15.4,
+"kind": "city"
+},
+{
+"name": "Kannauj",
+"aliases": [
+"Kanauj",
+"Kanyakubja"
+],
+"lon": 79.92,
+"lat": 27.05,
+"kind": "city"
+},
+{
+"name": "Kanchipuram",
+"aliases": [
+"Kanchi"
+],
+"lon": 79.7,
+"lat": 12.83,
+"kind": "city"
+},
+{
+"name": "Kanem",
+"lon": 15.5,
+"lat": 14.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Kano",
+"lon": 8.52,
+"lat": 12.0,
+"kind": "city"
+},
+{
+"name": "Ordu-Baliq",
+"aliases": [
+"Karabalgasun"
+],
+"lon": 102.66,
+"lat": 47.43,
+"kind": "city"
+},
+{
+"name": "Karakorum",
+"lon": 102.83,
+"lat": 47.2,
+"kind": "city"
+},
+{
+"name": "Karbala",
+"lon": 44.02,
+"lat": 32.62,
+"kind": "city"
+},
+{
+"name": "Karnataka",
+"lon": 76.0,
+"lat": 14.5,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Kartarpur",
+"lon": 75.02,
+"lat": 32.08,
+"kind": "city"
+},
+{
+"name": "Kartli",
+"lon": 44.3,
+"lat": 41.9,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Kashgar",
+"lon": 75.99,
+"lat": 39.47,
+"kind": "city"
+},
+{
+"name": "Kashmir",
+"lon": 75.0,
+"lat": 34.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Kath",
+"lon": 61.0,
+"lat": 41.4,
+"kind": "city"
+},
+{
+"name": "Kaupang",
+"lon": 10.03,
+"lat": 59.06,
+"kind": "site"
+},
+{
+"name": "Kaushambi",
+"lon": 81.38,
+"lat": 25.34,
+"kind": "city"
+},
+{
+"name": "Kaveri",
+"aliases": [
+"Kaveri delta"
+],
+"lon": 78.5,
+"lat": 11.5,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Kayseri",
+"lon": 35.49,
+"lat": 38.73,
+"kind": "city"
+},
+{
+"name": "Kazakhstan",
+"lon": 67.0,
+"lat": 48.0,
+"kind": "country",
+"r": 1200
+},
+{
+"name": "Kazan",
+"lon": 49.11,
+"lat": 55.8,
+"kind": "city"
+},
+{
+"name": "Kedah",
+"lon": 100.5,
+"lat": 6.0,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Kedarnath",
+"lon": 79.07,
+"lat": 30.73,
+"kind": "site"
+},
+{
+"name": "Kediri",
+"lon": 112.01,
+"lat": -7.82,
+"kind": "city"
+},
+{
+"name": "Kedu",
+"lon": 110.2,
+"lat": -7.5,
+"kind": "region",
+"r": 40
+},
+{
+"name": "Kedukan Bukit",
+"lon": 104.73,
+"lat": -2.98,
+"kind": "site"
+},
+{
+"name": "Kent",
+"lon": 0.8,
+"lat": 51.2,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Kerala",
+"lon": 76.3,
+"lat": 10.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Shahrisabz",
+"aliases": [
+"Kesh"
+],
+"lon": 66.83,
+"lat": 39.06,
+"kind": "city"
+},
+{
+"name": "Khami",
+"lon": 28.38,
+"lat": -20.16,
+"kind": "site"
+},
+{
+"name": "Khara-Khoto",
+"lon": 101.15,
+"lat": 41.75,
+"kind": "site"
+},
+{
+"name": "Khartoum",
+"lon": 32.53,
+"lat": 15.5,
+"kind": "city"
+},
+{
+"name": "Khingan",
+"aliases": [
+"Greater Khingan"
+],
+"lon": 120.0,
+"lat": 47.0,
+"kind": "mountain",
+"r": 600
+},
+{
+"name": "Khorasan",
+"aliases": [
+"Khurasan"
+],
+"lon": 59.0,
+"lat": 35.5,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Khorat plateau",
+"aliases": [
+"Khorat"
+],
+"lon": 103.0,
+"lat": 15.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Khwarazm",
+"lon": 60.5,
+"lat": 41.5,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Kiev",
+"aliases": [
+"Kyiv"
+],
+"lon": 30.52,
+"lat": 50.45,
+"kind": "city"
+},
+{
+"name": "Kilwa",
+"aliases": [
+"Kilwa Kisiwani"
+],
+"lon": 39.51,
+"lat": -8.96,
+"kind": "city"
+},
+{
+"name": "Kinkakuji",
+"lon": 135.729,
+"lat": 35.039,
+"kind": "site"
+},
+{
+"name": "Ginkakuji",
+"lon": 135.798,
+"lat": 35.027,
+"kind": "site"
+},
+{
+"name": "Ryoanji",
+"lon": 135.718,
+"lat": 35.034,
+"kind": "site"
+},
+{
+"name": "Kirina",
+"lon": -7.95,
+"lat": 12.85,
+"kind": "site"
+},
+{
+"name": "Kleidion",
+"lon": 23.0,
+"lat": 41.35,
+"kind": "site"
+},
+{
+"name": "Kollam",
+"aliases": [
+"Quilon"
+],
+"lon": 76.6,
+"lat": 8.89,
+"kind": "city"
+},
+{
+"name": "Konark",
+"lon": 86.09,
+"lat": 19.89,
+"kind": "site"
+},
+{
+"name": "Konigsberg",
+"lon": 20.51,
+"lat": 54.71,
+"kind": "city"
+},
+{
+"name": "Konya",
+"aliases": [
+"Iconium"
+],
+"lon": 32.48,
+"lat": 37.87,
+"kind": "city"
+},
+{
+"name": "Korea",
+"aliases": [
+"North Korea",
+"South Korea"
+],
+"lon": 127.5,
+"lat": 37.5,
+"kind": "country",
+"r": 450
+},
+{
+"name": "Korea Strait",
+"lon": 129.0,
+"lat": 34.5,
+"kind": "sea",
+"r": 80
+},
+{
+"name": "Kosovo",
+"lon": 20.9,
+"lat": 42.6,
+"kind": "region",
+"r": 70
+},
+{
+"name": "Kosovo Polje",
+"lon": 21.1,
+"lat": 42.66,
+"kind": "site"
+},
+{
+"name": "Kose Dag",
+"aliases": [
+"Köse Dağ"
+],
+"lon": 38.0,
+"lat": 40.05,
+"kind": "site"
+},
+{
+"name": "Kosrae",
+"lon": 162.97,
+"lat": 5.32,
+"kind": "island"
+},
+{
+"name": "Kota Kapur",
+"lon": 105.88,
+"lat": -2.2,
+"kind": "site"
+},
+{
+"name": "Koumbi Saleh",
+"lon": -7.99,
+"lat": 15.77,
+"kind": "site"
+},
+{
+"name": "Koutoubia",
+"lon": -7.993,
+"lat": 31.624,
+"kind": "site"
+},
+{
+"name": "Krak des Chevaliers",
+"aliases": [
+"Krak"
+],
+"lon": 36.29,
+"lat": 34.76,
+"kind": "site"
+},
+{
+"name": "Krakow",
+"aliases": [
+"Kraków"
+],
+"lon": 19.94,
+"lat": 50.06,
+"kind": "city"
+},
+{
+"name": "Kremlin",
+"lon": 37.617,
+"lat": 55.752,
+"kind": "site"
+},
+{
+"name": "Kremnica",
+"lon": 18.92,
+"lat": 48.7,
+"kind": "city"
+},
+{
+"name": "Krewo",
+"lon": 26.15,
+"lat": 54.31,
+"kind": "city"
+},
+{
+"name": "Krishna river",
+"lon": 78.5,
+"lat": 16.4,
+"kind": "river",
+"r": 650
+},
+{
+"name": "Kucha",
+"lon": 82.96,
+"lat": 41.72,
+"kind": "city"
+},
+{
+"name": "Kufa",
+"lon": 44.4,
+"lat": 32.03,
+"kind": "city"
+},
+{
+"name": "Kukawa",
+"lon": 13.57,
+"lat": 12.92,
+"kind": "city"
+},
+{
+"name": "Kulikovo",
+"lon": 38.66,
+"lat": 53.66,
+"kind": "site"
+},
+{
+"name": "Kush",
+"lon": 32.5,
+"lat": 19.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Kutaisi",
+"lon": 42.7,
+"lat": 42.27,
+"kind": "city"
+},
+{
+"name": "Kutna Hora",
+"lon": 15.27,
+"lat": 49.95,
+"kind": "city"
+},
+{
+"name": "Kyoto",
+"aliases": [
+"Heian-kyo"
+],
+"lon": 135.76,
+"lat": 35.01,
+"kind": "city"
+},
+{
+"name": "Kyrgyzstan",
+"lon": 74.5,
+"lat": 41.5,
+"kind": "country",
+"r": 300
+},
+{
+"name": "L'Anse aux Meadows",
+"aliases": [
+"L'Anse"
+],
+"lon": -55.53,
+"lat": 51.6,
+"kind": "site"
+},
+{
+"name": "Labrador",
+"lon": -61.0,
+"lat": 54.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Lake Ladoga",
+"aliases": [
+"Ladoga"
+],
+"lon": 31.5,
+"lat": 61.0,
+"kind": "lake",
+"r": 100
+},
+{
+"name": "Staraya Ladoga",
+"lon": 32.3,
+"lat": 60.0,
+"kind": "city"
+},
+{
+"name": "Lagny",
+"lon": 2.71,
+"lat": 48.87,
+"kind": "city"
+},
+{
+"name": "Lagos",
+"lon": -8.67,
+"lat": 37.1,
+"kind": "city"
+},
+{
+"name": "Laguna de Bay",
+"lon": 121.25,
+"lat": 14.38,
+"kind": "lake"
+},
+{
+"name": "Lahore",
+"lon": 74.34,
+"lat": 31.55,
+"kind": "city"
+},
+{
+"name": "Lake Texcoco",
+"lon": -99.0,
+"lat": 19.45,
+"kind": "lake",
+"r": 20
+},
+{
+"name": "Texcoco",
+"lon": -98.88,
+"lat": 19.51,
+"kind": "city"
+},
+{
+"name": "Lalibela",
+"aliases": [
+"Roha"
+],
+"lon": 39.05,
+"lat": 12.03,
+"kind": "city"
+},
+{
+"name": "Lambayeque",
+"lon": -79.91,
+"lat": -6.7,
+"kind": "city"
+},
+{
+"name": "Lamu",
+"lon": 40.9,
+"lat": -2.27,
+"kind": "city"
+},
+{
+"name": "Languedoc",
+"lon": 3.5,
+"lat": 43.6,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Sri Lanka",
+"aliases": [
+"Lanka"
+],
+"lon": 80.7,
+"lat": 7.8,
+"kind": "island",
+"r": 250
+},
+{
+"name": "Laos",
+"lon": 103.0,
+"lat": 18.5,
+"kind": "country",
+"r": 400
+},
+{
+"name": "Lapaha",
+"aliases": [
+"Mu'a",
+"Muʻa"
+],
+"lon": -175.03,
+"lat": -21.14,
+"kind": "site"
+},
+{
+"name": "Haʻamonga",
+"aliases": [
+"Ha'amonga"
+],
+"lon": -175.05,
+"lat": -21.13,
+"kind": "site"
+},
+{
+"name": "Largs",
+"lon": -4.87,
+"lat": 55.79,
+"kind": "site"
+},
+{
+"name": "Las Navas de Tolosa",
+"aliases": [
+"Las Navas"
+],
+"lon": -3.58,
+"lat": 38.29,
+"kind": "site"
+},
+{
+"name": "Lazio",
+"lon": 12.7,
+"lat": 41.9,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Lechfeld",
+"lon": 10.9,
+"lat": 48.3,
+"kind": "site"
+},
+{
+"name": "Legnica",
+"lon": 16.16,
+"lat": 51.21,
+"kind": "city"
+},
+{
+"name": "Leluh",
+"lon": 163.03,
+"lat": 5.33,
+"kind": "site"
+},
+{
+"name": "Leon",
+"aliases": [
+"León"
+],
+"lon": -5.57,
+"lat": 42.6,
+"kind": "city"
+},
+{
+"name": "Lepanto",
+"lon": 21.83,
+"lat": 38.39,
+"kind": "site"
+},
+{
+"name": "Levant",
+"lon": 36.0,
+"lat": 33.5,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Lhasa",
+"lon": 91.11,
+"lat": 29.65,
+"kind": "city"
+},
+{
+"name": "Liao River",
+"lon": 122.5,
+"lat": 42.0,
+"kind": "river",
+"r": 500
+},
+{
+"name": "Liaodong",
+"lon": 122.5,
+"lat": 40.5,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Liaoning",
+"lon": 123.0,
+"lat": 41.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Libya",
+"lon": 17.0,
+"lat": 27.0,
+"kind": "country",
+"r": 800
+},
+{
+"name": "Lima",
+"lon": -77.04,
+"lat": -12.05,
+"kind": "city"
+},
+{
+"name": "Limpopo",
+"aliases": [
+"Limpopo valley"
+],
+"lon": 30.0,
+"lat": -22.5,
+"kind": "river",
+"r": 800
+},
+{
+"name": "Shashe-Limpopo basin",
+"aliases": [
+"Shashe"
+],
+"lon": 29.2,
+"lat": -22.2,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Lindisfarne",
+"lon": -1.8,
+"lat": 55.68,
+"kind": "island"
+},
+{
+"name": "Linguere",
+"lon": -15.12,
+"lat": 15.39,
+"kind": "city"
+},
+{
+"name": "Lisbon",
+"lon": -9.14,
+"lat": 38.72,
+"kind": "city"
+},
+{
+"name": "Lithuania",
+"lon": 24.0,
+"lat": 55.3,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Llullaillaco",
+"lon": -68.54,
+"lat": -24.72,
+"kind": "mountain"
+},
+{
+"name": "Loire",
+"lon": 0.5,
+"lat": 47.4,
+"kind": "river",
+"r": 450
+},
+{
+"name": "Lombardy",
+"lon": 9.7,
+"lat": 45.6,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Lombok",
+"lon": 116.3,
+"lat": -8.6,
+"kind": "island",
+"r": 60
+},
+{
+"name": "London",
+"lon": -0.13,
+"lat": 51.51,
+"kind": "city"
+},
+{
+"name": "Longmen",
+"aliases": [
+"Longmen Grottoes"
+],
+"lon": 112.47,
+"lat": 34.56,
+"kind": "site"
+},
+{
+"name": "Lopburi",
+"lon": 100.61,
+"lat": 14.8,
+"kind": "city"
+},
+{
+"name": "Lorraine",
+"lon": 6.2,
+"lat": 48.8,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Lothian",
+"lon": -3.0,
+"lat": 55.9,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Louisiana",
+"lon": -91.9,
+"lat": 31.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Low Countries",
+"lon": 4.5,
+"lat": 51.5,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Luang Prabang",
+"lon": 102.13,
+"lat": 19.89,
+"kind": "city"
+},
+{
+"name": "Wat Visoun",
+"lon": 102.137,
+"lat": 19.884,
+"kind": "site"
+},
+{
+"name": "Luanda",
+"lon": 13.23,
+"lat": -8.84,
+"kind": "city"
+},
+{
+"name": "Lubeck",
+"aliases": [
+"Lübeck"
+],
+"lon": 10.69,
+"lat": 53.87,
+"kind": "city"
+},
+{
+"name": "Lublin",
+"lon": 22.57,
+"lat": 51.25,
+"kind": "city"
+},
+{
+"name": "Lucena",
+"lon": -4.48,
+"lat": 37.41,
+"kind": "city"
+},
+{
+"name": "Lugou",
+"lon": 116.21,
+"lat": 39.85,
+"kind": "site"
+},
+{
+"name": "Luoyang",
+"lon": 112.45,
+"lat": 34.62,
+"kind": "city"
+},
+{
+"name": "Lusatia",
+"lon": 14.3,
+"lat": 51.5,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Lviv",
+"lon": 24.03,
+"lat": 49.84,
+"kind": "city"
+},
+{
+"name": "Lyon",
+"aliases": [
+"Lyons"
+],
+"lon": 4.84,
+"lat": 45.76,
+"kind": "city"
+},
+{
+"name": "Macau",
+"lon": 113.54,
+"lat": 22.2,
+"kind": "city"
+},
+{
+"name": "Macedonia",
+"aliases": [
+"North Macedonia"
+],
+"lon": 22.0,
+"lat": 41.2,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Machu Picchu",
+"lon": -72.545,
+"lat": -13.163,
+"kind": "site"
+},
+{
+"name": "Madagascar",
+"lon": 46.8,
+"lat": -19.0,
+"kind": "island",
+"r": 700
+},
+{
+"name": "Madeira",
+"lon": -16.95,
+"lat": 32.75,
+"kind": "island",
+"r": 40
+},
+{
+"name": "Nan Madol",
+"lon": 158.33,
+"lat": 6.84,
+"kind": "site"
+},
+{
+"name": "Madrid",
+"lon": -3.7,
+"lat": 40.42,
+"kind": "city"
+},
+{
+"name": "Madurai",
+"lon": 78.12,
+"lat": 9.93,
+"kind": "city"
+},
+{
+"name": "Magadha",
+"lon": 85.5,
+"lat": 25.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Maghreb",
+"aliases": [
+"Maghrib"
+],
+"lon": 0.0,
+"lat": 32.0,
+"kind": "region",
+"r": 1000
+},
+{
+"name": "Mahabalipuram",
+"aliases": [
+"Mamallapuram"
+],
+"lon": 80.19,
+"lat": 12.62,
+"kind": "city"
+},
+{
+"name": "Mahdia",
+"lon": 11.06,
+"lat": 35.5,
+"kind": "city"
+},
+{
+"name": "Maine",
+"lon": 0.2,
+"lat": 48.1,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Mainz",
+"lon": 8.27,
+"lat": 50.0,
+"kind": "city"
+},
+{
+"name": "Majorca",
+"lon": 3.0,
+"lat": 39.6,
+"kind": "island",
+"r": 60
+},
+{
+"name": "Malabar",
+"aliases": [
+"Malabar coast"
+],
+"lon": 75.8,
+"lat": 11.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Malacca",
+"aliases": [
+"Melaka"
+],
+"lon": 102.25,
+"lat": 2.2,
+"kind": "city"
+},
+{
+"name": "Strait of Malacca",
+"aliases": [
+"Malacca Strait"
+],
+"lon": 100.5,
+"lat": 3.5,
+"kind": "sea",
+"r": 400
+},
+{
+"name": "Malaga",
+"lon": -4.42,
+"lat": 36.72,
+"kind": "city"
+},
+{
+"name": "Malay Peninsula",
+"lon": 101.5,
+"lat": 5.0,
+"kind": "region",
+"r": 600
+},
+{
+"name": "Malaysia",
+"lon": 102.0,
+"lat": 4.0,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Malbork",
+"aliases": [
+"Marienburg"
+],
+"lon": 19.03,
+"lat": 54.04,
+"kind": "city"
+},
+{
+"name": "Maldives",
+"lon": 73.2,
+"lat": 3.2,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Mali",
+"aliases": [
+"Old Mali"
+],
+"lon": -4.0,
+"lat": 15.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Malindi",
+"lon": 40.12,
+"lat": -3.22,
+"kind": "city"
+},
+{
+"name": "Manyakheta",
+"aliases": [
+"Malkhed"
+],
+"lon": 77.16,
+"lat": 17.2,
+"kind": "city"
+},
+{
+"name": "Malta",
+"lon": 14.4,
+"lat": 35.9,
+"kind": "island",
+"r": 20
+},
+{
+"name": "Maluku",
+"aliases": [
+"Moluccas"
+],
+"lon": 128.0,
+"lat": -3.0,
+"kind": "island",
+"r": 500
+},
+{
+"name": "Malwa",
+"lon": 76.0,
+"lat": 23.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Manchuria",
+"lon": 126.0,
+"lat": 45.0,
+"kind": "region",
+"r": 800
+},
+{
+"name": "Manila",
+"lon": 120.98,
+"lat": 14.6,
+"kind": "city"
+},
+{
+"name": "Mansura",
+"aliases": [
+"Mansurah"
+],
+"lon": 31.38,
+"lat": 31.04,
+"kind": "city"
+},
+{
+"name": "Mantes",
+"lon": 1.72,
+"lat": 48.99,
+"kind": "city"
+},
+{
+"name": "Manzikert",
+"aliases": [
+"Malazgirt"
+],
+"lon": 42.54,
+"lat": 39.14,
+"kind": "site"
+},
+{
+"name": "Mapungubwe",
+"aliases": [
+"Mapungubwe Hill"
+],
+"lon": 29.37,
+"lat": -22.2,
+"kind": "site"
+},
+{
+"name": "Bambandyanalo",
+"lon": 29.36,
+"lat": -22.2,
+"kind": "site"
+},
+{
+"name": "Schroda",
+"lon": 29.35,
+"lat": -22.17,
+"kind": "site"
+},
+{
+"name": "Maragha",
+"aliases": [
+"Maragheh"
+],
+"lon": 46.24,
+"lat": 37.39,
+"kind": "city"
+},
+{
+"name": "Marajo",
+"lon": -49.5,
+"lat": -1.0,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Margat",
+"lon": 35.95,
+"lat": 35.15,
+"kind": "site"
+},
+{
+"name": "Marib",
+"lon": 45.33,
+"lat": 15.43,
+"kind": "city"
+},
+{
+"name": "Marib Dam",
+"lon": 45.27,
+"lat": 15.4,
+"kind": "site"
+},
+{
+"name": "Mariana Islands",
+"aliases": [
+"Marianas"
+],
+"lon": 145.5,
+"lat": 16.0,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Maritsa",
+"lon": 26.0,
+"lat": 41.9,
+"kind": "river",
+"r": 250
+},
+{
+"name": "Markland",
+"lon": -59.0,
+"lat": 53.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Sea of Marmara",
+"aliases": [
+"Marmara"
+],
+"lon": 28.2,
+"lat": 40.7,
+"kind": "sea",
+"r": 100
+},
+{
+"name": "Marquesas",
+"lon": -140.0,
+"lat": -9.5,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Marrakesh",
+"lon": -7.99,
+"lat": 31.63,
+"kind": "city"
+},
+{
+"name": "Marseille",
+"lon": 5.37,
+"lat": 43.3,
+"kind": "city"
+},
+{
+"name": "Martaban",
+"lon": 97.63,
+"lat": 16.53,
+"kind": "city"
+},
+{
+"name": "Masovia",
+"lon": 21.0,
+"lat": 52.5,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Masvingo",
+"lon": 30.83,
+"lat": -20.07,
+"kind": "city"
+},
+{
+"name": "Mataram",
+"lon": 110.4,
+"lat": -7.8,
+"kind": "city"
+},
+{
+"name": "Mathura",
+"lon": 77.67,
+"lat": 27.49,
+"kind": "city"
+},
+{
+"name": "Maule River",
+"aliases": [
+"Maule"
+],
+"lon": -71.5,
+"lat": -35.4,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Mauritania",
+"lon": -10.9,
+"lat": 20.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Mayapan",
+"lon": -89.46,
+"lat": 20.63,
+"kind": "site"
+},
+{
+"name": "Mazara",
+"lon": 12.59,
+"lat": 37.65,
+"kind": "city"
+},
+{
+"name": "Mecca",
+"lon": 39.83,
+"lat": 21.42,
+"kind": "city"
+},
+{
+"name": "Medina",
+"aliases": [
+"Yathrib"
+],
+"lon": 39.61,
+"lat": 24.47,
+"kind": "city"
+},
+{
+"name": "Prophet's Mosque",
+"lon": 39.611,
+"lat": 24.467,
+"kind": "site"
+},
+{
+"name": "Quba",
+"lon": 39.617,
+"lat": 24.439,
+"kind": "site"
+},
+{
+"name": "Mount Thawr",
+"lon": 39.85,
+"lat": 21.38,
+"kind": "site"
+},
+{
+"name": "Uhud",
+"lon": 39.61,
+"lat": 24.5,
+"kind": "site"
+},
+{
+"name": "Mediterranean",
+"lon": 18.0,
+"lat": 36.0,
+"kind": "sea",
+"r": 1800
+},
+{
+"name": "Mekong",
+"lon": 105.0,
+"lat": 15.0,
+"kind": "river",
+"r": 2000
+},
+{
+"name": "Mekong Delta",
+"aliases": [
+"Mekong delta"
+],
+"lon": 105.8,
+"lat": 9.8,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Meloria",
+"lon": 10.2,
+"lat": 43.55,
+"kind": "site"
+},
+{
+"name": "Melrose",
+"lon": -2.72,
+"lat": 55.6,
+"kind": "city"
+},
+{
+"name": "Mendut",
+"lon": 110.23,
+"lat": -7.6,
+"kind": "site"
+},
+{
+"name": "Merapi",
+"aliases": [
+"Mount Merapi"
+],
+"lon": 110.45,
+"lat": -7.54,
+"kind": "mountain"
+},
+{
+"name": "Mercia",
+"lon": -1.8,
+"lat": 52.6,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Meroe",
+"lon": 33.75,
+"lat": 16.94,
+"kind": "site"
+},
+{
+"name": "Merv",
+"lon": 62.19,
+"lat": 37.66,
+"kind": "city"
+},
+{
+"name": "Mesa Verde",
+"lon": -108.46,
+"lat": 37.18,
+"kind": "site"
+},
+{
+"name": "Mesoamerica",
+"lon": -94.0,
+"lat": 17.0,
+"kind": "region",
+"r": 1000
+},
+{
+"name": "Mesopotamia",
+"aliases": [
+"Upper Mesopotamia"
+],
+"lon": 44.0,
+"lat": 33.5,
+"kind": "region",
+"r": 450
+},
+{
+"name": "Messina",
+"lon": 15.55,
+"lat": 38.19,
+"kind": "city"
+},
+{
+"name": "Mexico",
+"lon": -102.0,
+"lat": 23.5,
+"kind": "country",
+"r": 1200
+},
+{
+"name": "New Mexico",
+"lon": -106.0,
+"lat": 34.5,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Valley of Mexico",
+"lon": -99.1,
+"lat": 19.4,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Gulf of Mexico",
+"lon": -90.0,
+"lat": 25.0,
+"kind": "sea",
+"r": 800
+},
+{
+"name": "Mexico City",
+"lon": -99.13,
+"lat": 19.43,
+"kind": "city"
+},
+{
+"name": "Michoacán",
+"lon": -101.9,
+"lat": 19.3,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Micronesia",
+"lon": 150.0,
+"lat": 7.0,
+"kind": "island",
+"r": 1500
+},
+{
+"name": "Middle East",
+"aliases": [
+"Near East"
+],
+"lon": 42.0,
+"lat": 30.0,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "Mikulcice",
+"lon": 17.06,
+"lat": 48.8,
+"kind": "site"
+},
+{
+"name": "Milan",
+"lon": 9.19,
+"lat": 45.46,
+"kind": "city"
+},
+{
+"name": "Milvian Bridge",
+"lon": 12.467,
+"lat": 41.935,
+"kind": "site"
+},
+{
+"name": "Mississippi",
+"aliases": [
+"Mississippi valley"
+],
+"lon": -90.5,
+"lat": 35.0,
+"kind": "river",
+"r": 1500
+},
+{
+"name": "Mixteca",
+"aliases": [
+"Mixtec highlands"
+],
+"lon": -97.7,
+"lat": 17.3,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Modon",
+"lon": 21.7,
+"lat": 36.82,
+"kind": "city"
+},
+{
+"name": "Mogadishu",
+"lon": 45.34,
+"lat": 2.05,
+"kind": "city"
+},
+{
+"name": "Mohacs",
+"aliases": [
+"Mohács"
+],
+"lon": 18.68,
+"lat": 45.99,
+"kind": "site"
+},
+{
+"name": "Mohi",
+"lon": 20.95,
+"lat": 47.95,
+"kind": "site"
+},
+{
+"name": "Molodi",
+"lon": 37.57,
+"lat": 55.28,
+"kind": "site"
+},
+{
+"name": "Mombasa",
+"lon": 39.67,
+"lat": -4.04,
+"kind": "city"
+},
+{
+"name": "Mongolia",
+"aliases": [
+"Inner Mongolia"
+],
+"lon": 103.0,
+"lat": 46.8,
+"kind": "country",
+"r": 900
+},
+{
+"name": "Mongolian plateau",
+"lon": 103.0,
+"lat": 46.0,
+"kind": "region",
+"r": 900
+},
+{
+"name": "Monghyr",
+"lon": 86.47,
+"lat": 25.37,
+"kind": "city"
+},
+{
+"name": "Monte Alban",
+"lon": -96.77,
+"lat": 17.04,
+"kind": "site"
+},
+{
+"name": "Montgisard",
+"lon": 34.87,
+"lat": 31.91,
+"kind": "site"
+},
+{
+"name": "Moquegua",
+"lon": -70.94,
+"lat": -17.19,
+"kind": "city"
+},
+{
+"name": "Moravia",
+"aliases": [
+"Great Moravia"
+],
+"lon": 17.0,
+"lat": 49.3,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Morea",
+"aliases": [
+"Peloponnese"
+],
+"lon": 22.2,
+"lat": 37.5,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Morocco",
+"lon": -6.0,
+"lat": 32.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Moscow",
+"lon": 37.62,
+"lat": 55.75,
+"kind": "city"
+},
+{
+"name": "Mosul",
+"lon": 43.13,
+"lat": 36.34,
+"kind": "city"
+},
+{
+"name": "Moulay Idriss",
+"aliases": [
+"Zerhoun"
+],
+"lon": -5.52,
+"lat": 34.06,
+"kind": "city"
+},
+{
+"name": "Mount Lu",
+"lon": 115.98,
+"lat": 29.56,
+"kind": "mountain"
+},
+{
+"name": "Moundville",
+"lon": -87.63,
+"lat": 33.0,
+"kind": "site"
+},
+{
+"name": "Mozambique",
+"lon": 35.0,
+"lat": -18.0,
+"kind": "country",
+"r": 900
+},
+{
+"name": "Multan",
+"lon": 71.47,
+"lat": 30.2,
+"kind": "city"
+},
+{
+"name": "Murcia",
+"lon": -1.13,
+"lat": 37.99,
+"kind": "city"
+},
+{
+"name": "Muret",
+"lon": 1.33,
+"lat": 43.46,
+"kind": "site"
+},
+{
+"name": "Musi River",
+"aliases": [
+"Musi"
+],
+"lon": 104.5,
+"lat": -2.9,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Myriokephalon",
+"lon": 31.4,
+"lat": 38.0,
+"kind": "site"
+},
+{
+"name": "My Son",
+"lon": 108.12,
+"lat": 15.76,
+"kind": "site"
+},
+{
+"name": "Mysore",
+"lon": 76.64,
+"lat": 12.3,
+"kind": "city"
+},
+{
+"name": "Mzab",
+"lon": 3.7,
+"lat": 32.5,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Nagapattinam",
+"lon": 79.84,
+"lat": 10.77,
+"kind": "city"
+},
+{
+"name": "Nagasaki",
+"lon": 129.87,
+"lat": 32.75,
+"kind": "city"
+},
+{
+"name": "Nahavand",
+"lon": 48.37,
+"lat": 34.19,
+"kind": "site"
+},
+{
+"name": "Najran",
+"lon": 44.13,
+"lat": 17.49,
+"kind": "city"
+},
+{
+"name": "Nakdong River",
+"aliases": [
+"Nakdong"
+],
+"lon": 128.5,
+"lat": 35.6,
+"kind": "river",
+"r": 250
+},
+{
+"name": "Nakhon Pathom",
+"lon": 100.06,
+"lat": 13.82,
+"kind": "city"
+},
+{
+"name": "Nalanda",
+"lon": 85.44,
+"lat": 25.14,
+"kind": "site"
+},
+{
+"name": "Nankana Sahib",
+"aliases": [
+"Talwandi"
+],
+"lon": 73.69,
+"lat": 31.45,
+"kind": "city"
+},
+{
+"name": "Nantes",
+"lon": -1.55,
+"lat": 47.22,
+"kind": "city"
+},
+{
+"name": "Naples",
+"lon": 14.25,
+"lat": 40.85,
+"kind": "city"
+},
+{
+"name": "Naqsh-e Rustam",
+"lon": 52.874,
+"lat": 29.988,
+"kind": "site"
+},
+{
+"name": "Nara",
+"aliases": [
+"Heijo-kyo"
+],
+"lon": 135.8,
+"lat": 34.69,
+"kind": "city"
+},
+{
+"name": "Nara basin",
+"lon": 135.8,
+"lat": 34.6,
+"kind": "region",
+"r": 20
+},
+{
+"name": "Todaiji",
+"lon": 135.84,
+"lat": 34.689,
+"kind": "site"
+},
+{
+"name": "Naranjo",
+"lon": -89.24,
+"lat": 17.13,
+"kind": "site"
+},
+{
+"name": "Narmada",
+"lon": 76.0,
+"lat": 22.3,
+"kind": "river",
+"r": 650
+},
+{
+"name": "Nazca",
+"aliases": [
+"Nasca"
+],
+"lon": -74.94,
+"lat": -14.83,
+"kind": "site"
+},
+{
+"name": "Navarre",
+"aliases": [
+"Upper Navarre",
+"Lower Navarre"
+],
+"lon": -1.65,
+"lat": 42.7,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Lake Nasser",
+"lon": 32.3,
+"lat": 22.6,
+"kind": "lake",
+"r": 150
+},
+{
+"name": "Nepal",
+"lon": 84.0,
+"lat": 28.3,
+"kind": "country",
+"r": 400
+},
+{
+"name": "Netherlands",
+"lon": 5.3,
+"lat": 52.1,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Neustria",
+"lon": 0.5,
+"lat": 48.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Neva",
+"lon": 30.6,
+"lat": 59.85,
+"kind": "river",
+"r": 40
+},
+{
+"name": "Newfoundland",
+"lon": -56.0,
+"lat": 49.0,
+"kind": "island",
+"r": 300
+},
+{
+"name": "New York",
+"lon": -75.5,
+"lat": 43.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Ngazargamu",
+"lon": 12.0,
+"lat": 13.08,
+"kind": "city"
+},
+{
+"name": "Niani",
+"lon": -8.37,
+"lat": 11.38,
+"kind": "city"
+},
+{
+"name": "Nicaea",
+"aliases": [
+"Iznik"
+],
+"lon": 29.72,
+"lat": 40.43,
+"kind": "city"
+},
+{
+"name": "Nicomedia",
+"lon": 29.92,
+"lat": 40.77,
+"kind": "city"
+},
+{
+"name": "Nicopolis",
+"lon": 24.9,
+"lat": 43.7,
+"kind": "site"
+},
+{
+"name": "Niger",
+"lon": 1.0,
+"lat": 14.0,
+"kind": "river",
+"r": 2000
+},
+{
+"name": "Niger Delta",
+"aliases": [
+"Niger delta"
+],
+"lon": 6.2,
+"lat": 5.0,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Nigeria",
+"lon": 8.0,
+"lat": 9.5,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Nile",
+"aliases": [
+"Nile valley"
+],
+"lon": 31.2,
+"lat": 26.0,
+"kind": "river",
+"r": 900
+},
+{
+"name": "Nineveh",
+"lon": 43.15,
+"lat": 36.36,
+"kind": "site"
+},
+{
+"name": "Nippur",
+"lon": 45.23,
+"lat": 32.13,
+"kind": "site"
+},
+{
+"name": "Nis",
+"aliases": [
+"Naissus"
+],
+"lon": 21.9,
+"lat": 43.32,
+"kind": "city"
+},
+{
+"name": "Nishapur",
+"lon": 58.8,
+"lat": 36.21,
+"kind": "city"
+},
+{
+"name": "Nisibis",
+"lon": 41.22,
+"lat": 37.07,
+"kind": "city"
+},
+{
+"name": "Nitra",
+"lon": 18.09,
+"lat": 48.31,
+"kind": "city"
+},
+{
+"name": "Niue",
+"lon": -169.87,
+"lat": -19.05,
+"kind": "island"
+},
+{
+"name": "Njimi",
+"lon": 15.5,
+"lat": 14.5,
+"kind": "city"
+},
+{
+"name": "Nordrsetur",
+"lon": -53.0,
+"lat": 70.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Normandy",
+"lon": 0.0,
+"lat": 49.0,
+"kind": "region",
+"r": 120
+},
+{
+"name": "North America",
+"lon": -100.0,
+"lat": 45.0,
+"kind": "region",
+"r": 3000
+},
+{
+"name": "Central America",
+"lon": -86.0,
+"lat": 13.0,
+"kind": "region",
+"r": 800
+},
+{
+"name": "South America",
+"lon": -60.0,
+"lat": -15.0,
+"kind": "region",
+"r": 3500
+},
+{
+"name": "North Sea",
+"lon": 3.0,
+"lat": 56.0,
+"kind": "sea",
+"r": 500
+},
+{
+"name": "Northumbria",
+"lon": -1.9,
+"lat": 55.0,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Norway",
+"lon": 10.0,
+"lat": 62.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Norwich",
+"lon": 1.3,
+"lat": 52.63,
+"kind": "city"
+},
+{
+"name": "Novgorod",
+"lon": 31.27,
+"lat": 58.52,
+"kind": "city"
+},
+{
+"name": "Novo Brdo",
+"lon": 21.45,
+"lat": 42.62,
+"kind": "city"
+},
+{
+"name": "Nri",
+"lon": 6.98,
+"lat": 6.17,
+"kind": "city"
+},
+{
+"name": "Nubia",
+"aliases": [
+"Lower Nubia"
+],
+"lon": 32.0,
+"lat": 20.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Nunavut",
+"lon": -90.0,
+"lat": 66.0,
+"kind": "region",
+"r": 1000
+},
+{
+"name": "Nuremberg",
+"lon": 11.08,
+"lat": 49.45,
+"kind": "city"
+},
+{
+"name": "Nuuk",
+"lon": -51.72,
+"lat": 64.18,
+"kind": "city"
+},
+{
+"name": "Oaxaca",
+"aliases": [
+"Oaxaca valley"
+],
+"lon": -96.73,
+"lat": 17.06,
+"kind": "region"
+},
+{
+"name": "Oc Eo",
+"lon": 105.15,
+"lat": 10.25,
+"kind": "site"
+},
+{
+"name": "Occitania",
+"lon": 2.0,
+"lat": 43.8,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Oder",
+"lon": 15.0,
+"lat": 52.0,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Odisha",
+"lon": 84.5,
+"lat": 20.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Offa's Dyke",
+"lon": -3.05,
+"lat": 52.5,
+"kind": "site"
+},
+{
+"name": "Ohio",
+"aliases": [
+"Ohio valley"
+],
+"lon": -85.0,
+"lat": 38.8,
+"kind": "river",
+"r": 700
+},
+{
+"name": "Ohrid",
+"lon": 20.8,
+"lat": 41.12,
+"kind": "city"
+},
+{
+"name": "Okinawa",
+"lon": 127.8,
+"lat": 26.5,
+"kind": "island",
+"r": 60
+},
+{
+"name": "Oklahoma",
+"lon": -97.5,
+"lat": 35.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Onon River",
+"aliases": [
+"Onon"
+],
+"lon": 110.5,
+"lat": 48.3,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Onondaga",
+"lon": -76.15,
+"lat": 43.0,
+"kind": "site"
+},
+{
+"name": "Ontario",
+"lon": -85.0,
+"lat": 50.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "Quebec",
+"lon": -71.5,
+"lat": 52.0,
+"kind": "region",
+"r": 800
+},
+{
+"name": "Ordos",
+"lon": 108.5,
+"lat": 39.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Orkhon",
+"aliases": [
+"Orkhon valley"
+],
+"lon": 102.8,
+"lat": 47.5,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Otuken",
+"aliases": [
+"Otuken highlands"
+],
+"lon": 101.5,
+"lat": 47.5,
+"kind": "mountain",
+"r": 150
+},
+{
+"name": "Orkney",
+"lon": -3.0,
+"lat": 59.0,
+"kind": "island",
+"r": 40
+},
+{
+"name": "Orleans",
+"aliases": [
+"Orléans"
+],
+"lon": 1.91,
+"lat": 47.9,
+"kind": "city"
+},
+{
+"name": "Osaka",
+"lon": 135.5,
+"lat": 34.69,
+"kind": "city"
+},
+{
+"name": "Oseberg",
+"lon": 10.43,
+"lat": 59.3,
+"kind": "site"
+},
+{
+"name": "Otlukbeli",
+"lon": 39.96,
+"lat": 39.97,
+"kind": "site"
+},
+{
+"name": "Otranto",
+"lon": 18.49,
+"lat": 40.15,
+"kind": "city"
+},
+{
+"name": "Otrar",
+"lon": 68.3,
+"lat": 42.85,
+"kind": "city"
+},
+{
+"name": "Ourique",
+"lon": -8.22,
+"lat": 37.65,
+"kind": "site"
+},
+{
+"name": "Oviedo",
+"lon": -5.85,
+"lat": 43.36,
+"kind": "city"
+},
+{
+"name": "Oxford",
+"lon": -1.26,
+"lat": 51.75,
+"kind": "city"
+},
+{
+"name": "Oxus",
+"aliases": [
+"Amu Darya"
+],
+"lon": 64.0,
+"lat": 39.0,
+"kind": "river",
+"r": 1000
+},
+{
+"name": "Oyo-Ile",
+"aliases": [
+"Old Oyo",
+"Oyo"
+],
+"lon": 4.13,
+"lat": 8.94,
+"kind": "city"
+},
+{
+"name": "Pachacamac",
+"lon": -76.9,
+"lat": -12.26,
+"kind": "site"
+},
+{
+"name": "Pachuca",
+"lon": -98.73,
+"lat": 20.12,
+"kind": "city"
+},
+{
+"name": "Pacific",
+"lon": -150.0,
+"lat": 0.0,
+"kind": "sea",
+"r": 6000
+},
+{
+"name": "Paderborn",
+"lon": 8.75,
+"lat": 51.72,
+"kind": "city"
+},
+{
+"name": "Padua",
+"lon": 11.88,
+"lat": 45.41,
+"kind": "city"
+},
+{
+"name": "Pakistan",
+"lon": 69.3,
+"lat": 30.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Palembang",
+"lon": 104.75,
+"lat": -2.99,
+"kind": "city"
+},
+{
+"name": "Telaga Batu",
+"lon": 104.77,
+"lat": -2.97,
+"kind": "site"
+},
+{
+"name": "Palenque",
+"aliases": [
+"Lakamha"
+],
+"lon": -92.05,
+"lat": 17.48,
+"kind": "site"
+},
+{
+"name": "Palermo",
+"lon": 13.36,
+"lat": 38.12,
+"kind": "city"
+},
+{
+"name": "Palestine",
+"lon": 35.0,
+"lat": 31.8,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Palma",
+"lon": 2.65,
+"lat": 39.57,
+"kind": "city"
+},
+{
+"name": "Palmyra",
+"lon": 38.27,
+"lat": 34.55,
+"kind": "city"
+},
+{
+"name": "Palos",
+"lon": -6.89,
+"lat": 37.23,
+"kind": "city"
+},
+{
+"name": "Pamirs",
+"lon": 73.0,
+"lat": 38.5,
+"kind": "mountain",
+"r": 250
+},
+{
+"name": "Pamplona",
+"lon": -1.64,
+"lat": 42.82,
+"kind": "city"
+},
+{
+"name": "Panipat",
+"lon": 76.97,
+"lat": 29.39,
+"kind": "site"
+},
+{
+"name": "Pannonia",
+"lon": 18.0,
+"lat": 46.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Paris",
+"lon": 2.35,
+"lat": 48.86,
+"kind": "city"
+},
+{
+"name": "Saint-Denis",
+"lon": 2.36,
+"lat": 48.94,
+"kind": "city"
+},
+{
+"name": "Parakrama Samudra",
+"lon": 81.0,
+"lat": 7.92,
+"kind": "lake"
+},
+{
+"name": "Parma",
+"lon": 10.33,
+"lat": 44.8,
+"kind": "city"
+},
+{
+"name": "Paropamisadae",
+"lon": 69.0,
+"lat": 34.5,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Samudera Pasai",
+"aliases": [
+"Samudra Pasai",
+"Pasai"
+],
+"lon": 97.15,
+"lat": 5.15,
+"kind": "city"
+},
+{
+"name": "Pataliputra",
+"aliases": [
+"Patna",
+"Kusumapura"
+],
+"lon": 85.14,
+"lat": 25.6,
+"kind": "city"
+},
+{
+"name": "Patay",
+"lon": 1.7,
+"lat": 48.05,
+"kind": "site"
+},
+{
+"name": "Pattadakal",
+"lon": 75.82,
+"lat": 15.95,
+"kind": "site"
+},
+{
+"name": "Lake Patzcuaro",
+"aliases": [
+"Lake Pátzcuaro"
+],
+"lon": -101.65,
+"lat": 19.58,
+"kind": "lake"
+},
+{
+"name": "Pavia",
+"lon": 9.16,
+"lat": 45.19,
+"kind": "city"
+},
+{
+"name": "Pearl River",
+"lon": 113.5,
+"lat": 23.0,
+"kind": "river",
+"r": 300
+},
+{
+"name": "Pec",
+"lon": 20.29,
+"lat": 42.66,
+"kind": "city"
+},
+{
+"name": "Lake Peipus",
+"aliases": [
+"Peipus"
+],
+"lon": 27.5,
+"lat": 58.7,
+"kind": "lake",
+"r": 60
+},
+{
+"name": "Pelagonia",
+"lon": 21.5,
+"lat": 41.1,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Pelusium",
+"lon": 32.57,
+"lat": 31.04,
+"kind": "city"
+},
+{
+"name": "Penjikent",
+"lon": 67.61,
+"lat": 39.49,
+"kind": "city"
+},
+{
+"name": "Pennsylvania",
+"lon": -77.5,
+"lat": 40.9,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Penukonda",
+"lon": 77.6,
+"lat": 14.08,
+"kind": "city"
+},
+{
+"name": "Perak",
+"lon": 101.0,
+"lat": 4.6,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Persia",
+"lon": 53.0,
+"lat": 32.5,
+"kind": "country",
+"r": 900
+},
+{
+"name": "Persian Gulf",
+"lon": 51.0,
+"lat": 27.0,
+"kind": "sea",
+"r": 500
+},
+{
+"name": "Perth",
+"lon": -3.43,
+"lat": 56.4,
+"kind": "city"
+},
+{
+"name": "Peru",
+"lon": -75.0,
+"lat": -9.5,
+"kind": "country",
+"r": 800
+},
+{
+"name": "Perugia",
+"lon": 12.39,
+"lat": 43.11,
+"kind": "city"
+},
+{
+"name": "Peten",
+"lon": -89.9,
+"lat": 16.9,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Pevensey",
+"lon": 0.34,
+"lat": 50.82,
+"kind": "city"
+},
+{
+"name": "Philadelphia",
+"lon": -75.16,
+"lat": 39.95,
+"kind": "city"
+},
+{
+"name": "Philippines",
+"lon": 122.0,
+"lat": 12.0,
+"kind": "country",
+"r": 800
+},
+{
+"name": "Phnom Penh",
+"lon": 104.92,
+"lat": 11.56,
+"kind": "city"
+},
+{
+"name": "Piacenza",
+"lon": 9.69,
+"lat": 45.05,
+"kind": "city"
+},
+{
+"name": "Pikillacta",
+"lon": -71.7,
+"lat": -13.62,
+"kind": "site"
+},
+{
+"name": "Pisa",
+"lon": 10.4,
+"lat": 43.72,
+"kind": "city"
+},
+{
+"name": "Pitcairn",
+"lon": -130.1,
+"lat": -25.07,
+"kind": "island"
+},
+{
+"name": "Pliska",
+"lon": 27.12,
+"lat": 43.38,
+"kind": "city"
+},
+{
+"name": "Point Hope",
+"lon": -166.8,
+"lat": 68.35,
+"kind": "site"
+},
+{
+"name": "Pohnpei",
+"lon": 158.22,
+"lat": 6.88,
+"kind": "island"
+},
+{
+"name": "Poitiers",
+"lon": 0.34,
+"lat": 46.58,
+"kind": "city"
+},
+{
+"name": "Poland",
+"aliases": [
+"Greater Poland"
+],
+"lon": 19.4,
+"lat": 52.0,
+"kind": "country",
+"r": 350
+},
+{
+"name": "Polonnaruwa",
+"lon": 81.0,
+"lat": 7.94,
+"kind": "city"
+},
+{
+"name": "Polynesia",
+"lon": -150.0,
+"lat": -15.0,
+"kind": "region",
+"r": 4000
+},
+{
+"name": "East Polynesia",
+"lon": -145.0,
+"lat": -17.0,
+"kind": "region",
+"r": 2000
+},
+{
+"name": "West Polynesia",
+"lon": -175.0,
+"lat": -16.0,
+"kind": "region",
+"r": 800
+},
+{
+"name": "Pomerania",
+"lon": 15.5,
+"lat": 54.0,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Pompeii",
+"lon": 14.48,
+"lat": 40.75,
+"kind": "site"
+},
+{
+"name": "Portugal",
+"lon": -8.2,
+"lat": 39.6,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Porto",
+"lon": -8.61,
+"lat": 41.15,
+"kind": "city"
+},
+{
+"name": "Potosi",
+"lon": -65.75,
+"lat": -19.59,
+"kind": "city"
+},
+{
+"name": "Lake Poyang",
+"aliases": [
+"Poyang"
+],
+"lon": 116.3,
+"lat": 29.1,
+"kind": "lake",
+"r": 60
+},
+{
+"name": "Poznan",
+"lon": 16.93,
+"lat": 52.41,
+"kind": "city"
+},
+{
+"name": "Prague",
+"lon": 14.42,
+"lat": 50.08,
+"kind": "city"
+},
+{
+"name": "Prague Castle",
+"lon": 14.4,
+"lat": 50.09,
+"kind": "site"
+},
+{
+"name": "Prambanan",
+"lon": 110.49,
+"lat": -7.75,
+"kind": "site"
+},
+{
+"name": "Preslav",
+"lon": 26.82,
+"lat": 43.16,
+"kind": "city"
+},
+{
+"name": "Prespa",
+"lon": 21.0,
+"lat": 40.9,
+"kind": "lake",
+"r": 25
+},
+{
+"name": "Preveza",
+"lon": 20.75,
+"lat": 38.96,
+"kind": "site"
+},
+{
+"name": "Prizren",
+"lon": 20.74,
+"lat": 42.21,
+"kind": "city"
+},
+{
+"name": "Provence",
+"lon": 6.0,
+"lat": 43.9,
+"kind": "region",
+"r": 130
+},
+{
+"name": "Provins",
+"lon": 3.3,
+"lat": 48.56,
+"kind": "city"
+},
+{
+"name": "Prussia",
+"lon": 20.5,
+"lat": 54.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Pskov",
+"lon": 28.33,
+"lat": 57.82,
+"kind": "city"
+},
+{
+"name": "Puerto Rico",
+"lon": -66.5,
+"lat": 18.2,
+"kind": "island",
+"r": 80
+},
+{
+"name": "Punjab",
+"lon": 73.5,
+"lat": 31.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Puri",
+"lon": 85.83,
+"lat": 19.81,
+"kind": "city"
+},
+{
+"name": "Pyongyang",
+"lon": 125.75,
+"lat": 39.02,
+"kind": "city"
+},
+{
+"name": "Pyrenees",
+"lon": 0.5,
+"lat": 42.6,
+"kind": "mountain",
+"r": 250
+},
+{
+"name": "Qadisiyya",
+"lon": 44.37,
+"lat": 31.78,
+"kind": "site"
+},
+{
+"name": "Qaqortoq",
+"lon": -46.03,
+"lat": 60.72,
+"kind": "city"
+},
+{
+"name": "Qatwan",
+"aliases": [
+"Qatwan steppe"
+],
+"lon": 66.2,
+"lat": 39.8,
+"kind": "site"
+},
+{
+"name": "Qianling",
+"lon": 108.21,
+"lat": 34.58,
+"kind": "site"
+},
+{
+"name": "Qiantang",
+"lon": 120.2,
+"lat": 30.2,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Qinghai",
+"lon": 96.0,
+"lat": 35.5,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Qocho",
+"lon": 89.53,
+"lat": 42.85,
+"kind": "city"
+},
+{
+"name": "Quanzhou",
+"aliases": [
+"Zaitun"
+],
+"lon": 118.59,
+"lat": 24.91,
+"kind": "city"
+},
+{
+"name": "Quelccaya",
+"lon": -70.82,
+"lat": -13.93,
+"kind": "mountain"
+},
+{
+"name": "Quirigua",
+"lon": -89.04,
+"lat": 15.27,
+"kind": "site"
+},
+{
+"name": "Quito",
+"lon": -78.47,
+"lat": -0.18,
+"kind": "city"
+},
+{
+"name": "Qusayr Amra",
+"lon": 36.58,
+"lat": 31.8,
+"kind": "site"
+},
+{
+"name": "Rabat",
+"lon": -6.84,
+"lat": 34.02,
+"kind": "city"
+},
+{
+"name": "Hassan Tower",
+"lon": -6.822,
+"lat": 34.024,
+"kind": "site"
+},
+{
+"name": "Raichur",
+"lon": 77.36,
+"lat": 16.2,
+"kind": "city"
+},
+{
+"name": "Ra'iatea",
+"lon": -151.45,
+"lat": -16.83,
+"kind": "island"
+},
+{
+"name": "Taputapuatea",
+"lon": -151.36,
+"lat": -16.84,
+"kind": "site"
+},
+{
+"name": "Rajasthan",
+"lon": 73.8,
+"lat": 27.0,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Rameswaram",
+"lon": 79.31,
+"lat": 9.29,
+"kind": "city"
+},
+{
+"name": "Ranthambore",
+"lon": 76.46,
+"lat": 26.02,
+"kind": "site"
+},
+{
+"name": "Raqqada",
+"lon": 10.03,
+"lat": 35.59,
+"kind": "city"
+},
+{
+"name": "Ras",
+"lon": 20.47,
+"lat": 43.13,
+"kind": "city"
+},
+{
+"name": "Ravenna",
+"lon": 12.2,
+"lat": 44.42,
+"kind": "city"
+},
+{
+"name": "San Vitale",
+"lon": 12.196,
+"lat": 44.42,
+"kind": "site"
+},
+{
+"name": "Ravi",
+"lon": 73.5,
+"lat": 31.0,
+"kind": "river",
+"r": 350
+},
+{
+"name": "Rayy",
+"lon": 51.43,
+"lat": 35.59,
+"kind": "city"
+},
+{
+"name": "Red Cliffs",
+"lon": 113.92,
+"lat": 29.87,
+"kind": "site"
+},
+{
+"name": "Red River",
+"lon": 105.5,
+"lat": 21.3,
+"kind": "river",
+"r": 500
+},
+{
+"name": "Red Sea",
+"lon": 38.0,
+"lat": 20.0,
+"kind": "sea",
+"r": 1000
+},
+{
+"name": "Regensburg",
+"lon": 12.1,
+"lat": 49.02,
+"kind": "city"
+},
+{
+"name": "Registan",
+"lon": 66.975,
+"lat": 39.655,
+"kind": "site"
+},
+{
+"name": "Reims",
+"lon": 4.03,
+"lat": 49.26,
+"kind": "city"
+},
+{
+"name": "Reykjavik",
+"lon": -21.94,
+"lat": 64.15,
+"kind": "city"
+},
+{
+"name": "Rhine",
+"lon": 7.5,
+"lat": 50.0,
+"kind": "river",
+"r": 600
+},
+{
+"name": "Rhineland",
+"lon": 7.0,
+"lat": 50.3,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Rhodes",
+"lon": 28.0,
+"lat": 36.2,
+"kind": "island",
+"r": 40
+},
+{
+"name": "Rhone",
+"lon": 4.7,
+"lat": 45.0,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Ribe",
+"lon": 8.76,
+"lat": 55.33,
+"kind": "city"
+},
+{
+"name": "Rif",
+"lon": -4.0,
+"lat": 35.0,
+"kind": "mountain",
+"r": 150
+},
+{
+"name": "Rimini",
+"lon": 12.57,
+"lat": 44.06,
+"kind": "city"
+},
+{
+"name": "Rio Grande",
+"lon": -106.7,
+"lat": 33.0,
+"kind": "river",
+"r": 1200
+},
+{
+"name": "Roccasecca",
+"lon": 13.67,
+"lat": 41.55,
+"kind": "city"
+},
+{
+"name": "Romagna",
+"lon": 11.9,
+"lat": 44.2,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Rome",
+"lon": 12.48,
+"lat": 41.9,
+"kind": "city"
+},
+{
+"name": "St Peter's",
+"aliases": [
+"Old St Peter's"
+],
+"lon": 12.4534,
+"lat": 41.9022,
+"kind": "site"
+},
+{
+"name": "Vatican",
+"lon": 12.453,
+"lat": 41.903,
+"kind": "site"
+},
+{
+"name": "Roncesvalles",
+"lon": -1.32,
+"lat": 43.01,
+"kind": "site"
+},
+{
+"name": "Ronda",
+"lon": -5.17,
+"lat": 36.74,
+"kind": "city"
+},
+{
+"name": "Rostov",
+"lon": 39.41,
+"lat": 57.19,
+"kind": "city"
+},
+{
+"name": "Rouen",
+"lon": 1.1,
+"lat": 49.44,
+"kind": "city"
+},
+{
+"name": "Runnymede",
+"lon": -0.56,
+"lat": 51.44,
+"kind": "site"
+},
+{
+"name": "Russia",
+"lon": 40.0,
+"lat": 57.0,
+"kind": "country",
+"r": 1500
+},
+{
+"name": "Ruthenia",
+"aliases": [
+"Red Ruthenia"
+],
+"lon": 27.0,
+"lat": 50.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Ryazan",
+"lon": 39.74,
+"lat": 54.63,
+"kind": "city"
+},
+{
+"name": "Ryukyu",
+"lon": 127.5,
+"lat": 26.5,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Sacsayhuaman",
+"lon": -71.98,
+"lat": -13.51,
+"kind": "site"
+},
+{
+"name": "Sado",
+"lon": 138.4,
+"lat": 38.0,
+"kind": "island",
+"r": 40
+},
+{
+"name": "Sagrajas",
+"lon": -6.85,
+"lat": 38.9,
+"kind": "site"
+},
+{
+"name": "Sahara",
+"lon": 10.0,
+"lat": 23.0,
+"kind": "desert",
+"r": 2000
+},
+{
+"name": "Sahel",
+"lon": 0.0,
+"lat": 14.5,
+"kind": "region",
+"r": 1500
+},
+{
+"name": "Saint-Clair-sur-Epte",
+"lon": 1.68,
+"lat": 49.2,
+"kind": "city"
+},
+{
+"name": "Sakai",
+"lon": 135.48,
+"lat": 34.57,
+"kind": "city"
+},
+{
+"name": "Saloum",
+"lon": -16.0,
+"lat": 14.0,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Salsu River",
+"aliases": [
+"Salsu"
+],
+"lon": 125.6,
+"lat": 39.6,
+"kind": "river",
+"r": 100
+},
+{
+"name": "Salt River",
+"lon": -111.9,
+"lat": 33.5,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Samalas",
+"aliases": [
+"Mount Samalas"
+],
+"lon": 116.4,
+"lat": -8.4,
+"kind": "mountain"
+},
+{
+"name": "Samarkand",
+"lon": 66.97,
+"lat": 39.65,
+"kind": "city"
+},
+{
+"name": "Bibi-Khanym",
+"lon": 66.979,
+"lat": 39.661,
+"kind": "site"
+},
+{
+"name": "Samarra",
+"lon": 43.87,
+"lat": 34.2,
+"kind": "city"
+},
+{
+"name": "Samoa",
+"lon": -172.0,
+"lat": -13.8,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Samogitia",
+"lon": 22.5,
+"lat": 55.6,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Sanchi",
+"lon": 77.74,
+"lat": 23.48,
+"kind": "site"
+},
+{
+"name": "Sangamagrama",
+"lon": 76.21,
+"lat": 10.34,
+"kind": "city"
+},
+{
+"name": "Santa Fe",
+"lon": -3.69,
+"lat": 37.19,
+"kind": "city"
+},
+{
+"name": "Santo Domingo",
+"lon": -69.93,
+"lat": 18.49,
+"kind": "city"
+},
+{
+"name": "Sao Tome",
+"lon": 6.6,
+"lat": 0.3,
+"kind": "island",
+"r": 40
+},
+{
+"name": "Sao Mamede",
+"lon": -8.3,
+"lat": 41.45,
+"kind": "site"
+},
+{
+"name": "Sarai",
+"aliases": [
+"New Sarai",
+"Old Sarai"
+],
+"lon": 47.0,
+"lat": 47.4,
+"kind": "city"
+},
+{
+"name": "Sardinia",
+"lon": 9.0,
+"lat": 40.1,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Sarkel",
+"lon": 42.06,
+"lat": 47.7,
+"kind": "site"
+},
+{
+"name": "Sarnath",
+"lon": 83.03,
+"lat": 25.38,
+"kind": "site"
+},
+{
+"name": "Satsuma",
+"lon": 130.5,
+"lat": 31.6,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Sawad",
+"lon": 44.5,
+"lat": 32.5,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Saxony",
+"lon": 13.2,
+"lat": 51.0,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Scandinavia",
+"lon": 15.0,
+"lat": 62.0,
+"kind": "region",
+"r": 900
+},
+{
+"name": "Scone",
+"lon": -3.43,
+"lat": 56.42,
+"kind": "site"
+},
+{
+"name": "Scotland",
+"lon": -4.2,
+"lat": 56.8,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Seine",
+"lon": 2.5,
+"lat": 48.9,
+"kind": "river",
+"r": 350
+},
+{
+"name": "Semirechye",
+"lon": 77.0,
+"lat": 44.5,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Senegal",
+"aliases": [
+"Senegal River"
+],
+"lon": -14.0,
+"lat": 16.0,
+"kind": "river",
+"r": 600
+},
+{
+"name": "Senegambia",
+"lon": -15.5,
+"lat": 13.8,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Seoul",
+"aliases": [
+"Hanyang"
+],
+"lon": 126.98,
+"lat": 37.57,
+"kind": "city"
+},
+{
+"name": "Septimania",
+"lon": 3.3,
+"lat": 43.3,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Serbia",
+"lon": 20.9,
+"lat": 44.0,
+"kind": "country",
+"r": 200
+},
+{
+"name": "Sevastopol",
+"lon": 33.52,
+"lat": 44.6,
+"kind": "city"
+},
+{
+"name": "Seville",
+"lon": -5.98,
+"lat": 37.39,
+"kind": "city"
+},
+{
+"name": "Giralda",
+"lon": -5.993,
+"lat": 37.386,
+"kind": "site"
+},
+{
+"name": "Shaanxi",
+"lon": 108.9,
+"lat": 35.2,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Shandong",
+"lon": 118.0,
+"lat": 36.4,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Shanga",
+"lon": 41.08,
+"lat": -2.13,
+"kind": "site"
+},
+{
+"name": "Shangdu",
+"aliases": [
+"Xanadu",
+"Kaiping"
+],
+"lon": 116.18,
+"lat": 42.36,
+"kind": "city"
+},
+{
+"name": "Shangjing",
+"lon": 119.2,
+"lat": 43.97,
+"kind": "city"
+},
+{
+"name": "Shanhai Pass",
+"lon": 119.75,
+"lat": 40.0,
+"kind": "site"
+},
+{
+"name": "Shanxi",
+"lon": 112.3,
+"lat": 37.6,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Shaoxing",
+"lon": 120.58,
+"lat": 30.0,
+"kind": "city"
+},
+{
+"name": "Shetland",
+"lon": -1.3,
+"lat": 60.3,
+"kind": "island",
+"r": 60
+},
+{
+"name": "Shiraz",
+"lon": 52.53,
+"lat": 29.59,
+"kind": "city"
+},
+{
+"name": "Shitennoji",
+"lon": 135.517,
+"lat": 34.654,
+"kind": "site"
+},
+{
+"name": "Shuri",
+"lon": 127.72,
+"lat": 26.22,
+"kind": "city"
+},
+{
+"name": "Shushtar",
+"lon": 48.85,
+"lat": 32.05,
+"kind": "city"
+},
+{
+"name": "Band-e Kaisar",
+"lon": 48.84,
+"lat": 32.06,
+"kind": "site"
+},
+{
+"name": "Sialkot",
+"aliases": [
+"Sagala"
+],
+"lon": 74.53,
+"lat": 32.49,
+"kind": "city"
+},
+{
+"name": "Thailand",
+"aliases": [
+"Siam"
+],
+"lon": 101.0,
+"lat": 15.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Siberia",
+"lon": 100.0,
+"lat": 60.0,
+"kind": "region",
+"r": 2500
+},
+{
+"name": "Sichuan",
+"lon": 103.0,
+"lat": 30.5,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Sicily",
+"lon": 14.1,
+"lat": 37.6,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Sidon",
+"lon": 35.37,
+"lat": 33.56,
+"kind": "city"
+},
+{
+"name": "Siena",
+"lon": 11.33,
+"lat": 43.32,
+"kind": "city"
+},
+{
+"name": "Sierra Leone",
+"lon": -11.8,
+"lat": 8.5,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Sijilmasa",
+"lon": -4.27,
+"lat": 31.28,
+"kind": "city"
+},
+{
+"name": "Silesia",
+"lon": 17.0,
+"lat": 51.0,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Silk Road",
+"aliases": [
+"Silk Roads"
+],
+"lon": 75.0,
+"lat": 40.0,
+"kind": "region",
+"r": 3000
+},
+{
+"name": "Simhapura",
+"lon": 108.23,
+"lat": 15.83,
+"kind": "city"
+},
+{
+"name": "Vijaya",
+"lon": 109.13,
+"lat": 13.88,
+"kind": "city"
+},
+{
+"name": "Sinai",
+"lon": 33.8,
+"lat": 29.5,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Sindh",
+"lon": 68.5,
+"lat": 26.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Singapore",
+"aliases": [
+"Temasek"
+],
+"lon": 103.82,
+"lat": 1.35,
+"kind": "city"
+},
+{
+"name": "Singhasari",
+"lon": 112.66,
+"lat": -7.9,
+"kind": "city"
+},
+{
+"name": "Sinjar",
+"lon": 41.86,
+"lat": 36.32,
+"kind": "city"
+},
+{
+"name": "Sinop",
+"lon": 35.15,
+"lat": 42.02,
+"kind": "city"
+},
+{
+"name": "Sippar",
+"lon": 44.25,
+"lat": 33.06,
+"kind": "site"
+},
+{
+"name": "Siraf",
+"lon": 52.34,
+"lat": 27.67,
+"kind": "city"
+},
+{
+"name": "Sirmium",
+"lon": 19.61,
+"lat": 44.97,
+"kind": "city"
+},
+{
+"name": "Sistan",
+"lon": 61.5,
+"lat": 31.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Sivas",
+"lon": 37.02,
+"lat": 39.75,
+"kind": "city"
+},
+{
+"name": "Skopje",
+"lon": 21.43,
+"lat": 42.0,
+"kind": "city"
+},
+{
+"name": "Slovakia",
+"lon": 19.7,
+"lat": 48.7,
+"kind": "country",
+"r": 180
+},
+{
+"name": "Smederevo",
+"lon": 20.93,
+"lat": 44.66,
+"kind": "city"
+},
+{
+"name": "Smolensk",
+"lon": 32.04,
+"lat": 54.78,
+"kind": "city"
+},
+{
+"name": "Snaketown",
+"lon": -111.92,
+"lat": 33.18,
+"kind": "site"
+},
+{
+"name": "Soba",
+"lon": 32.68,
+"lat": 15.52,
+"kind": "city"
+},
+{
+"name": "Society Islands",
+"lon": -151.5,
+"lat": -16.8,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Sofala",
+"lon": 34.8,
+"lat": -20.15,
+"kind": "city"
+},
+{
+"name": "Sogdiana",
+"aliases": [
+"Sogdia"
+],
+"lon": 66.0,
+"lat": 39.5,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Sogut",
+"aliases": [
+"Söğüt"
+],
+"lon": 30.18,
+"lat": 40.02,
+"kind": "city"
+},
+{
+"name": "Soissons",
+"lon": 3.32,
+"lat": 49.38,
+"kind": "city"
+},
+{
+"name": "Sokoto",
+"lon": 5.24,
+"lat": 13.06,
+"kind": "city"
+},
+{
+"name": "Sudak",
+"aliases": [
+"Soldaia"
+],
+"lon": 34.96,
+"lat": 44.84,
+"kind": "city"
+},
+{
+"name": "Soltaniyeh",
+"lon": 48.8,
+"lat": 36.43,
+"kind": "city"
+},
+{
+"name": "Somalia",
+"lon": 46.0,
+"lat": 6.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Somanathapura",
+"lon": 76.87,
+"lat": 12.28,
+"kind": "site"
+},
+{
+"name": "Somapura",
+"lon": 88.98,
+"lat": 25.03,
+"kind": "site"
+},
+{
+"name": "Somerset",
+"lon": -3.0,
+"lat": 51.1,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Somnath",
+"lon": 70.4,
+"lat": 20.89,
+"kind": "city"
+},
+{
+"name": "Sonoran Desert",
+"lon": -112.0,
+"lat": 31.5,
+"kind": "desert",
+"r": 400
+},
+{
+"name": "Sousse",
+"lon": 10.64,
+"lat": 35.83,
+"kind": "city"
+},
+{
+"name": "Southampton",
+"lon": -1.4,
+"lat": 50.9,
+"kind": "city"
+},
+{
+"name": "Spain",
+"lon": -3.7,
+"lat": 40.2,
+"kind": "country",
+"r": 450
+},
+{
+"name": "Spiro",
+"lon": -94.57,
+"lat": 35.31,
+"kind": "site"
+},
+{
+"name": "Spoleto",
+"lon": 12.74,
+"lat": 42.73,
+"kind": "city"
+},
+{
+"name": "Sri Ksetra",
+"lon": 95.29,
+"lat": 18.8,
+"kind": "site"
+},
+{
+"name": "Sringeri",
+"lon": 75.25,
+"lat": 13.42,
+"kind": "city"
+},
+{
+"name": "Srirangam",
+"lon": 78.69,
+"lat": 10.86,
+"kind": "city"
+},
+{
+"name": "St Andrews",
+"lon": -2.8,
+"lat": 56.34,
+"kind": "city"
+},
+{
+"name": "Stamford Bridge",
+"lon": -0.91,
+"lat": 53.99,
+"kind": "site"
+},
+{
+"name": "Stirling",
+"lon": -3.94,
+"lat": 56.12,
+"kind": "city"
+},
+{
+"name": "Stirling Bridge",
+"lon": -3.93,
+"lat": 56.125,
+"kind": "site"
+},
+{
+"name": "Stockholm",
+"lon": 18.07,
+"lat": 59.33,
+"kind": "city"
+},
+{
+"name": "Strasbourg",
+"lon": 7.75,
+"lat": 48.58,
+"kind": "city"
+},
+{
+"name": "Strathclyde",
+"lon": -4.5,
+"lat": 55.8,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Studenica",
+"lon": 20.53,
+"lat": 43.49,
+"kind": "site"
+},
+{
+"name": "Sopocani",
+"lon": 20.4,
+"lat": 43.13,
+"kind": "site"
+},
+{
+"name": "Gracanica",
+"lon": 21.19,
+"lat": 42.6,
+"kind": "site"
+},
+{
+"name": "Decani",
+"lon": 20.27,
+"lat": 42.55,
+"kind": "site"
+},
+{
+"name": "Mileseva",
+"lon": 19.72,
+"lat": 43.33,
+"kind": "site"
+},
+{
+"name": "Hilandar",
+"lon": 24.15,
+"lat": 40.35,
+"kind": "site"
+},
+{
+"name": "Sudan",
+"lon": 30.0,
+"lat": 15.5,
+"kind": "country",
+"r": 800
+},
+{
+"name": "Sukhothai",
+"lon": 99.7,
+"lat": 17.0,
+"kind": "city"
+},
+{
+"name": "Sulawesi",
+"lon": 121.0,
+"lat": -2.0,
+"kind": "island",
+"r": 400
+},
+{
+"name": "Sultanpur",
+"lon": 75.2,
+"lat": 31.21,
+"kind": "city"
+},
+{
+"name": "Sumatra",
+"lon": 101.5,
+"lat": -0.5,
+"kind": "island",
+"r": 800
+},
+{
+"name": "Sumer",
+"lon": 45.8,
+"lat": 31.3,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Sunda Strait",
+"lon": 105.8,
+"lat": -6.0,
+"kind": "sea",
+"r": 40
+},
+{
+"name": "Susa",
+"lon": 48.26,
+"lat": 32.19,
+"kind": "city"
+},
+{
+"name": "Sussex",
+"lon": -0.3,
+"lat": 50.95,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Sutton Hoo",
+"lon": 1.34,
+"lat": 52.09,
+"kind": "site"
+},
+{
+"name": "Suyab",
+"lon": 75.4,
+"lat": 42.8,
+"kind": "city"
+},
+{
+"name": "Suzhou",
+"lon": 120.62,
+"lat": 31.3,
+"kind": "city"
+},
+{
+"name": "Svetitskhoveli",
+"lon": 44.72,
+"lat": 41.84,
+"kind": "site"
+},
+{
+"name": "Swabia",
+"lon": 9.5,
+"lat": 48.3,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Swahili Coast",
+"aliases": [
+"Swahili coast"
+],
+"lon": 39.5,
+"lat": -5.0,
+"kind": "region",
+"r": 1000
+},
+{
+"name": "Sweden",
+"lon": 15.0,
+"lat": 62.0,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Switzerland",
+"lon": 8.2,
+"lat": 46.8,
+"kind": "country",
+"r": 150
+},
+{
+"name": "Syr Darya",
+"lon": 66.0,
+"lat": 43.0,
+"kind": "river",
+"r": 1000
+},
+{
+"name": "Syracuse",
+"lon": 15.29,
+"lat": 37.07,
+"kind": "city"
+},
+{
+"name": "Syria",
+"lon": 38.0,
+"lat": 35.0,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Szekesfehervar",
+"lon": 18.41,
+"lat": 47.19,
+"kind": "city"
+},
+{
+"name": "Tabriz",
+"lon": 46.29,
+"lat": 38.08,
+"kind": "city"
+},
+{
+"name": "Taedong River",
+"aliases": [
+"Taedong"
+],
+"lon": 125.7,
+"lat": 39.0,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Taghaza",
+"lon": -4.98,
+"lat": 23.6,
+"kind": "site"
+},
+{
+"name": "Tagus",
+"lon": -6.0,
+"lat": 39.6,
+"kind": "river",
+"r": 450
+},
+{
+"name": "Tahert",
+"lon": 1.32,
+"lat": 35.37,
+"kind": "city"
+},
+{
+"name": "Tahiti",
+"lon": -149.4,
+"lat": -17.65,
+"kind": "island",
+"r": 30
+},
+{
+"name": "Taiwan",
+"lon": 121.0,
+"lat": 23.7,
+"kind": "island",
+"r": 200
+},
+{
+"name": "Taiyuan",
+"lon": 112.55,
+"lat": 37.87,
+"kind": "city"
+},
+{
+"name": "Taj Mahal",
+"lon": 78.042,
+"lat": 27.175,
+"kind": "site"
+},
+{
+"name": "Tajikistan",
+"lon": 71.0,
+"lat": 38.8,
+"kind": "country",
+"r": 250
+},
+{
+"name": "Takht-e Soleyman",
+"lon": 47.24,
+"lat": 36.6,
+"kind": "site"
+},
+{
+"name": "Takkolam",
+"lon": 79.72,
+"lat": 13.02,
+"kind": "site"
+},
+{
+"name": "Taklamakan",
+"lon": 83.0,
+"lat": 39.0,
+"kind": "desert",
+"r": 600
+},
+{
+"name": "Takrur",
+"lon": -14.96,
+"lat": 16.65,
+"kind": "region"
+},
+{
+"name": "Talas",
+"lon": 72.24,
+"lat": 42.52,
+"kind": "city"
+},
+{
+"name": "Talas River",
+"lon": 72.0,
+"lat": 42.5,
+"kind": "river",
+"r": 300
+},
+{
+"name": "Talikota",
+"lon": 76.31,
+"lat": 16.47,
+"kind": "site"
+},
+{
+"name": "Lake Tana",
+"aliases": [
+"Tana"
+],
+"lon": 37.35,
+"lat": 12.0,
+"kind": "lake",
+"r": 40
+},
+{
+"name": "Tangier",
+"lon": -5.8,
+"lat": 35.77,
+"kind": "city"
+},
+{
+"name": "Tarain",
+"lon": 76.88,
+"lat": 29.85,
+"kind": "site"
+},
+{
+"name": "Tarim Basin",
+"aliases": [
+"Tarim basin",
+"Tarim"
+],
+"lon": 83.0,
+"lat": 40.0,
+"kind": "region",
+"r": 700
+},
+{
+"name": "Tarnovo",
+"lon": 25.63,
+"lat": 43.08,
+"kind": "city"
+},
+{
+"name": "Tashkent",
+"aliases": [
+"Chach",
+"Shash"
+],
+"lon": 69.24,
+"lat": 41.3,
+"kind": "city"
+},
+{
+"name": "Tauresium",
+"lon": 21.67,
+"lat": 41.93,
+"kind": "site"
+},
+{
+"name": "Taurus",
+"lon": 33.5,
+"lat": 37.2,
+"kind": "mountain",
+"r": 300
+},
+{
+"name": "Taxila",
+"aliases": [
+"Sirkap"
+],
+"lon": 72.83,
+"lat": 33.75,
+"kind": "city"
+},
+{
+"name": "Tbilisi",
+"lon": 44.8,
+"lat": 41.72,
+"kind": "city"
+},
+{
+"name": "Tehran",
+"lon": 51.39,
+"lat": 35.69,
+"kind": "city"
+},
+{
+"name": "Telangana",
+"lon": 79.0,
+"lat": 17.8,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Templo Mayor",
+"lon": -99.131,
+"lat": 19.435,
+"kind": "site"
+},
+{
+"name": "Tenochtitlan",
+"lon": -99.13,
+"lat": 19.43,
+"kind": "city"
+},
+{
+"name": "Teotihuacan",
+"lon": -98.84,
+"lat": 19.69,
+"kind": "site"
+},
+{
+"name": "Terek River",
+"aliases": [
+"Terek"
+],
+"lon": 46.0,
+"lat": 43.6,
+"kind": "river",
+"r": 300
+},
+{
+"name": "Thagaste",
+"aliases": [
+"Souk Ahras"
+],
+"lon": 7.95,
+"lat": 36.29,
+"kind": "city"
+},
+{
+"name": "Thames",
+"lon": -0.8,
+"lat": 51.5,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Thanesar",
+"lon": 76.82,
+"lat": 29.97,
+"kind": "city"
+},
+{
+"name": "Thanh Hoa",
+"lon": 105.78,
+"lat": 19.8,
+"kind": "city"
+},
+{
+"name": "Thanjavur",
+"lon": 79.13,
+"lat": 10.79,
+"kind": "city"
+},
+{
+"name": "Thaton",
+"lon": 97.37,
+"lat": 16.92,
+"kind": "city"
+},
+{
+"name": "Thessalonica",
+"lon": 22.94,
+"lat": 40.64,
+"kind": "city"
+},
+{
+"name": "Thessaly",
+"lon": 22.2,
+"lat": 39.5,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Thonburi",
+"lon": 100.48,
+"lat": 13.72,
+"kind": "city"
+},
+{
+"name": "Thrace",
+"lon": 26.5,
+"lat": 41.5,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Thuringia",
+"lon": 11.0,
+"lat": 50.9,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Tian Shan",
+"lon": 80.0,
+"lat": 42.0,
+"kind": "mountain",
+"r": 800
+},
+{
+"name": "Tiberias",
+"lon": 35.53,
+"lat": 32.79,
+"kind": "city"
+},
+{
+"name": "Lake Tiberias",
+"lon": 35.59,
+"lat": 32.82,
+"kind": "lake"
+},
+{
+"name": "Tibet",
+"aliases": [
+"Tibetan plateau"
+],
+"lon": 88.0,
+"lat": 31.5,
+"kind": "region",
+"r": 900
+},
+{
+"name": "Tigris",
+"lon": 44.0,
+"lat": 34.0,
+"kind": "river",
+"r": 900
+},
+{
+"name": "Tikal",
+"lon": -89.62,
+"lat": 17.22,
+"kind": "site"
+},
+{
+"name": "Tikrit",
+"lon": 43.68,
+"lat": 34.6,
+"kind": "city"
+},
+{
+"name": "Tilantongo",
+"lon": -97.29,
+"lat": 17.25,
+"kind": "city"
+},
+{
+"name": "Timbuktu",
+"lon": -3.0,
+"lat": 16.77,
+"kind": "city"
+},
+{
+"name": "Tinmel",
+"lon": -8.23,
+"lat": 30.98,
+"kind": "city"
+},
+{
+"name": "Titicaca",
+"aliases": [
+"Lake Titicaca",
+"Titicaca basin"
+],
+"lon": -69.4,
+"lat": -15.8,
+"kind": "lake",
+"r": 100
+},
+{
+"name": "Tiwanaku",
+"lon": -68.67,
+"lat": -16.55,
+"kind": "site"
+},
+{
+"name": "Tlacopan",
+"lon": -99.19,
+"lat": 19.46,
+"kind": "city"
+},
+{
+"name": "Tlatelolco",
+"lon": -99.14,
+"lat": 19.45,
+"kind": "city"
+},
+{
+"name": "Tlaxcala",
+"lon": -98.24,
+"lat": 19.32,
+"kind": "city"
+},
+{
+"name": "Tlemcen",
+"lon": -1.32,
+"lat": 34.88,
+"kind": "city"
+},
+{
+"name": "Tokmok",
+"lon": 75.29,
+"lat": 42.84,
+"kind": "city"
+},
+{
+"name": "Toledo",
+"lon": -4.02,
+"lat": 39.86,
+"kind": "city"
+},
+{
+"name": "Tula",
+"aliases": [
+"Tollan"
+],
+"lon": -99.34,
+"lat": 20.06,
+"kind": "site"
+},
+{
+"name": "Tula Grande",
+"lon": -99.34,
+"lat": 20.064,
+"kind": "site"
+},
+{
+"name": "Tondibi",
+"lon": 0.03,
+"lat": 16.55,
+"kind": "site"
+},
+{
+"name": "Tonga",
+"lon": -175.2,
+"lat": -21.2,
+"kind": "island",
+"r": 150
+},
+{
+"name": "Tongatapu",
+"lon": -175.2,
+"lat": -21.17,
+"kind": "island",
+"r": 20
+},
+{
+"name": "Tonina",
+"lon": -92.0,
+"lat": 16.9,
+"kind": "site"
+},
+{
+"name": "Tonle Sap",
+"lon": 104.0,
+"lat": 12.9,
+"kind": "lake",
+"r": 80
+},
+{
+"name": "Tordesillas",
+"lon": -5.0,
+"lat": 41.5,
+"kind": "city"
+},
+{
+"name": "Tortosa",
+"lon": 35.89,
+"lat": 34.89,
+"kind": "city"
+},
+{
+"name": "Torun",
+"lon": 18.6,
+"lat": 53.01,
+"kind": "city"
+},
+{
+"name": "Toulouse",
+"lon": 1.44,
+"lat": 43.6,
+"kind": "city"
+},
+{
+"name": "Tournai",
+"lon": 3.39,
+"lat": 50.61,
+"kind": "city"
+},
+{
+"name": "Tours",
+"lon": 0.69,
+"lat": 47.39,
+"kind": "city"
+},
+{
+"name": "Transoxiana",
+"lon": 65.0,
+"lat": 40.0,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Transylvania",
+"lon": 24.5,
+"lat": 46.5,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Trebizond",
+"lon": 39.72,
+"lat": 41.0,
+"kind": "city"
+},
+{
+"name": "Tricamarum",
+"lon": 10.0,
+"lat": 36.9,
+"kind": "site"
+},
+{
+"name": "Tripoli",
+"lon": 13.18,
+"lat": 32.89,
+"kind": "city"
+},
+{
+"name": "Tripolitania",
+"lon": 13.5,
+"lat": 32.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Trowulan",
+"lon": 112.37,
+"lat": -7.55,
+"kind": "site"
+},
+{
+"name": "Troyes",
+"lon": 4.07,
+"lat": 48.3,
+"kind": "city"
+},
+{
+"name": "Trujillo",
+"lon": -79.03,
+"lat": -8.11,
+"kind": "city"
+},
+{
+"name": "Tsushima",
+"lon": 129.3,
+"lat": 34.4,
+"kind": "island",
+"r": 40
+},
+{
+"name": "Tumbes",
+"lon": -80.45,
+"lat": -3.57,
+"kind": "city"
+},
+{
+"name": "Tumu",
+"lon": 115.6,
+"lat": 40.4,
+"kind": "site"
+},
+{
+"name": "Tungabhadra",
+"aliases": [
+"Tungabhadra River",
+"Tungabhadra river"
+],
+"lon": 76.5,
+"lat": 15.3,
+"kind": "river",
+"r": 300
+},
+{
+"name": "Tunis",
+"lon": 10.17,
+"lat": 36.8,
+"kind": "city"
+},
+{
+"name": "Tunisia",
+"lon": 9.5,
+"lat": 34.0,
+"kind": "country",
+"r": 300
+},
+{
+"name": "Tunja",
+"lon": -73.36,
+"lat": 5.53,
+"kind": "city"
+},
+{
+"name": "Turfan",
+"lon": 89.19,
+"lat": 42.95,
+"kind": "city"
+},
+{
+"name": "Turkey",
+"lon": 35.0,
+"lat": 39.0,
+"kind": "country",
+"r": 700
+},
+{
+"name": "Turkmenistan",
+"lon": 59.0,
+"lat": 39.0,
+"kind": "country",
+"r": 500
+},
+{
+"name": "Tus",
+"lon": 59.51,
+"lat": 36.48,
+"kind": "city"
+},
+{
+"name": "Tuscany",
+"lon": 11.1,
+"lat": 43.4,
+"kind": "region",
+"r": 100
+},
+{
+"name": "Tututepec",
+"lon": -97.6,
+"lat": 16.13,
+"kind": "city"
+},
+{
+"name": "Tver",
+"lon": 35.91,
+"lat": 56.86,
+"kind": "city"
+},
+{
+"name": "Tweed",
+"lon": -2.5,
+"lat": 55.6,
+"kind": "river",
+"r": 80
+},
+{
+"name": "Tyre",
+"lon": 35.2,
+"lat": 33.27,
+"kind": "city"
+},
+{
+"name": "Tyrol",
+"lon": 11.4,
+"lat": 47.2,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Tzintzuntzan",
+"lon": -101.58,
+"lat": 19.63,
+"kind": "city"
+},
+{
+"name": "Udayagiri",
+"aliases": [
+"Hathigumpha"
+],
+"lon": 85.786,
+"lat": 20.263,
+"kind": "site"
+},
+{
+"name": "Ugra River",
+"aliases": [
+"Ugra"
+],
+"lon": 35.5,
+"lat": 54.5,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Ujjain",
+"lon": 75.78,
+"lat": 23.18,
+"kind": "city"
+},
+{
+"name": "Ukraine",
+"lon": 31.0,
+"lat": 49.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Ulaanbaatar",
+"lon": 106.92,
+"lat": 47.92,
+"kind": "city"
+},
+{
+"name": "Umbria",
+"lon": 12.5,
+"lat": 42.95,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Unguja Ukuu",
+"lon": 39.37,
+"lat": -6.3,
+"kind": "site"
+},
+{
+"name": "Uppsala",
+"lon": 17.64,
+"lat": 59.86,
+"kind": "city"
+},
+{
+"name": "Ur",
+"lon": 46.1,
+"lat": 30.96,
+"kind": "site"
+},
+{
+"name": "Urals",
+"lon": 59.5,
+"lat": 58.0,
+"kind": "mountain",
+"r": 1200
+},
+{
+"name": "Urbino",
+"lon": 12.64,
+"lat": 43.73,
+"kind": "city"
+},
+{
+"name": "Urubamba",
+"lon": -72.2,
+"lat": -13.3,
+"kind": "river",
+"r": 300
+},
+{
+"name": "Utah",
+"lon": -111.6,
+"lat": 39.3,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Uttar Pradesh",
+"lon": 80.9,
+"lat": 26.8,
+"kind": "region",
+"r": 400
+},
+{
+"name": "Tamil Nadu",
+"lon": 78.5,
+"lat": 11.0,
+"kind": "region",
+"r": 300
+},
+{
+"name": "Maharashtra",
+"lon": 75.7,
+"lat": 19.5,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Uttaramerur",
+"lon": 79.75,
+"lat": 12.62,
+"kind": "city"
+},
+{
+"name": "Uxmal",
+"lon": -89.77,
+"lat": 20.36,
+"kind": "site"
+},
+{
+"name": "Uzbekistan",
+"lon": 64.0,
+"lat": 41.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Valencia",
+"lon": -0.38,
+"lat": 39.47,
+"kind": "city"
+},
+{
+"name": "Valladolid",
+"lon": -4.72,
+"lat": 41.65,
+"kind": "city"
+},
+{
+"name": "Lake Van",
+"aliases": [
+"Van"
+],
+"lon": 42.9,
+"lat": 38.6,
+"kind": "lake",
+"r": 60
+},
+{
+"name": "Varanasi",
+"lon": 83.0,
+"lat": 25.32,
+"kind": "city"
+},
+{
+"name": "Vardzia",
+"lon": 43.28,
+"lat": 41.38,
+"kind": "site"
+},
+{
+"name": "Varna",
+"lon": 27.91,
+"lat": 43.21,
+"kind": "city"
+},
+{
+"name": "Vellore",
+"lon": 79.13,
+"lat": 12.92,
+"kind": "city"
+},
+{
+"name": "Vengi",
+"lon": 81.1,
+"lat": 16.7,
+"kind": "city"
+},
+{
+"name": "Venice",
+"lon": 12.34,
+"lat": 45.44,
+"kind": "city"
+},
+{
+"name": "St Mark's",
+"lon": 12.3397,
+"lat": 45.4345,
+"kind": "site"
+},
+{
+"name": "Veracruz",
+"lon": -96.13,
+"lat": 19.17,
+"kind": "city"
+},
+{
+"name": "Verden",
+"lon": 9.23,
+"lat": 52.92,
+"kind": "city"
+},
+{
+"name": "Verdun",
+"lon": 5.38,
+"lat": 49.16,
+"kind": "city"
+},
+{
+"name": "Verona",
+"lon": 10.99,
+"lat": 45.44,
+"kind": "city"
+},
+{
+"name": "Vesuvius",
+"aliases": [
+"Mount Vesuvius"
+],
+"lon": 14.43,
+"lat": 40.82,
+"kind": "mountain"
+},
+{
+"name": "Vicenza",
+"lon": 11.55,
+"lat": 45.55,
+"kind": "city"
+},
+{
+"name": "Vidisha",
+"lon": 77.81,
+"lat": 23.52,
+"kind": "city"
+},
+{
+"name": "Vienna",
+"lon": 16.37,
+"lat": 48.21,
+"kind": "city"
+},
+{
+"name": "Vientiane",
+"lon": 102.63,
+"lat": 17.97,
+"kind": "city"
+},
+{
+"name": "Vietnam",
+"aliases": [
+"Northern Vietnam"
+],
+"lon": 106.0,
+"lat": 16.0,
+"kind": "country",
+"r": 600
+},
+{
+"name": "Vikramashila",
+"lon": 87.28,
+"lat": 25.32,
+"kind": "site"
+},
+{
+"name": "Odantapuri",
+"lon": 85.52,
+"lat": 25.2,
+"kind": "site"
+},
+{
+"name": "Vilcabamba",
+"lon": -73.18,
+"lat": -13.06,
+"kind": "site"
+},
+{
+"name": "Vilnius",
+"lon": 25.28,
+"lat": 54.69,
+"kind": "city"
+},
+{
+"name": "Vinland",
+"lon": -57.0,
+"lat": 49.0,
+"kind": "region",
+"r": 500
+},
+{
+"name": "Viracochapampa",
+"lon": -78.0,
+"lat": -7.82,
+"kind": "site"
+},
+{
+"name": "Vistula",
+"lon": 19.5,
+"lat": 52.0,
+"kind": "river",
+"r": 450
+},
+{
+"name": "Vivarium",
+"lon": 16.55,
+"lat": 38.46,
+"kind": "site"
+},
+{
+"name": "Vladimir-Suzdal",
+"lon": 40.4,
+"lat": 56.2,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Volga",
+"aliases": [
+"Volga delta"
+],
+"lon": 46.0,
+"lat": 51.0,
+"kind": "river",
+"r": 1500
+},
+{
+"name": "Volkhov River",
+"aliases": [
+"Volkhov"
+],
+"lon": 32.0,
+"lat": 59.5,
+"kind": "river",
+"r": 100
+},
+{
+"name": "Volubilis",
+"lon": -5.55,
+"lat": 34.07,
+"kind": "site"
+},
+{
+"name": "Vorskla River",
+"aliases": [
+"Vorskla"
+],
+"lon": 34.5,
+"lat": 49.6,
+"kind": "river",
+"r": 200
+},
+{
+"name": "Vouille",
+"lon": 0.17,
+"lat": 46.64,
+"kind": "site"
+},
+{
+"name": "Walata",
+"lon": -7.03,
+"lat": 17.28,
+"kind": "city"
+},
+{
+"name": "Wales",
+"lon": -3.8,
+"lat": 52.3,
+"kind": "country",
+"r": 130
+},
+{
+"name": "Walo",
+"lon": -15.8,
+"lat": 16.4,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Baol",
+"lon": -16.3,
+"lat": 14.7,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Wantage",
+"lon": -1.43,
+"lat": 51.59,
+"kind": "city"
+},
+{
+"name": "Warangal",
+"aliases": [
+"Orugallu"
+],
+"lon": 79.6,
+"lat": 17.97,
+"kind": "city"
+},
+{
+"name": "Ramappa Temple",
+"lon": 79.943,
+"lat": 18.259,
+"kind": "site"
+},
+{
+"name": "Warsaw",
+"lon": 21.01,
+"lat": 52.23,
+"kind": "city"
+},
+{
+"name": "Wessex",
+"lon": -1.8,
+"lat": 51.2,
+"kind": "region",
+"r": 120
+},
+{
+"name": "Westminster",
+"lon": -0.13,
+"lat": 51.5,
+"kind": "city"
+},
+{
+"name": "Westphalia",
+"lon": 7.7,
+"lat": 51.8,
+"kind": "region",
+"r": 130
+},
+{
+"name": "Whitby",
+"lon": -0.61,
+"lat": 54.49,
+"kind": "city"
+},
+{
+"name": "White Sea",
+"lon": 38.0,
+"lat": 65.5,
+"kind": "sea",
+"r": 300
+},
+{
+"name": "Wihwa Island",
+"lon": 124.45,
+"lat": 40.05,
+"kind": "island"
+},
+{
+"name": "Winchester",
+"lon": -1.31,
+"lat": 51.06,
+"kind": "city"
+},
+{
+"name": "Windsor",
+"lon": -0.6,
+"lat": 51.48,
+"kind": "city"
+},
+{
+"name": "Wisconsin",
+"lon": -89.6,
+"lat": 44.6,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Wittenberg",
+"lon": 12.65,
+"lat": 51.87,
+"kind": "city"
+},
+{
+"name": "Worms",
+"lon": 8.36,
+"lat": 49.63,
+"kind": "city"
+},
+{
+"name": "Xiangyang",
+"lon": 112.14,
+"lat": 32.01,
+"kind": "city"
+},
+{
+"name": "Fancheng",
+"lon": 112.14,
+"lat": 32.05,
+"kind": "city"
+},
+{
+"name": "Xingqing",
+"aliases": [
+"Yinchuan"
+],
+"lon": 106.27,
+"lat": 38.47,
+"kind": "city"
+},
+{
+"name": "Xinjiang",
+"lon": 85.0,
+"lat": 41.5,
+"kind": "region",
+"r": 1000
+},
+{
+"name": "Xochicalco",
+"lon": -99.3,
+"lat": 18.8,
+"kind": "site"
+},
+{
+"name": "Yalu",
+"aliases": [
+"Yalu River",
+"Yalu river",
+"Yalu valley"
+],
+"lon": 124.9,
+"lat": 40.6,
+"kind": "river",
+"r": 400
+},
+{
+"name": "Yamato",
+"lon": 135.8,
+"lat": 34.5,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Yamen",
+"lon": 113.05,
+"lat": 22.25,
+"kind": "site"
+},
+{
+"name": "Yangtze",
+"aliases": [
+"Yangzi"
+],
+"lon": 112.0,
+"lat": 30.5,
+"kind": "river",
+"r": 1600
+},
+{
+"name": "Yarkand",
+"lon": 77.24,
+"lat": 38.42,
+"kind": "city"
+},
+{
+"name": "Yarlung",
+"lon": 91.8,
+"lat": 29.2,
+"kind": "region",
+"r": 60
+},
+{
+"name": "Yarmouk",
+"aliases": [
+"Yarmuk"
+],
+"lon": 35.9,
+"lat": 32.7,
+"kind": "river",
+"r": 60
+},
+{
+"name": "Yaroslavl",
+"lon": 39.89,
+"lat": 57.63,
+"kind": "city"
+},
+{
+"name": "Yellow River",
+"lon": 110.0,
+"lat": 36.0,
+"kind": "river",
+"r": 1600
+},
+{
+"name": "Yellow Sea",
+"lon": 123.0,
+"lat": 36.0,
+"kind": "sea",
+"r": 400
+},
+{
+"name": "Yemen",
+"lon": 47.5,
+"lat": 15.5,
+"kind": "country",
+"r": 450
+},
+{
+"name": "Yenisei",
+"lon": 91.0,
+"lat": 62.0,
+"kind": "river",
+"r": 1500
+},
+{
+"name": "Yobe",
+"aliases": [
+"Komadugu Yobe River"
+],
+"lon": 12.0,
+"lat": 13.0,
+"kind": "river",
+"r": 300
+},
+{
+"name": "York",
+"lon": -1.08,
+"lat": 53.96,
+"kind": "city"
+},
+{
+"name": "Yorkshire",
+"lon": -1.3,
+"lat": 54.0,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Yorubaland",
+"lon": 4.0,
+"lat": 7.8,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Yoshino",
+"lon": 135.86,
+"lat": 34.39,
+"kind": "city"
+},
+{
+"name": "Yucatan",
+"aliases": [
+"Yucatán"
+],
+"lon": -89.0,
+"lat": 20.0,
+"kind": "region",
+"r": 250
+},
+{
+"name": "Yungang",
+"lon": 113.12,
+"lat": 40.11,
+"kind": "site"
+},
+{
+"name": "Yunnan",
+"lon": 101.5,
+"lat": 25.0,
+"kind": "region",
+"r": 350
+},
+{
+"name": "Zab",
+"aliases": [
+"Great Zab"
+],
+"lon": 43.6,
+"lat": 36.0,
+"kind": "river",
+"r": 150
+},
+{
+"name": "Zabul",
+"lon": 67.0,
+"lat": 32.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Zacatecas",
+"lon": -102.57,
+"lat": 22.77,
+"kind": "city"
+},
+{
+"name": "Zagros",
+"lon": 47.5,
+"lat": 33.0,
+"kind": "mountain",
+"r": 700
+},
+{
+"name": "Zambezi",
+"lon": 30.0,
+"lat": -16.0,
+"kind": "river",
+"r": 1200
+},
+{
+"name": "Zamora",
+"lon": -5.75,
+"lat": 41.5,
+"kind": "city"
+},
+{
+"name": "Zanzibar",
+"lon": 39.3,
+"lat": -6.1,
+"kind": "island",
+"r": 50
+},
+{
+"name": "Zaragoza",
+"lon": -0.88,
+"lat": 41.65,
+"kind": "city"
+},
+{
+"name": "Zaria",
+"lon": 7.71,
+"lat": 11.08,
+"kind": "city"
+},
+{
+"name": "Zeila",
+"lon": 43.47,
+"lat": 11.35,
+"kind": "city"
+},
+{
+"name": "Zhaozhou Bridge",
+"lon": 114.76,
+"lat": 37.7,
+"kind": "site"
+},
+{
+"name": "Zhenjiang",
+"lon": 119.45,
+"lat": 32.2,
+"kind": "city"
+},
+{
+"name": "Zimbabwe",
+"lon": 29.8,
+"lat": -19.0,
+"kind": "country",
+"r": 400
+},
+{
+"name": "Zvongombe",
+"lon": 30.8,
+"lat": -16.2,
+"kind": "site"
+},
+{
+"name": "Forbidden City",
+"lon": 116.397,
+"lat": 39.917,
+"kind": "site"
+},
+{
+"name": "Ananda Temple",
+"lon": 94.868,
+"lat": 21.171,
+"kind": "site"
+},
+{
+"name": "Hormozgan",
+"lon": 56.5,
+"lat": 27.2,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Guarrazar",
+"lon": -3.92,
+"lat": 39.79,
+"kind": "site"
+},
+{
+"name": "Batalha",
+"lon": -8.82,
+"lat": 39.66,
+"kind": "city"
+},
+{
+"name": "Baza",
+"lon": -2.77,
+"lat": 37.49,
+"kind": "city"
+},
+{
+"name": "Escorial",
+"lon": -4.15,
+"lat": 40.59,
+"kind": "site"
+},
+{
+"name": "Simancas",
+"lon": -4.83,
+"lat": 41.59,
+"kind": "city"
+},
+{
+"name": "Caspe",
+"lon": -0.04,
+"lat": 41.23,
+"kind": "city"
+},
+{
+"name": "Vincennes",
+"lon": 2.44,
+"lat": 48.85,
+"kind": "city"
+},
+{
+"name": "Versailles",
+"lon": 2.12,
+"lat": 48.8,
+"kind": "city"
+},
+{
+"name": "Horodlo",
+"lon": 24.04,
+"lat": 50.89,
+"kind": "city"
+},
+{
+"name": "Kelso",
+"lon": -2.43,
+"lat": 55.6,
+"kind": "city"
+},
+{
+"name": "Carham",
+"lon": -2.32,
+"lat": 55.63,
+"kind": "site"
+},
+{
+"name": "Pictland",
+"lon": -3.5,
+"lat": 57.0,
+"kind": "region",
+"r": 150
+},
+{
+"name": "Dal Riata",
+"lon": -5.5,
+"lat": 56.2,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Essex",
+"lon": 0.6,
+"lat": 51.8,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Taormina",
+"lon": 15.29,
+"lat": 37.85,
+"kind": "city"
+},
+{
+"name": "Sam Po Kong",
+"lon": 110.4,
+"lat": -7.0,
+"kind": "site"
+},
+{
+"name": "Sewu",
+"lon": 110.49,
+"lat": -7.74,
+"kind": "site"
+},
+{
+"name": "Haripunjaya",
+"lon": 99.01,
+"lat": 18.58,
+"kind": "city"
+},
+{
+"name": "Cheongju",
+"lon": 127.49,
+"lat": 36.64,
+"kind": "city"
+},
+{
+"name": "Cheonghaejin",
+"lon": 126.85,
+"lat": 34.35,
+"kind": "site"
+},
+{
+"name": "Gangjin",
+"lon": 126.77,
+"lat": 34.64,
+"kind": "city"
+},
+{
+"name": "Hwangsanbeol",
+"lon": 127.15,
+"lat": 36.24,
+"kind": "site"
+},
+{
+"name": "Sabi",
+"lon": 126.91,
+"lat": 36.28,
+"kind": "city"
+},
+{
+"name": "Kinai",
+"lon": 135.6,
+"lat": 34.8,
+"kind": "region",
+"r": 80
+},
+{
+"name": "Liujiagang",
+"lon": 121.2,
+"lat": 31.6,
+"kind": "site"
+},
+{
+"name": "Siffin",
+"lon": 38.8,
+"lat": 35.95,
+"kind": "site"
+},
+{
+"name": "Ain Jalut",
+"lon": 35.36,
+"lat": 32.55,
+"kind": "site"
+},
+{
+"name": "Kujataa",
+"lon": -45.5,
+"lat": 61.0,
+"kind": "region",
+"r": 50
+},
+{
+"name": "Disko Bay",
+"lon": -52.0,
+"lat": 69.0,
+"kind": "sea",
+"r": 80
+},
+{
+"name": "Futuna",
+"lon": -178.12,
+"lat": -14.28,
+"kind": "island"
+},
+{
+"name": "Tokharistan",
+"lon": 68.5,
+"lat": 37.0,
+"kind": "region",
+"r": 200
+},
+{
+"name": "Chao Phraya",
+"aliases": [
+"Phraya"
+],
+"lon": 100.5,
+"lat": 15.0,
+"kind": "river",
+"r": 300
+},
+{
+"name": "Khökh Khot",
+"lon": 111.65,
+"lat": 40.82,
+"kind": "city"
+},
+{
+"name": "Yang-Yang",
+"lon": -15.1,
+"lat": 15.4,
+"kind": "city"
+},
+{
+"name": "Malang",
+"lon": 112.63,
+"lat": -7.98,
+"kind": "city"
+}
+]

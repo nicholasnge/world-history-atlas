@@ -19,7 +19,9 @@ const $ = id => document.getElementById(id);
 let GZ = [], GZRE = null;
 function setGazetteer(list) {
   const by = new Map();
-  for (const g of list) for (const n of [g.name, ...(g.aliases || [])]) if (n && n.length > 2 && !by.has(n)) by.set(n, g);
+  // names that in these texts mostly mean people, not places
+  const block = new Set(['Washington', 'Wellington', 'Houston', 'Sucre', 'Victoria', 'Lincoln', 'Jackson', 'Bolívar', 'Columbus', 'Raffles', 'Stanley', 'Marshall', 'Nelson', 'Medina Sidonia']);
+  for (const g of list) for (const n of [g.name, ...(g.aliases || [])]) if (n && n.length > 2 && !block.has(n) && !by.has(n)) by.set(n, g);
   GZ = [...by.entries()].sort((a, b) => b[0].length - a[0].length);
   const rx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   if (GZ.length) GZRE = new RegExp('(?<![\\p{L}\\p{N}])(' + GZ.map(e => rx(esc(e[0]))).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
