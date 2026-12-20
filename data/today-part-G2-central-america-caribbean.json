@@ -1,0 +1,1647 @@
+[
+ {
+  "id": "850",
+  "name": "U.S. Virgin Islands",
+  "official": "Virgin Islands of the United States",
+  "status": "territory",
+  "capital": {
+   "name": "Charlotte Amalie",
+   "lon": -64.93,
+   "lat": 18.34
+  },
+  "government": "Unincorporated organized US territory with an elected governor and unicameral legislature",
+  "languages": [
+   "English",
+   "Spanish",
+   "Virgin Islands Creole"
+  ],
+  "religions": "Protestant ~59% (Baptist, Methodist, Moravian, Pentecostal), Catholic ~27%, other or none ~14%",
+  "currency": "US dollar (USD)",
+  "line": "A United States territory of three main islands, St. Thomas, St. Croix and St. John, bought from Denmark in 1917 and living mainly off tourism.",
+  "industries": [
+   "Cruise and resort tourism",
+   "Rum distilling",
+   "Retail and duty-free shopping",
+   "Government services",
+   "Construction"
+  ],
+  "exports": [
+   "Rum",
+   "Tourism services",
+   "Refined petroleum (intermittent)"
+  ],
+  "notes": [
+   "It is the only place under the US flag where cars drive on the left, a habit inherited from the Danish era and kept even though most vehicles are left-hand drive.",
+   "Residents have been US citizens since 1927 but cannot vote in presidential elections and send only a non-voting delegate to Congress.",
+   "About two-thirds of St. John is Virgin Islands National Park, much of it donated by the Rockefeller family in the 1950s.",
+   "The huge oil refinery on St. Croix, once one of the largest in the Western Hemisphere, closed in 2012; a 2021 restart failed within months after pollution incidents."
+  ]
+ },
+ {
+  "id": "630",
+  "name": "Puerto Rico",
+  "official": "Commonwealth of Puerto Rico",
+  "status": "territory",
+  "capital": {
+   "name": "San Juan",
+   "lon": -66.11,
+   "lat": 18.47
+  },
+  "government": "Unincorporated US territory (commonwealth) with its own constitution, governor and bicameral legislature",
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "religions": "Catholic ~55%, Protestant and evangelical ~30%, none ~10%",
+  "currency": "US dollar (USD)",
+  "line": "A self-governing United States territory whose residents are US citizens without a vote for president, still debating statehood, independence or the status quo.",
+  "industries": [
+   "Pharmaceutical manufacturing",
+   "Medical devices",
+   "Tourism",
+   "Finance and insurance",
+   "Electronics",
+   "Rum distilling"
+  ],
+  "exports": [
+   "Pharmaceuticals and biologics",
+   "Medical instruments",
+   "Organic chemicals",
+   "Rum"
+  ],
+  "notes": [
+   "More people of Puerto Rican descent now live on the US mainland than on the island itself, after waves of emigration that accelerated after the 2006 recession and Hurricane Maria in 2017.",
+   "Islanders have voted for statehood in several non-binding referendums since 2012, but only the US Congress can change the island's status.",
+   "A federal oversight board created by the 2016 PROMESA law has supervised the island's budget and steered the largest municipal-style debt restructuring in US history.",
+   "The Arecibo radio telescope, for decades the world's largest single-dish telescope, collapsed in 2020 and was not rebuilt."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Puerto Rico makes its living largely from manufacturing pharmaceuticals, biologics and medical devices for the US market, an industry built on federal tax breaks under Section 936. Their phase-out by 2006 helped trigger a decade-long recession, a debt crisis and default. The island remains one of the world's major drug-making centers, and US efforts to bring medical supply chains home have revived some investment. Tourism around San Juan and federal transfers are other pillars, while local tax incentives (Act 60) have drawn wealthy newcomers, causing friction over housing. Its main weakness is the electricity grid: Hurricane Maria wrecked it in 2017, and blackouts remain common despite privatized transmission and a push toward solar. US shipping rules under the Jones Act also raise import costs."
+    },
+    {
+     "title": "People and society",
+     "text": "Puerto Ricans are of mixed Spanish, African and Taíno ancestry, and Spanish is the everyday language even though English is co-official and widely understood. The population has fallen since the mid-2000s as young people moved to Florida, New York and elsewhere on the mainland, leaving the island one of the fastest-ageing places in the Americas, with very low birth rates and many closed schools. Most people live along the coasts, especially in the San Juan metro area, Ponce, Mayagüez and Caguas. Culture mixes Hispanic Caribbean and American influences: salsa, reggaetón and bomba music, baseball and basketball, and the colonial streets of Old San Juan. Island identity is strong; Puerto Rico competes separately at the Olympics."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Puerto Rico has had its own constitution since 1952 and elects a governor and legislature, but it sits under the authority of the US Congress, which can override local law. Politics is organized around status rather than left and right: one major party favors statehood, another the commonwealth arrangement, and independence parties have recently gained ground among younger voters. The PROMESA oversight board limits the elected government's control over its own budget. Residents pay no federal income tax on island-sourced income but receive lower federal benefits than states. The island hosts US military facilities less than before; the Vieques bombing range closed in 2003 after long protests."
+    },
+    {
+     "title": "How it got here",
+     "text": "Columbus reached the island in 1493 and Spain held it for four centuries, fortifying San Juan with the El Morro and San Cristóbal fortresses and growing sugar and coffee with enslaved African labor. Slavery ended in 1873. In 1898 the United States seized Puerto Rico in the Spanish-American War, and the 1917 Jones Act made its people US citizens. Mid-century Operation Bootstrap industrialized the island and the 1952 commonwealth constitution gave home rule. Tax-driven manufacturing boomed until the 2000s, after which recession, a debt default in 2015-2016, emigration and Hurricane Maria shaped the present."
+    }
+   ]
+  }
+ },
+ {
+  "id": "136",
+  "name": "Cayman Islands",
+  "official": "Cayman Islands",
+  "status": "territory",
+  "capital": {
+   "name": "George Town",
+   "lon": -81.38,
+   "lat": 19.29
+  },
+  "government": "British Overseas Territory with an elected parliament and a UK-appointed governor",
+  "languages": [
+   "English",
+   "Spanish",
+   "Tagalog"
+  ],
+  "religions": "Christianity ~80% (Church of God, Presbyterian/United Church, Seventh-day Adventist, Catholic), none ~10%",
+  "currency": "Cayman Islands dollar (KYD), pegged to the US dollar",
+  "line": "A British Overseas Territory with no income tax that has become one of the world's leading domiciles for hedge funds and offshore companies.",
+  "industries": [
+   "Investment fund domiciling and administration",
+   "Banking and insurance",
+   "Tourism and diving",
+   "Real estate and construction",
+   "Legal and accounting services"
+  ],
+  "exports": [
+   "Financial and fund administration services",
+   "Tourism services",
+   "Captive insurance services"
+  ],
+  "notes": [
+   "There is no income, corporate or capital-gains tax; the government lives mainly on import duties, work-permit and company registration fees.",
+   "Roughly half the people living there are foreign workers on permits, many from Jamaica, the Philippines, Britain, Canada and India.",
+   "Stingray City, a sandbar in the North Sound of Grand Cayman, lets visitors stand in waist-deep water among wild southern stingrays that gather where fishermen once cleaned their catch.",
+   "The islands are the summits of a submarine ridge next to the Cayman Trough, the deepest point in the Caribbean Sea."
+  ]
+ },
+ {
+  "id": "060",
+  "name": "Bermuda",
+  "official": "Bermuda",
+  "status": "territory",
+  "capital": {
+   "name": "Hamilton",
+   "lon": -64.78,
+   "lat": 32.29
+  },
+  "government": "Self-governing British Overseas Territory with a parliament and UK-appointed governor",
+  "languages": [
+   "English",
+   "Portuguese"
+  ],
+  "religions": "Protestant ~45% (Anglican, African Methodist Episcopal, Seventh-day Adventist), Catholic ~15%, none ~20%",
+  "currency": "Bermudian dollar (BMD), at par with the US dollar",
+  "line": "Britain's oldest overseas territory, a North Atlantic island chain far north of the Caribbean that serves as a global center for reinsurance.",
+  "industries": [
+   "Reinsurance and insurance",
+   "International business services",
+   "Tourism",
+   "Real estate",
+   "Shipping and aircraft registration"
+  ],
+  "exports": [
+   "Reinsurance services",
+   "Tourism services",
+   "Financial services"
+  ],
+  "notes": [
+   "Bermuda lies about 1,000 km off North Carolina, in the Atlantic, not the Caribbean; it is often grouped with the Caribbean only for convenience.",
+   "Its parliament first met in 1620, making it one of the oldest continuously sitting legislatures in the Commonwealth.",
+   "The white stepped limestone roofs on Bermudian houses are designed to catch rainwater, which is stored in tanks beneath each house because the island has no rivers or lakes.",
+   "Bermudians voted against independence in a 1995 referendum, and visitors cannot rent cars; they ride scooters or small electric vehicles instead."
+  ]
+ },
+ {
+  "id": "092",
+  "name": "British Virgin Islands",
+  "official": "Virgin Islands",
+  "status": "territory",
+  "capital": {
+   "name": "Road Town",
+   "lon": -64.62,
+   "lat": 18.43
+  },
+  "government": "British Overseas Territory with an elected House of Assembly and UK-appointed governor",
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "religions": "Protestant ~70% (Methodist, Anglican, Church of God, Seventh-day Adventist), Catholic ~9%, other or none",
+  "currency": "US dollar (USD)",
+  "line": "A British Overseas Territory of about sixty islands east of Puerto Rico, earning its living from offshore company registration and yacht-charter tourism.",
+  "industries": [
+   "Offshore company incorporation",
+   "Trust and legal services",
+   "Yacht charter and sailing tourism",
+   "Luxury resorts",
+   "Construction"
+  ],
+  "exports": [
+   "Company registration and financial services",
+   "Tourism services",
+   "Rum"
+  ],
+  "notes": [
+   "Hundreds of thousands of active 'BVI business companies' are registered in a territory of a few tens of thousands of people; incorporation fees fund much of the government.",
+   "In 2022 the territory's then-premier was arrested in Miami in a US drug-trafficking sting, and a UK inquiry recommended suspending self-government; London instead imposed a reform programme.",
+   "The Baths on Virgin Gorda are a beach of giant granite boulders forming grottoes and tidal pools, unusual in a region dominated by limestone and volcanic rock.",
+   "Although it is British, the territory has used the US dollar since 1959, reflecting its ties to the neighboring US Virgin Islands."
+  ]
+ },
+ {
+  "id": "796",
+  "name": "Turks and Caicos Islands",
+  "official": "Turks and Caicos Islands",
+  "status": "territory",
+  "capital": {
+   "name": "Cockburn Town",
+   "lon": -71.14,
+   "lat": 21.46
+  },
+  "government": "British Overseas Territory with an elected House of Assembly and UK-appointed governor",
+  "languages": [
+   "English",
+   "Haitian Creole",
+   "Spanish"
+  ],
+  "religions": "Protestant ~70% (Baptist, Church of God, Anglican, Methodist), Catholic ~11%, other or none",
+  "currency": "US dollar (USD)",
+  "line": "A British Overseas Territory south-east of the Bahamas whose luxury beach tourism, centered on Providenciales, has fuelled rapid growth and heavy immigration.",
+  "industries": [
+   "Luxury resort tourism",
+   "Real estate and construction",
+   "Offshore financial services",
+   "Fishing (spiny lobster and queen conch)"
+  ],
+  "exports": [
+   "Tourism services",
+   "Spiny lobster",
+   "Queen conch"
+  ],
+  "notes": [
+   "Britain suspended the islands' self-government from 2009 to 2012 after an inquiry found systemic corruption in the sale of Crown land.",
+   "The capital, Cockburn Town on Grand Turk, is tiny compared with Providenciales, where most residents and nearly all resorts are.",
+   "After his 1962 orbital flight, John Glenn was brought to Grand Turk for debriefing, as it hosted a US missile-tracking station.",
+   "Large numbers of Haitians attempt the dangerous sea crossing to the islands, and Haitian-born workers make up a substantial share of the labor force."
+  ]
+ },
+ {
+  "id": "780",
+  "name": "Trinidad and Tobago",
+  "official": "Republic of Trinidad and Tobago",
+  "status": "sovereign",
+  "capital": {
+   "name": "Port of Spain",
+   "lon": -61.52,
+   "lat": 10.65
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "English",
+   "Trinidadian Creole",
+   "Spanish",
+   "Trinidadian Hindustani"
+  ],
+  "religions": "Christianity ~63% (Catholic ~21%, Pentecostal and other Protestant), Hinduism ~18%, Islam ~5%, other or none",
+  "currency": "Trinidad and Tobago dollar (TTD)",
+  "line": "The Caribbean's leading energy producer, a twin-island republic whose natural gas feeds LNG, ammonia and methanol plants, and the birthplace of the steelpan.",
+  "industries": [
+   "Natural gas and LNG",
+   "Petrochemicals (ammonia and methanol)",
+   "Oil production",
+   "Iron and steel",
+   "Food and beverage manufacturing",
+   "Financial services"
+  ],
+  "exports": [
+   "Liquefied natural gas",
+   "Ammonia",
+   "Methanol",
+   "Crude and refined petroleum",
+   "Iron and steel products"
+  ],
+  "notes": [
+   "The steelpan, made from discarded oil drums, was invented in Trinidad in the 1930s and 1940s and is often called the only acoustic instrument invented in the 20th century.",
+   "Pitch Lake at La Brea is the world's largest natural deposit of asphalt; its bitumen has paved roads from London to New York.",
+   "The island of Trinidad is a geological fragment of South America, only about 11 km from Venezuela across the Dragon's Mouth strait.",
+   "Point Lisas on Trinidad's west coast makes the country one of the world's largest exporters of ammonia and methanol."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Hydrocarbons dominate: oil was found in the early 20th century, and since the 1990s natural gas from offshore fields has fed Atlantic LNG at Point Fortin and the ammonia, methanol and steel plants of the Point Lisas estate. Energy provides most export earnings and a large share of government revenue, making the budget sensitive to gas prices. Gas output has declined as older fields deplete, leaving petrochemical plants short of feedstock, and the state-owned Petrotrin refinery closed in 2018. Plans to develop the cross-border Dragon gas field with Venezuela depend on US sanctions policy. A heritage fund saves some energy revenue, while finance, manufacturing for Caribbean markets and Tobago's tourism are the main efforts to diversify."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is almost evenly split between people of African and of Indian descent, with a large mixed group and small Chinese, Syrian-Lebanese, European and Venezuelan communities. Indian Trinidadians descend from indentured laborers brought in 1845-1917 after slavery ended, which is why Hindu and Muslim festivals such as Divali and Eid are public holidays alongside Christian ones. Most people live along Trinidad's east-west corridor from Port of Spain to Arima and in San Fernando; Tobago is quieter and mostly Afro-Trinidadian. Carnival, calypso, soca and chutney music are central to national life. Violent crime linked to gangs and drug trafficking has risen sharply and dominates public debate, and the government has used states of emergency."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Trinidad and Tobago is a stable parliamentary democracy with a ceremonial president elected by parliament. Politics has long been shaped by two parties drawing support largely along ethnic lines: one rooted among Afro-Trinidadians, the other among Indo-Trinidadians, and power changes hands peacefully through elections. Tobago has its own House of Assembly and presses for more autonomy. The country is a founding member of CARICOM and hosts the Caribbean Court of Justice, though it still uses the UK Privy Council as its final court of appeal. Relations with neighboring Venezuela matter for gas, migration and security, as do ties with the United States."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spain claimed Trinidad after Columbus in 1498 but settled it lightly; from 1783 it invited Catholic French planters and their enslaved Africans, giving the island French Creole roots. Britain took Trinidad in 1797 and later joined it with Tobago in 1889. After emancipation in 1834-38, planters imported Indian indentured workers. Oil and labor unrest in the 1930s produced modern trade unions and politics. Independence came in 1962 and a republic in 1976. The 1970s oil boom financed industrialization, and a 1990 coup attempt by the Jamaat al Muslimeen, who held parliament hostage, remains a national trauma."
+    }
+   ]
+  }
+ },
+ {
+  "id": "670",
+  "name": "Saint Vincent and the Grenadines",
+  "official": "Saint Vincent and the Grenadines",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kingstown",
+   "lon": -61.23,
+   "lat": 13.16
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Vincentian Creole"
+  ],
+  "religions": "Protestant ~75% (Pentecostal, Anglican, Methodist, Seventh-day Adventist, Baptist), Catholic ~6%, other or none",
+  "currency": "East Caribbean dollar (XCD)",
+  "line": "A small Eastern Caribbean state of one volcanic main island and a string of Grenadine islets, recovering from a 2021 eruption and 2024's Hurricane Beryl.",
+  "industries": [
+   "Tourism and yachting",
+   "Bananas and root crops",
+   "Arrowroot processing",
+   "Fishing",
+   "Construction"
+  ],
+  "exports": [
+   "Dasheen and other root crops",
+   "Bananas",
+   "Flour (milled from imported wheat)",
+   "Tourism services"
+  ],
+  "notes": [
+   "La Soufrière volcano erupted explosively in April 2021, forcing the evacuation of the northern third of the main island and coating it in ash.",
+   "In 1797 the British deported thousands of Garifuna (Black Caribs) from the island to Roatán off Honduras; their descendants now live along the Central American coast.",
+   "Bequia is one of the few places where the International Whaling Commission allows a small aboriginal hunt of humpback whales, using traditional open sailboats.",
+   "Voters rejected a 2009 referendum to replace the British monarch with a president."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The economy once rested on bananas sold to Britain under preferential terms; when those preferences ended in the 2000s, output collapsed and the country turned to tourism. Argyle International Airport, opened in 2017, allows direct long-haul flights, and the Grenadines, especially Mustique, Canouan and Bequia, attract yachts and high-end visitors. Farmers still grow dasheen, eddoes and arrowroot for regional markets. The economy is small, import-dependent and exposed to natural disasters: the 2021 eruption hit agriculture in the north, the COVID-19 slump hit tourism, and Hurricane Beryl in 2024 destroyed most homes on Union Island. Remittances and public investment, partly financed by borrowing and disaster funds, support recovery."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Vincentians are of African descent, with mixed, Indian, Portuguese (descended from Madeiran laborers) and Kalinago-Garifuna minorities. About a quarter live in and around Kingstown, and many families depend on relatives abroad in Britain, Canada, the United States and other Caribbean islands, where a diaspora roughly as large as the home population lives. English is official, though Vincentian Creole is the language of daily life. Christianity, especially Pentecostal and Anglican churches, shapes social life. Cricket, carnival (Vincy Mas, held in summer) and calypso are popular. Youth unemployment and emigration of skilled workers are persistent concerns."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The country is a Westminster-style parliamentary democracy with the British monarch as head of state, represented by a governor-general. Two parties, the Unity Labour Party and the New Democratic Party, have alternated in power, with elections usually closely fought. It is a member of CARICOM and the Organisation of Eastern Caribbean States, sharing the East Caribbean dollar and a common Supreme Court. Despite its size it won a non-permanent seat on the UN Security Council for 2020-21, the smallest country ever to do so. It recognizes Taiwan and maintains close ties with Venezuela and Cuba."
+    },
+    {
+     "title": "How it got here",
+     "text": "Fierce resistance by the Kalinago and Garifuna kept Europeans from settling the island until the 18th century, longer than most of the Caribbean. Britain and France contested it until the British prevailed and, after the Second Carib War, deported the Garifuna in 1797. Sugar plantations worked by enslaved Africans followed, and later Portuguese and Indian laborers. The economy shifted to arrowroot and then bananas. Universal suffrage came in 1951, statehood in association with Britain in 1969, and independence in 1979, the same year La Soufrière erupted."
+    }
+   ]
+  }
+ },
+ {
+  "id": "662",
+  "name": "Saint Lucia",
+  "official": "Saint Lucia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Castries",
+   "lon": -61.0,
+   "lat": 14.01
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Saint Lucian Creole (Kwéyòl)"
+  ],
+  "religions": "Catholic ~60%, Protestant ~25% (Seventh-day Adventist, Pentecostal, Anglican), other or none",
+  "currency": "East Caribbean dollar (XCD)",
+  "line": "A volcanic Windward island whose tourism is built around the twin Pitons, and which has produced two Nobel laureates from a tiny population.",
+  "industries": [
+   "Tourism and resorts",
+   "Bananas and agriculture",
+   "Rum and beer brewing",
+   "Citizenship by investment",
+   "Light manufacturing"
+  ],
+  "exports": [
+   "Tourism services",
+   "Rum",
+   "Beer",
+   "Bananas",
+   "Paper packaging"
+  ],
+  "notes": [
+   "The economist Arthur Lewis (1979) and the poet Derek Walcott (1992) were both Saint Lucian, giving it more Nobel laureates per head than any other country.",
+   "The island changed hands between Britain and France about 14 times, earning the nickname 'Helen of the West Indies'; most people still speak a French-based Creole.",
+   "Near Soufrière is a 'drive-in volcano', the Sulphur Springs, where a road leads right into a steaming caldera.",
+   "The Pitons, two steep volcanic spires rising straight from the sea, are a UNESCO World Heritage Site and appear on the national flag in stylized form."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism is the backbone, from all-inclusive resorts around Rodney Bay and Castries to boutique hotels near Soufrière, with Hewanorra airport in the south handling long-haul flights. Bananas were the main export until the loss of European trade preferences in the 1990s and 2000s; production is now much smaller. A rum distillery and a brewery export regionally, and a citizenship-by-investment programme brings in significant revenue. The economy depends heavily on visitors from the United States, Britain and Canada, so the COVID-19 pandemic caused a deep contraction. Public debt, high energy costs from imported fuel and hurricane risk are key vulnerabilities; geothermal power near Soufrière has been studied for years."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Saint Lucians are of African descent, with mixed-race, Indo-Caribbean and small European minorities. Although English is the official language, Kwéyòl, a French-based Creole, is spoken by most people at home, a legacy of French colonization and Catholic missionaries; Jounen Kwéyòl (Creole Day) is celebrated each October. About a third of the population lives in the Castries area, and much of the rest along the coast, since the interior is mountainous rainforest. Family links with the diaspora in Britain, the United States and Canada are strong. Crime and youth unemployment are pressing issues. Cricket, carnival in July, and the Saint Lucia Jazz Festival are cultural highlights."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Saint Lucia is a Westminster-style democracy with the British monarch represented by a governor-general and a two-party system, the Saint Lucia Labour Party and the United Workers Party, which alternate in government through regular elections. It belongs to CARICOM and the Organisation of Eastern Caribbean States, whose Commission is headquartered in Castries. It has switched diplomatic recognition between China and Taiwan, and currently recognizes Taiwan. Debates over replacing the monarchy with a republic recur but have not been put to a referendum."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Kalinago resisted early European attempts at settlement in the 1600s. France established the first lasting colony, and for 150 years Britain and France fought over the island for its sheltered harbor at Castries. Britain took final control in 1814, but French language, law and Catholicism endured. Sugar plantations relied on enslaved Africans until emancipation in 1834-38, followed by Indian indentured laborers. Castries became a coaling station for steamships. Saint Lucia gained internal self-government in 1967 and independence in 1979, and bananas then tourism carried the economy."
+    }
+   ]
+  }
+ },
+ {
+  "id": "659",
+  "name": "Saint Kitts and Nevis",
+  "official": "Federation of Saint Christopher and Nevis",
+  "status": "sovereign",
+  "capital": {
+   "name": "Basseterre",
+   "lon": -62.72,
+   "lat": 17.3
+  },
+  "government": "Federal parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Kittitian Creole"
+  ],
+  "religions": "Protestant ~75% (Anglican, Methodist, Pentecostal, Moravian), Catholic ~6%, other or none",
+  "currency": "East Caribbean dollar (XCD)",
+  "line": "The smallest sovereign state in the Americas, a two-island federation that pioneered selling citizenship to foreign investors.",
+  "industries": [
+   "Tourism and cruise calls",
+   "Citizenship by investment",
+   "Offshore universities (medical and veterinary schools)",
+   "Electronics assembly",
+   "Construction and real estate"
+  ],
+  "exports": [
+   "Citizenship-by-investment and tourism services",
+   "Electrical switches and machinery parts",
+   "Education services"
+  ],
+  "notes": [
+   "Its citizenship-by-investment programme, launched in 1984, is the oldest in the world, and passport sales have at times financed a large share of the national budget.",
+   "Nevis has a constitutional right to secede; a 1998 referendum won a majority for independence but fell short of the required two-thirds.",
+   "Alexander Hamilton, a founding father of the United States, was born in Charlestown on Nevis.",
+   "St. Kitts was the first English colony in the Caribbean, settled in 1623, and its Brimstone Hill Fortress is a UNESCO World Heritage Site."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Sugar ruled St. Kitts for more than three centuries until the state-owned industry closed in 2005, ending large-scale cane growing. The country pivoted to tourism, with cruise ships calling at Port Zante in Basseterre and resorts on the Frigate Bay peninsula and Nevis. Citizenship by investment became a major revenue source, funding budgets and a sugar-transition fund, though US and EU scrutiny of passport programmes forced tighter due diligence and higher prices. Offshore universities such as Ross University's veterinary school bring student spending, and a few factories assemble electrical components for export. Nevis has its own offshore financial services sector. Dependence on imported fuel and hurricane exposure are key risks; geothermal power on Nevis is being developed."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are of African descent, with small European, Portuguese, Lebanese and Indian communities. About three-quarters live on St. Kitts, many in Basseterre; Nevis is more rural and has a distinct identity and its own island assembly. Emigration to Britain, the United States, the US Virgin Islands and Canada has long been common, and remittances matter. Daily speech is a local English Creole. Churches, cricket, and festivals such as Sugar Mas (the Christmas-New Year carnival) and Nevis Culturama are central to community life. Like other small islands, the country faces high rates of diabetes and other lifestyle diseases."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Saint Kitts and Nevis is a federation with a national parliament in Basseterre, a governor-general representing the British monarch, and a Nevis Island Administration with significant autonomy, including the right to leave the federation by referendum. Federal politics is a contest between the Saint Kitts-Nevis Labour Party and the People's Action Movement, with Nevis-based parties often decisive. The country is a member of CARICOM and the Organisation of Eastern Caribbean States, and the Eastern Caribbean Central Bank is headquartered in Basseterre. It recognizes Taiwan and maintains visa-free access to many countries, which underpins the value of its passport."
+    },
+    {
+     "title": "How it got here",
+     "text": "The English settled St. Kitts in 1623 and the French arrived soon after; together they massacred the Kalinago at Bloody Point in 1626 and then shared the island uneasily until Britain took it all in 1713. Nevis, settled in 1628, became one of the richest sugar colonies. Enslaved Africans worked the plantations until emancipation in 1834. Anguilla was administratively joined to the colony and broke away in 1967-69. Statehood in association with Britain followed in 1967 and full independence in 1983, after which the end of sugar led to tourism and passport sales."
+    }
+   ]
+  }
+ },
+ {
+  "id": "591",
+  "name": "Panama",
+  "official": "Republic of Panama",
+  "status": "sovereign",
+  "capital": {
+   "name": "Panama City",
+   "lon": -79.52,
+   "lat": 8.98
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Spanish",
+   "Ngäbere",
+   "English Creole",
+   "Guna"
+  ],
+  "religions": "Catholic ~65%, Protestant and evangelical ~25%, none ~7%",
+  "currency": "Balboa (PAB), at par with the US dollar, which circulates as legal tender",
+  "line": "The isthmus nation that runs the Panama Canal, using it, its free zone, ports and the world's largest ship registry to become Central America's richest economy.",
+  "industries": [
+   "Panama Canal operations",
+   "Ports, logistics and the Colón Free Zone",
+   "Banking and finance",
+   "Ship registry and maritime services",
+   "Construction and real estate",
+   "Copper mining (suspended)"
+  ],
+  "exports": [
+   "Canal transit and logistics services",
+   "Re-exports from the Colón Free Zone",
+   "Copper concentrate (until 2023)",
+   "Bananas",
+   "Shrimp and fish"
+  ],
+  "notes": [
+   "Panama has no paper currency of its own: the balboa exists only as coins, and US dollar banknotes are used for everything else.",
+   "More ships fly Panama's flag than any other country's; most never visit Panama, because registration is cheap and lightly regulated.",
+   "A severe drought in 2023 lowered Gatún Lake so much that the canal had to cut daily transits, since every passage releases millions of litres of fresh water into the sea.",
+   "In 2024 residents of Gardi Sugdub, a crowded Guna island off the Caribbean coast, began relocating to the mainland because of rising seas."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Panama's economy is built on its position: the canal, expanded in 2016 with locks for larger Neopanamax ships, earns tolls that flow to the state, while ports at both ends, the Colón Free Zone, an international banking center and a large ship registry turn transit into a services economy. Copa Airlines' hub at Tocumen links the Americas. Growth was among the fastest in the region for two decades, financed in part by construction booms. Vulnerabilities include water: the canal depends on rainfall, and a new reservoir on the Río Indio is planned. The huge Cobre Panamá copper mine was closed in 2023 after mass protests and a Supreme Court ruling, removing a major export. Panama has also worked to leave international money-laundering grey lists after the Panama Papers."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Panamanians are mestizo, with large Afro-Panamanian communities, many descended from West Indian workers who built the railroad and canal, plus Indigenous peoples such as the Ngäbe, Guna and Emberá, who govern semi-autonomous comarcas. Chinese, Arab, Jewish and recent Venezuelan and Colombian communities add to the mix. Half the population lives in the Panama City metro area, whose skyline of towers contrasts with poverty in Indigenous regions and the Darién. Inequality is high despite wealth. Spanish dominates, and English is common in Bocas del Toro and Colón. In 2023 more than half a million migrants crossed the Darién Gap jungle heading north, a flow that fell sharply in 2025."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Panama is a presidential democracy with a single-term president and a unicameral National Assembly; elections are competitive and power alternates among several parties. The country has no army, having abolished it after 1990, and relies on police and border forces. The canal is run by an autonomous authority and is constitutionally neutral, open to all shipping. Its strategic weight draws great-power attention: Panama switched recognition from Taiwan to China in 2017, while the United States, its main security partner, has pressed in recent years to limit Chinese involvement in canal-side ports. Panama is also central to regional migration policy."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spain used the isthmus from the 1500s to carry Peruvian silver between oceans, and Panama later joined Gran Colombia and then Colombia. A US-built railroad (1855) served California's gold rush, and a French canal attempt collapsed in the 1880s amid disease and bankruptcy. In 1903 Panama seceded from Colombia with US backing, and the United States built the canal (opened 1914) and controlled a Canal Zone. Decades of protest led to the 1977 Torrijos-Carter Treaties. The 1989 US invasion removed military ruler Manuel Noriega, and on 31 December 1999 Panama took full control of the canal."
+    }
+   ]
+  }
+ },
+ {
+  "id": "558",
+  "name": "Nicaragua",
+  "official": "Republic of Nicaragua",
+  "status": "sovereign",
+  "capital": {
+   "name": "Managua",
+   "lon": -86.25,
+   "lat": 12.13
+  },
+  "government": "Presidential republic under authoritarian one-party rule",
+  "languages": [
+   "Spanish",
+   "Miskito",
+   "Nicaraguan Creole English",
+   "Mayangna"
+  ],
+  "religions": "Catholic ~45%, evangelical Protestant ~35%, none ~15%",
+  "currency": "Córdoba (NIO)",
+  "line": "Central America's largest country, governed since 2007 by the Sandinista party, which after the 2018 protests has dismantled opposition, independent media and much of civil society.",
+  "industries": [
+   "Gold mining",
+   "Cattle and beef",
+   "Coffee",
+   "Free-zone manufacturing (apparel and wire harnesses)",
+   "Sugar and peanuts",
+   "Remittance-driven retail"
+  ],
+  "exports": [
+   "Gold",
+   "Insulated wire harnesses",
+   "Apparel",
+   "Beef",
+   "Coffee"
+  ],
+  "notes": [
+   "Nicaraguan Sign Language arose spontaneously in the 1980s when deaf children brought together in new Managua schools invented it themselves, giving linguists a rare view of a language being born.",
+   "Lake Nicaragua holds bull sharks that travel up the San Juan River from the Caribbean, and its Ometepe island is formed by two volcanoes.",
+   "Since 2023 the government has stripped hundreds of critics, including priests, writers and former Sandinista commanders, of their citizenship and expelled many abroad.",
+   "A Chinese-backed concession granted in 2013 to dig a canal rival to Panama's was never built and was revoked in 2024."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Nicaragua is one of the poorest countries in the Americas. Gold, mined increasingly by foreign companies in the north and on the Caribbean side, has become the top export, ahead of beef, coffee, sugar and peanuts. Free-trade zones assemble apparel and automotive wire harnesses, mainly for the US market under the CAFTA-DR agreement. Remittances from Nicaraguans in the United States, Costa Rica and Spain have soared since 2018 and now rival exports as a source of foreign currency. The economy contracted after the 2018 crisis and the pandemic, then recovered, but foreign investment is weak, US tariffs and sanctions risks loom, and cattle ranching drives deforestation in reserves such as Bosawás."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Nicaraguans are mestizo and live on the Pacific side, in Managua, León, Granada and Masaya. The Caribbean coast, a separate world historically under British influence, is home to Miskito, Mayangna, Rama and Garifuna peoples and English-speaking Creoles, with two autonomous regions centered on Bilwi (Puerto Cabezas) and Bluefields. Emigration has surged since 2018: hundreds of thousands left for Costa Rica and the United States, draining young workers. The Catholic Church, long central to life, has faced arrests of clergy, expulsions and closure of its universities and charities, while evangelical churches have grown. Baseball, not football, is the national sport."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Formally a republic with elections, Nicaragua functions as an authoritarian state dominated by the Sandinista National Liberation Front and the ruling family. After security forces and paramilitaries crushed the 2018 protests, killing hundreds, the government jailed opposition candidates before the 2021 election, closed thousands of NGOs and independent media, and seized universities. A 2025 constitutional overhaul created a joint co-presidency and placed the courts, legislature and electoral body under the executive. Nicaragua left the OAS, aligns with Russia, China, Cuba and Venezuela, and switched recognition from Taiwan to China in 2021, while facing US and EU sanctions."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spanish colonial rule centered on León and Granada, whose rivalry outlived independence in 1821 and ended with a compromise capital at Managua. In 1856 the American filibuster William Walker briefly made himself president. US Marines occupied the country from 1912 to 1933, fighting Augusto Sandino's guerrillas; the Somoza family then ruled until the 1979 Sandinista revolution. The 1980s brought the US-backed Contra war and economic collapse, ending with the 1990 elections in which the Sandinistas lost. They returned to power by election in 2007 and have since concentrated control step by step."
+    }
+   ]
+  }
+ },
+ {
+  "id": "533",
+  "name": "Aruba",
+  "official": "Aruba",
+  "status": "territory",
+  "capital": {
+   "name": "Oranjestad",
+   "lon": -70.03,
+   "lat": 12.52
+  },
+  "government": "Constituent country of the Kingdom of the Netherlands with a parliamentary system",
+  "languages": [
+   "Papiamento",
+   "Dutch",
+   "Spanish",
+   "English"
+  ],
+  "religions": "Catholic ~75%, Protestant ~10%, other or none",
+  "currency": "Aruban florin (AWG), pegged to the US dollar",
+  "line": "A dry island off Venezuela that is a self-governing country within the Kingdom of the Netherlands, living almost entirely on tourism, mainly from the United States.",
+  "industries": [
+   "Tourism and hotels",
+   "Financial and business services",
+   "Water desalination and utilities",
+   "Oil storage and trans-shipment",
+   "Construction"
+  ],
+  "exports": [
+   "Tourism services",
+   "Re-exported petroleum products",
+   "Aloe vera products"
+  ],
+  "notes": [
+   "Aruba sits outside the main hurricane belt and gets little rain, so its landscape is cactus scrub, and the wind-bent divi-divi trees all lean the same way.",
+   "Nearly all drinking water comes from a seawater desalination plant, one of the largest in the Caribbean, and the tap water is safe to drink.",
+   "It left the Netherlands Antilles in 1986 under a separate status ('status aparte'), becoming its own country within the Kingdom.",
+   "Its south coast lies less than 30 km from Venezuela's Paraguaná Peninsula."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism is almost everything, with high-rise and low-rise hotel strips along Palm Beach and Eagle Beach catering mostly to American visitors and cruise passengers. The industry took over after Exxon closed the Lago refinery at San Nicolas in 1985, which had employed a large share of workers. A later refinery restart under other owners and a Venezuelan PDVSA lease both ended, and the site is now used mainly for storage. The island's high incomes come with high costs for imported food and fuel, and the pandemic stop to tourism forced emergency Dutch loans with conditions on public finances. Aruba is investing in wind and solar to cut fuel imports."
+    },
+    {
+     "title": "People and society",
+     "text": "Arubans are of mixed Indigenous Caquetío, European and African ancestry, with the Indigenous heritage more visible than on other Dutch Caribbean islands, and large communities of Colombians, Venezuelans, Dutch and Filipinos. Papiamento, a Creole based on Portuguese and Spanish with Dutch and African words, is the everyday language; most people also speak Dutch, Spanish and English. Arubans hold Dutch and therefore EU citizenship. Oranjestad and San Nicolas are the main towns, and the population is ageing. Carnival, which lasts weeks before Lent, and the annual Dera Gai harvest festival are local traditions."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Aruba is one of four countries in the Kingdom of the Netherlands, alongside the Netherlands, Curaçao and Sint Maarten. It runs its own internal affairs with an elected parliament (Staten) and a prime minister, while the Kingdom handles defense, foreign affairs and citizenship; the Dutch monarch is represented by a governor. Aruba is not part of the EU but is an associated overseas country. Its proximity to Venezuela makes migration and smuggling recurring issues, and the Netherlands has used Kingdom powers over financial supervision during crises."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Caquetío lived on Aruba when Spain claimed it in 1499, deeming it useless for plantations. The Dutch West India Company took it in 1636 and used it for ranching. A gold rush in the 19th century and aloe cultivation followed, and in 1924 the Lago refinery transformed the island into an industrial hub supplied with Venezuelan crude. Aruba chafed under rule from Curaçao within the Netherlands Antilles and won separate status in 1986. When the refinery closed the same decade, the island rebuilt its economy around tourism."
+    }
+   ]
+  }
+ },
+ {
+  "id": "531",
+  "name": "Curaçao",
+  "official": "Country of Curaçao",
+  "status": "territory",
+  "capital": {
+   "name": "Willemstad",
+   "lon": -68.93,
+   "lat": 12.11
+  },
+  "government": "Constituent country of the Kingdom of the Netherlands with a parliamentary system",
+  "languages": [
+   "Papiamentu",
+   "Dutch",
+   "English",
+   "Spanish"
+  ],
+  "religions": "Catholic ~70%, Pentecostal and other Protestant ~15%, other or none",
+  "currency": "Caribbean guilder (XCG), shared with Sint Maarten and pegged to the US dollar",
+  "line": "The largest of the Dutch Caribbean islands, a self-governing country in the Kingdom of the Netherlands whose economy has shifted from oil refining and offshore finance toward tourism.",
+  "industries": [
+   "Tourism",
+   "Oil refining and storage (largely idle)",
+   "Financial and e-gaming licensing services",
+   "Ship repair and port services",
+   "Logistics and trade"
+  ],
+  "exports": [
+   "Tourism services",
+   "Refined petroleum products",
+   "Financial services",
+   "Curaçao liqueur"
+  ],
+  "notes": [
+   "In 2025 Curaçao qualified for the 2026 FIFA World Cup, becoming the smallest nation by population ever to reach the tournament.",
+   "The Mikvé Israel-Emanuel synagogue in Willemstad, completed in 1732, is the oldest synagogue in continuous use in the Americas and has a sand-covered floor.",
+   "The blue liqueur named after the island is made from the peel of the laraha, a bitter orange descended from Valencia oranges that grew poorly in the island's dry soil.",
+   "The Caribbean guilder replaced the Netherlands Antillean guilder in 2025, fifteen years after the Netherlands Antilles themselves were dissolved."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "For most of the 20th century Curaçao revolved around the Shell refinery at Isla, which processed Venezuelan crude; it was sold to the island in 1985 and leased to PDVSA, but production stopped around 2019 as Venezuela's industry collapsed, and finding a new operator has proved difficult. The offshore finance sector also shrank after tax treaties changed. Tourism, including cruises and diving, has become the main growth engine, alongside port services, a dry dock, trade and a sizeable online-gambling licensing business that the government is reforming under international pressure. Public finances were supported by Dutch loans during the pandemic, with conditions attached."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are Afro-Curaçaoan, descended from enslaved Africans, alongside residents of Dutch, Sephardic Jewish, Latin American, Lebanese and Asian origin and many recent Venezuelan and Colombian migrants. Papiamentu, a Creole with Portuguese, Spanish, Dutch and African roots, is the language of daily life and is spoken across classes. Curaçaoans are Dutch citizens, and a large share have moved to the Netherlands for study and work, contributing to population ageing. Willemstad holds most of the population; its colorful Punda and Otrobanda waterfronts are a UNESCO World Heritage Site. Tambú music, carnival and baseball, which has sent many players to the US major leagues, are cultural touchstones."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Curaçao became a country within the Kingdom of the Netherlands on 10 October 2010, when the Netherlands Antilles were dissolved. It governs itself through an elected parliament and prime minister, while defense, foreign policy and citizenship are Kingdom matters, and the Dutch monarch is represented by a governor. Kingdom authorities supervise its public finances. The island is an associated overseas country of the EU. Proximity to Venezuela, about 65 km away, shapes migration, oil and security questions, and US forces use a forward operating location at the airport for counter-narcotics flights."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spain claimed Curaçao in 1499 and the Dutch West India Company seized it in 1634, making Willemstad a hub of the Atlantic slave trade and Caribbean commerce, with a prosperous Sephardic Jewish merchant community. In 1795 the enslaved Tula led a major revolt. Slavery ended in 1863. The opening of the Shell refinery in 1918 drew workers from across the region. Labour riots on 30 May 1969 burned parts of Willemstad and reshaped politics toward Afro-Curaçaoan leadership. After referendums, the island became a separate country in 2010."
+    }
+   ]
+  }
+ },
+ {
+  "id": "388",
+  "name": "Jamaica",
+  "official": "Jamaica",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kingston",
+   "lon": -76.79,
+   "lat": 18.01
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "religions": "Protestant ~65% (Church of God, Seventh-day Adventist, Pentecostal, Baptist), none ~20%, Catholic ~2%, Rastafari ~1%",
+  "currency": "Jamaican dollar (JMD)",
+  "line": "The largest English-speaking Caribbean island, known worldwide for reggae and sprinters, rebuilding after Category 5 Hurricane Melissa struck its west in 2025.",
+  "industries": [
+   "Tourism",
+   "Bauxite mining and alumina refining",
+   "Business process outsourcing",
+   "Agriculture (sugar, coffee, bananas)",
+   "Rum and food processing",
+   "Remittance and financial services"
+  ],
+  "exports": [
+   "Alumina and bauxite",
+   "Tourism services",
+   "Rum and spirits",
+   "Coffee",
+   "Refined petroleum"
+  ],
+  "notes": [
+   "In October 2025 Hurricane Melissa made landfall as a Category 5 storm, the strongest on record to hit the island, devastating western parishes such as St. Elizabeth and Westmoreland.",
+   "Jamaica has cut its public debt dramatically since the mid-2010s through sustained budget surpluses, an unusual feat backed across both main parties.",
+   "Blue Mountain coffee, grown on the slopes east of Kingston, is one of the world's most expensive, and most of it historically went to Japan.",
+   "The Accompong Maroons, descendants of escaped slaves, still hold land under a 1739 treaty with the British and celebrate it every January."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism, concentrated on the north coast around Montego Bay, Ocho Rios and Negril, is the largest earner, followed by remittances from the large diaspora and bauxite-alumina, whose plants have opened and closed with world prices. Call centers and other outsourcing in Kingston and Montego Bay employ tens of thousands. After decades of low growth and one of the world's heaviest debt burdens, IMF-backed reforms from 2013 brought fiscal discipline, an independent central bank with inflation targeting, and falling debt. Weak spots remain: low productivity, high crime that deters investment, informal work and exposure to hurricanes. Melissa in 2025 caused damage worth a large share of GDP, though catastrophe bonds and insurance paid out quickly."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Jamaicans are of African descent, with mixed, Indian, Chinese, European and Lebanese minorities, as the national motto 'Out of many, one people' signals. English is official, but Jamaican Patois is the everyday tongue and has spread worldwide through music. Kingston, the largest city, and Montego Bay hold much of the population. A diaspora roughly as large as the home population lives in Britain, the United States and Canada. Reggae, ska and dancehall, Rastafari, and track athletes such as those from Kingston's high-school championships give the island outsized cultural reach. High rates of violent crime, linked to gangs and guns, remain the biggest social problem, though murders have recently fallen."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Jamaica is a stable Westminster-style democracy with two dominant parties, the Jamaica Labour Party and the People's National Party, which alternate in power; politics in parts of Kingston was historically tied to armed 'garrison' communities. The British monarch remains head of state through a governor-general, but the government has moved to make Jamaica a republic, which requires a referendum. Jamaica is a founding member of CARICOM and a leading voice in the region. It has close ties with the United States, Britain, Canada and China, which has financed highways and other infrastructure."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Taíno inhabitants died out under Spanish rule after 1494. England captured Jamaica in 1655, and Port Royal became a buccaneer haven until an earthquake sank it in 1692. In the 18th century Jamaica was Britain's most valuable sugar colony, worked by hundreds of thousands of enslaved Africans; Maroon wars and the 1831 Baptist War rebellion preceded emancipation in 1834-38. The 1865 Morant Bay rebellion led to direct Crown rule. Labour unrest in 1938 produced the two parties that still dominate. Independence came in 1962; the 1970s brought democratic socialism, political violence and economic crisis."
+    }
+   ]
+  }
+ },
+ {
+  "id": "340",
+  "name": "Honduras",
+  "official": "Republic of Honduras",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tegucigalpa",
+   "lon": -87.21,
+   "lat": 14.07
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Spanish",
+   "Garifuna",
+   "Miskito",
+   "Bay Islands English"
+  ],
+  "religions": "Evangelical Protestant ~45%, Catholic ~35%, none ~15%",
+  "currency": "Lempira (HNL)",
+  "line": "A mountainous Central American country, the original 'banana republic', now reliant on coffee, garment factories and remittances while struggling with poverty, violence and emigration.",
+  "industries": [
+   "Apparel and textile assembly (maquilas)",
+   "Coffee",
+   "Automotive wire harnesses",
+   "Bananas and palm oil",
+   "Shrimp farming",
+   "Tourism in the Bay Islands"
+  ],
+  "exports": [
+   "Coffee",
+   "Apparel",
+   "Insulated wire harnesses",
+   "Palm oil",
+   "Bananas"
+  ],
+  "notes": [
+   "The phrase 'banana republic' was coined by the American writer O. Henry, who lived in Honduras in the 1890s, describing a country dominated by US fruit companies.",
+   "Honduras is Central America's largest coffee producer.",
+   "In 1969 Honduras and El Salvador fought a brief war, triggered by tensions over migration and land, that the press nicknamed the 'Football War' because it followed World Cup qualifiers.",
+   "The Maya city of Copán, near the Guatemalan border, is famous for the most detailed sculpture and longest hieroglyphic stairway in the Maya world."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Honduras is among the poorest countries in Latin America. Remittances from migrants in the United States equal roughly a quarter of national income and are the largest source of foreign exchange. Maquila factories around San Pedro Sula sew apparel and assemble wire harnesses for the US market under CAFTA-DR, while coffee grown by smallholders in the western highlands is the top agricultural export, along with bananas, palm oil, melons and farmed shrimp from the Gulf of Fonseca. Tourism centers on Roatán and the Bay Islands. Weaknesses include low investment, informality, corruption, frequent hurricanes such as Mitch (1998) and Eta and Iota (2020), and drought in the 'dry corridor'. A dispute with investors over repealed charter cities (ZEDEs) is before international arbitration."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Hondurans are mestizo; minorities include the Lenca, Miskito, Tolupan, Pech and Chortí Maya, Afro-descendant Garifuna along the Caribbean coast, and English-speaking islanders in the Bay Islands. Tegucigalpa, the capital, and San Pedro Sula, the industrial center, are the largest cities. The country has a young population, and large numbers emigrate, many joining migrant caravans north. Gang violence by groups such as MS-13 and Barrio 18 drove some of the world's highest murder rates in the 2010s; rates have fallen but extortion persists, and governments have used states of emergency. Evangelical churches have grown rapidly. Football is the national passion."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Honduras is a presidential republic with a single-chamber National Congress. Politics was long a two-party contest between Liberals and Nationals, joined after 2009 by the left-wing Libre party. Democratic institutions are fragile: a 2009 military-backed coup removed the sitting president, elections in 2017 and 2025 were disputed, and a former president was convicted of drug trafficking in a US court in 2024. A UN-backed anti-corruption mission has been discussed but not established. Honduras switched recognition from Taiwan to China in 2023, while the United States remains its key partner and hosts a military presence at Soto Cano air base."
+    },
+    {
+     "title": "How it got here",
+     "text": "Copán flourished as a Maya kingdom until the 9th century. Spain conquered the region in the 1520s-30s and mined silver around Tegucigalpa. After independence in 1821 Honduras joined the Central American Federation, then went its own way in 1838. From the 1890s US banana companies such as United Fruit and Standard Fruit dominated the north coast, railroads and politics. Military governments ruled for much of the 20th century, and in the 1980s Honduras hosted US-backed Contra forces fighting Nicaragua. Civilian rule returned in 1982, and Hurricane Mitch in 1998 set development back by years."
+    }
+   ]
+  }
+ },
+ {
+  "id": "332",
+  "name": "Haiti",
+  "official": "Republic of Haiti",
+  "status": "sovereign",
+  "capital": {
+   "name": "Port-au-Prince",
+   "lon": -72.34,
+   "lat": 18.54
+  },
+  "government": "Semi-presidential republic, currently run by transitional authorities without elected officials",
+  "languages": [
+   "Haitian Creole",
+   "French"
+  ],
+  "religions": "Catholic ~55%, Protestant ~30%, with Vodou widely practiced alongside Christianity",
+  "currency": "Haitian gourde (HTG)",
+  "line": "The world's first Black republic, born of a slave revolt in 1804, now the poorest country in the Americas, with gangs controlling much of its capital.",
+  "industries": [
+   "Apparel assembly for export",
+   "Subsistence agriculture",
+   "Vetiver and other essential oils",
+   "Mangoes, cocoa and coffee",
+   "Remittance-funded commerce"
+  ],
+  "exports": [
+   "Apparel",
+   "Essential oils (vetiver)",
+   "Mangoes",
+   "Cocoa",
+   "Fishery products"
+  ],
+  "notes": [
+   "Haiti supplies roughly half the world's vetiver oil, a root extract used as a base note in many luxury perfumes.",
+   "After independence, France forced Haiti to pay a huge indemnity in 1825 to compensate former slaveholders, a debt and its refinancing that burdened the country into the 20th century.",
+   "The Citadelle Laferrière, a mountaintop fortress built after independence to repel a French return, is the largest fortress in the Americas.",
+   "Haitian Creole, spoken by almost everyone, became co-official with French only in 1987; most Haitians do not speak French fluently."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Haiti's formal economy is small and has shrunk for several consecutive years since 2019 amid insecurity. Most people work in subsistence farming or informal trade. Remittances from the diaspora in the United States, Canada, France and the Dominican Republic are the largest source of income, equal to a large share of GDP. The main formal export industry is garment assembly, concentrated in Port-au-Prince and the Caracol industrial park in the north, which depends on US trade preferences. Essential oils, mangoes, cocoa and coffee are niche exports. Gangs control key roads and the capital's port and fuel terminals, extorting traffic and choking trade, and food insecurity affects about half the population."
+    },
+    {
+     "title": "People and society",
+     "text": "Nearly all Haitians are of African descent, with a small mixed-race and Levantine elite that historically dominated commerce. Port-au-Prince is by far the largest city, followed by Cap-Haïtien and Gonaïves. Since 2021 gang violence has displaced more than a million people internally, closed schools and hospitals, and pushed many to flee abroad. Society is young and rural poverty is deep, made worse by erosion and deforestation. Culture is vigorous: Vodou, Haitian painting and metal art from Croix-des-Bouquets, kompa and rara music, and a literature in French and Creole. The diaspora, in places like Miami, New York and Montreal, is large and influential."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Haiti's 1987 constitution provides for an elected president, prime minister and bicameral parliament, but no elections have been held since 2016 and the terms of all elected officials had lapsed by early 2023. After the 2021 assassination of the president, power passed to appointed prime ministers and, in 2024, to a Transitional Presidential Council. A Kenyan-led multinational security mission arrived in 2024 with limited results, and in 2025 the UN authorized a larger Gang Suppression Force. The situation is fluid. Relations with the Dominican Republic are strained over migration and deportations, and the United States, Canada and CARICOM are closely involved."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spain's colony of Hispaniola wiped out the Taíno; France took the western third in 1697 and made Saint-Domingue the world's richest sugar and coffee colony, worked by about half a million enslaved Africans. A revolt in 1791, led by Toussaint Louverture and then Jean-Jacques Dessalines, defeated French, Spanish and British forces and declared independence in 1804. Isolation, the French indemnity, and chronic instability followed. The United States occupied Haiti from 1915 to 1934. The Duvalier dictatorship (1957-86) gave way to coups, the Aristide era and UN missions. The 2010 earthquake killed perhaps over 200,000 people, and the state has eroded since."
+    }
+   ]
+  }
+ },
+ {
+  "id": "320",
+  "name": "Guatemala",
+  "official": "Republic of Guatemala",
+  "status": "sovereign",
+  "capital": {
+   "name": "Guatemala City",
+   "lon": -90.51,
+   "lat": 14.63
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Spanish",
+   "K'iche'",
+   "Q'eqchi'",
+   "Kaqchikel",
+   "Mam"
+  ],
+  "religions": "Evangelical Protestant ~40%, Catholic ~40%, none ~15%, with Maya spirituality practiced alongside",
+  "currency": "Quetzal (GTQ)",
+  "line": "Central America's most populous country and largest economy, with a large Maya population speaking over twenty languages, and a heavy reliance on remittances from the United States.",
+  "industries": [
+   "Agriculture (coffee, bananas, sugar, cardamom)",
+   "Apparel and textiles",
+   "Food and beverage processing",
+   "Palm oil",
+   "Remittance-driven commerce",
+   "Mining and hydropower"
+  ],
+  "exports": [
+   "Apparel",
+   "Bananas",
+   "Coffee",
+   "Cardamom",
+   "Raw sugar"
+  ],
+  "notes": [
+   "Guatemala is the world's largest exporter of cardamom, most of it grown by Q'eqchi' Maya farmers in Alta Verapaz and shipped to the Middle East and South Asia.",
+   "The state recognizes 22 Mayan languages, and in some highland towns Spanish is a second language.",
+   "Antigua Guatemala, the colonial capital, was abandoned after earthquakes in 1773; its ruined churches and baroque streets are a UNESCO World Heritage Site beneath three volcanoes.",
+   "Guatemala is one of the few countries that still recognize Taiwan, and it formally claims about half of neighboring Belize, a dispute now before the International Court of Justice."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Guatemala has the largest economy in Central America and a record of macroeconomic stability: low inflation, low public debt and a stable quetzal. But much of that stability rests on remittances from migrants in the United States, which equal close to a fifth of GDP and fund household consumption. Exports include apparel, bananas, coffee from highlands such as Huehuetenango and Antigua, sugar from the Pacific lowlands, palm oil and cardamom. Tax revenue is among the lowest in the world as a share of GDP, limiting spending on schools, health and roads. Inequality is high, most workers are informal, and chronic child malnutrition, concentrated in Indigenous areas, is among the worst in the Western Hemisphere."
+    },
+    {
+     "title": "People and society",
+     "text": "Roughly two in five Guatemalans identify as Maya, belonging to groups such as the K'iche', Q'eqchi', Kaqchikel and Mam, with small Garifuna and Xinka populations; most others are ladino (mestizo). The Maya are concentrated in the western and northern highlands around Quetzaltenango, Chichicastenango and Lake Atitlán, while Guatemala City is the largest metropolis in Central America. The population is young and still growing, and emigration north is a major outlet. Evangelical churches have grown enormously since the 1970s. Traditional woven huipiles, marimba music and Holy Week processions are strong traditions. Indigenous communities face discrimination and recurring land conflicts."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Guatemala is a presidential republic with a single four-year presidential term and a unicameral Congress. Institutions are weak and corruption entrenched: the UN-backed anti-impunity commission CICIG exposed networks reaching the presidency before it was expelled in 2019, and anti-corruption prosecutors and journalists were later prosecuted or forced into exile. In 2023 an anti-corruption outsider won the presidency despite attempts by the public prosecutor's office to annul the result, which Indigenous authorities and protesters helped resist. Guatemala is a key partner of the United States on migration, recognizes Taiwan, and pursues its territorial claim against Belize at the ICJ."
+    },
+    {
+     "title": "How it got here",
+     "text": "Maya city-states such as Tikal, El Mirador and Quiriguá flourished in the Petén lowlands for over a millennium before their collapse around the 9th-10th centuries. Spain conquered the K'iche' and Kaqchikel kingdoms in the 1520s and made Guatemala the seat of a Captaincy General covering most of Central America. After independence in 1821, liberal regimes in the late 1800s seized Indigenous land for coffee. A democratic decade ended when a CIA-backed coup overthrew Jacobo Árbenz in 1954 after his land reform hurt the United Fruit Company. The resulting civil war (1960-96) killed about 200,000 people, mostly Maya, in campaigns a truth commission called genocide."
+    }
+   ]
+  }
+ },
+ {
+  "id": "308",
+  "name": "Grenada",
+  "official": "Grenada",
+  "status": "sovereign",
+  "capital": {
+   "name": "St. George's",
+   "lon": -61.75,
+   "lat": 12.06
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Grenadian Creole English",
+   "Grenadian Creole French"
+  ],
+  "religions": "Catholic ~35%, Protestant ~50% (Pentecostal, Anglican, Seventh-day Adventist), other or none",
+  "currency": "East Caribbean dollar (XCD)",
+  "line": "The 'Spice Isle' of the southern Windwards, famous for nutmeg, whose economy now rests on tourism and a large offshore medical university.",
+  "industries": [
+   "Tourism and yachting",
+   "International education (St. George's University)",
+   "Nutmeg, mace and cocoa",
+   "Fishing (tuna)",
+   "Construction"
+  ],
+  "exports": [
+   "Education services",
+   "Tourism services",
+   "Nutmeg and mace",
+   "Fish",
+   "Cocoa and chocolate"
+  ],
+  "notes": [
+   "A nutmeg appears on the national flag; Grenada was long the world's second-largest producer after Indonesia, until Hurricane Ivan flattened most of its trees in 2004.",
+   "St. George's University, an American-oriented medical and veterinary school on the island's southern tip, is one of the biggest contributors to the economy.",
+   "In 1983 a power struggle in the island's revolutionary government led to the killing of its leader Maurice Bishop and a US-led invasion.",
+   "Off Grand Anse lies the Molinere underwater sculpture park, created in 2006 as an artificial reef and diving attraction."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Grenada's economy combines tourism, centered on Grand Anse beach and the yachting harbors around St. George's, with education: thousands of mainly North American students at St. George's University spend money on housing and services year-round. Spices, cocoa and fish remain important for identity and rural incomes, and small chocolate makers produce bean-to-bar exports. A citizenship-by-investment programme funds hotel projects. Grenada went through a debt restructuring in 2015 and passed fiscal responsibility legislation; it has also pioneered 'hurricane clauses' in its bonds that pause payments after a disaster, which were triggered after Hurricane Beryl ravaged Carriacou and Petite Martinique in 2024."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Grenadians are of African descent, with mixed-race, Indo-Grenadian and small European communities. The state includes Carriacou and Petite Martinique, smaller Grenadine islands with distinctive traditions such as the Big Drum dance and wooden boatbuilding. About a third of people live in and around St. George's, a horseshoe-shaped harbor town of red-roofed houses. English is official, while an English-based Creole is spoken daily and a French Creole survives among older people. Spicemas carnival in August, cricket and athletics are popular; Grenada won its first Olympic gold in the 400 metres in 2012. Emigration to Britain, the United States and Canada is long-standing."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Grenada is a Westminster-style parliamentary democracy with the British monarch represented by a governor-general. Two parties, the National Democratic Congress and the New National Party, dominate politics, and the winning party has sometimes taken every seat in the House of Representatives. The country is a member of CARICOM and the Organisation of Eastern Caribbean States. It recognizes China, which has funded a national stadium and other projects, and it has campaigned internationally on climate finance for small island states. A 2018 referendum rejected replacing the Privy Council with the Caribbean Court of Justice."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Kalinago held Grenada until French settlers took it in the 1650s; at Sauteurs, legend says the last Kalinago leapt from a cliff rather than surrender. Britain gained the island in 1763, and sugar, then cocoa and nutmeg plantations used enslaved Africans until emancipation in 1834. Grenada became independent in 1974 under an erratic leader who was overthrown in 1979 by the New Jewel Movement, the English-speaking Caribbean's only successful coup. The revolution's violent implosion in 1983 brought a US-led invasion, after which parliamentary government was restored."
+    }
+   ]
+  }
+ },
+ {
+  "id": "663",
+  "name": "Saint Martin",
+  "official": "Collectivity of Saint Martin",
+  "status": "territory",
+  "capital": {
+   "name": "Marigot",
+   "lon": -63.08,
+   "lat": 18.07
+  },
+  "government": "French overseas collectivity with an elected territorial council",
+  "languages": [
+   "French",
+   "English",
+   "Spanish",
+   "Haitian Creole"
+  ],
+  "religions": "Catholic ~60%, Protestant (Methodist, Seventh-day Adventist, Pentecostal) ~25%, other or none",
+  "currency": "Euro (EUR), with US dollars widely accepted",
+  "line": "The French northern half of an island shared with Dutch Sint Maarten, a separate French overseas collectivity since 2007 and part of the European Union.",
+  "industries": [
+   "Tourism and villa rentals",
+   "Restaurants and hospitality",
+   "Retail and duty-free trade",
+   "Yachting and marinas",
+   "Construction"
+  ],
+  "exports": [
+   "Tourism services",
+   "Re-exported goods"
+  ],
+  "notes": [
+   "Saint Martin is the smallest inhabited island in the world divided between two countries; the 1648 Treaty of Concordia split it between France and the Netherlands, and there are no border controls.",
+   "Hurricane Irma in 2017 damaged or destroyed the great majority of buildings on the French side.",
+   "Grand Case, a village on the north coast, is known as a culinary center, with restaurants and roadside grills called 'lolos'.",
+   "Unlike its neighbor, the French side is legally part of the EU as an outermost region and uses the euro."
+  ]
+ },
+ {
+  "id": "222",
+  "name": "El Salvador",
+  "official": "Republic of El Salvador",
+  "status": "sovereign",
+  "capital": {
+   "name": "San Salvador",
+   "lon": -89.19,
+   "lat": 13.69
+  },
+  "government": "Presidential republic with power heavily concentrated in the executive",
+  "languages": [
+   "Spanish",
+   "Nawat"
+  ],
+  "religions": "Catholic ~40%, evangelical Protestant ~35%, none ~20%",
+  "currency": "US dollar (USD); bitcoin legal but no longer mandatory to accept",
+  "line": "Central America's smallest and most densely populated country, where a sweeping crackdown since 2022 dismantled gangs and slashed murders, at the cost of civil liberties.",
+  "industries": [
+   "Apparel and textile assembly",
+   "Electronic components",
+   "Sugar and coffee",
+   "Remittance-driven commerce and services",
+   "Food and beverage processing",
+   "Call centers"
+  ],
+  "exports": [
+   "Knit apparel",
+   "Electrical capacitors",
+   "Raw sugar",
+   "Coffee",
+   "Plastic products"
+  ],
+  "notes": [
+   "Under a state of emergency in force since March 2022, authorities have jailed tens of thousands of suspected gang members, many in the CECOT mega-prison, giving El Salvador one of the world's highest incarceration rates.",
+   "In 2021 it became the first country to make bitcoin legal tender; under a 2025 IMF agreement, businesses are no longer obliged to accept it.",
+   "It is the only Central American country with no Caribbean coastline.",
+   "Joya de Cerén, a Maya farming village buried by volcanic ash around 600 CE, preserves houses, gardens and even food remains, earning it the nickname 'Pompeii of the Americas'."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "El Salvador adopted the US dollar in 2001, which keeps inflation low but removes monetary policy as a tool. Remittances from Salvadorans abroad, mostly in the United States, equal about a quarter of GDP and power household spending. Coffee, once the backbone of the economy and the source of oligarchic wealth, has declined; today apparel factories, a capacitor plant, sugar and food processing lead exports, and services employ most workers. Improved security has lifted tourism, especially surfing along La Libertad's 'Surf City' coast. Growth has been modest, public debt is high, and a 2025 IMF programme requires fiscal consolidation and limits on the government's bitcoin experiment."
+    },
+    {
+     "title": "People and society",
+     "text": "Salvadorans are overwhelmingly mestizo; Indigenous Nahua-Pipil, Lenca and Cacaopera heritage survives, but Nawat has only a few hundred elderly speakers after the repression of 1932. Population is concentrated around San Salvador, Santa Ana and San Miguel. Roughly a fifth or more of all Salvadorans live abroad, mainly in Los Angeles, Washington and Houston. For two decades gangs such as MS-13, which originated among Salvadoran migrants in Los Angeles, and Barrio 18 controlled neighborhoods through extortion and violence; their dismantling has transformed daily life and made the crackdown widely popular, though rights groups document arbitrary arrests and deaths in custody. Pupusas are the national dish."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "El Salvador is formally a presidential republic, but power has become highly centralized. The governing party holds a supermajority in the unicameral Legislative Assembly, replaced Supreme Court judges and the attorney general in 2021, and enabled a court reinterpretation allowing presidential re-election in 2024. A 2025 constitutional amendment permitted indefinite re-election and lengthened presidential terms. Critics, journalists and NGOs face pressure, and a foreign agents law has pushed some to leave. The government has built close ties with the United States, including agreeing in 2025 to hold deportees in its prisons, while also courting Chinese investment."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Pipil kingdom of Cuzcatlán resisted Spanish conquest in the 1520s. In the colonial era and after independence in 1821, indigo and then coffee made a small landowning elite rich, often called the 'fourteen families'. In 1932 a peasant uprising was crushed in La Matanza, killing thousands of mostly Indigenous people, and military rule followed for half a century. Repression and the 1980 assassination of Archbishop Óscar Romero led to a civil war (1980-92) between the US-backed government and FMLN guerrillas, ending with the Chapultepec Peace Accords. Postwar deportations from the United States helped seed the gang crisis."
+    }
+   ]
+  }
+ },
+ {
+  "id": "214",
+  "name": "Dominican Republic",
+  "official": "Dominican Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Santo Domingo",
+   "lon": -69.93,
+   "lat": 18.47
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Spanish",
+   "Haitian Creole"
+  ],
+  "religions": "Catholic ~50%, evangelical Protestant ~25%, none ~20%",
+  "currency": "Dominican peso (DOP)",
+  "line": "The largest Caribbean economy and most-visited destination, sharing Hispaniola with Haiti, and one of Latin America's fastest-growing countries over the past three decades.",
+  "industries": [
+   "Tourism",
+   "Free-zone manufacturing (medical devices, electrical equipment, cigars)",
+   "Gold and ferronickel mining",
+   "Construction",
+   "Agriculture (cocoa, bananas, tobacco)",
+   "Telecommunications and finance"
+  ],
+  "exports": [
+   "Gold",
+   "Medical instruments",
+   "Cigars",
+   "Electrical equipment",
+   "Cocoa and bananas"
+  ],
+  "notes": [
+   "Santo Domingo, founded in the 1490s, is the oldest continuously inhabited European city in the Americas, with the first cathedral, university and hospital built by Spain in the New World.",
+   "The country is the world's largest exporter of premium hand-rolled cigars and a leading supplier of organic cocoa and bananas.",
+   "It celebrates independence from Haiti, not Spain: Haiti ruled the whole island from 1822 to 1844.",
+   "After the United States, it is the largest source of Major League Baseball players, many developed in academies around San Pedro de Macorís and Boca Chica."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The Dominican economy has grown strongly for decades, transforming from sugar dependence to a services and light-manufacturing base. Tourism leads: Punta Cana, Puerto Plata, La Romana and Samaná draw more visitors than any other Caribbean destination. Free trade zones employ hundreds of thousands making medical devices, electrical components, apparel and cigars, largely for the US market under CAFTA-DR. The Pueblo Viejo gold mine is among the largest in the hemisphere, and remittances from Dominicans in New York, New Jersey and Spain are substantial. Weaknesses include low tax revenue, an unreliable and loss-making electricity sector, high informality, and heavy reliance on low-wage Haitian labor in construction and agriculture."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Dominicans are of mixed European and African ancestry, and debates over race and identity are bound up with relations with Haiti. A large Haitian-born population and Dominicans of Haitian descent live in the country, often without documents; a 2013 Constitutional Court ruling stripped citizenship from many born to undocumented parents. Santo Domingo and Santiago de los Caballeros are the main cities, and the Cibao valley is the agricultural heartland. Merengue and bachata, both born here, baseball and Catholic festivals shape daily life. The diaspora, centered in New York's Washington Heights, is large and politically active, with its own seats in the Dominican Congress."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Dominican Republic is a presidential democracy with a bicameral Congress; since the late 1990s elections have been competitive and transfers of power peaceful, with presidents limited to two consecutive terms. Corruption scandals, including the Odebrecht bribery case, have spurred prosecutions and reforms. Relations with Haiti dominate foreign policy: the government is building a border wall, has stepped up deportations of Haitians to record levels, and closes the border during crises. The country is a close US ally, switched recognition from Taiwan to China in 2018, and is a key Caribbean voice in regional forums."
+    },
+    {
+     "title": "How it got here",
+     "text": "Columbus landed on Hispaniola in 1492, and Santo Domingo became Spain's first colonial capital; the Taíno population collapsed within decades. As Spain's attention shifted to Mexico and Peru, the colony declined, and France took the western third, which became Haiti. Haiti ruled the whole island from 1822 until Dominican independence in 1844; Spain briefly reannexed the country in 1861-65. The United States occupied it from 1916 to 1924. Rafael Trujillo's brutal dictatorship (1930-61) included the 1937 Parsley Massacre of Haitians. After a civil war and US intervention in 1965, Joaquín Balaguer's long rule preceded the democratic opening of the 1990s."
+    }
+   ]
+  }
+ },
+ {
+  "id": "212",
+  "name": "Dominica",
+  "official": "Commonwealth of Dominica",
+  "status": "sovereign",
+  "capital": {
+   "name": "Roseau",
+   "lon": -61.39,
+   "lat": 15.3
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "English",
+   "Dominican Creole French (Kwéyòl)"
+  ],
+  "religions": "Catholic ~60%, Protestant ~30% (Seventh-day Adventist, Pentecostal, Methodist, Baptist), other or none",
+  "currency": "East Caribbean dollar (XCD)",
+  "line": "The rugged, rainforest-covered 'Nature Isle' of the Eastern Caribbean, home to the region's last Kalinago community and rebuilding to be climate-resilient after Hurricane Maria.",
+  "industries": [
+   "Citizenship by investment",
+   "Ecotourism and diving",
+   "Agriculture (bananas, root crops, citrus)",
+   "Soap and coconut products",
+   "Bottled water"
+  ],
+  "exports": [
+   "Citizenship-by-investment services",
+   "Soap",
+   "Tourism services",
+   "Dasheen and root crops",
+   "Bay oil"
+  ],
+  "notes": [
+   "Its Boiling Lake, a flooded fumarole in Morne Trois Pitons National Park, is the second-largest hot lake in the world.",
+   "The Kalinago Territory on the east coast is home to the last community of Kalinago (Island Caribs), whose ancestors resisted European colonization longer than almost anyone in the Caribbean.",
+   "Hurricane Maria in 2017 caused damage estimated at more than twice the country's annual GDP; the government then set itself the goal of becoming the world's first climate-resilient nation.",
+   "Sperm whales live off the west coast year-round, and in 2023 Dominica created a marine reserve to protect them."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Dominica's steep volcanic terrain and lack of white-sand beaches kept mass tourism away; instead it offers hiking, diving and whale watching, and a new international airport under construction aims to bring direct long-haul flights. Bananas were the main export until the loss of European preferences, and agriculture now supplies root crops, citrus and bay oil to the region. The largest source of government revenue is its citizenship-by-investment programme, which funded much of the post-Maria reconstruction, including resilient housing, but faces US and EU pressure for stricter vetting. A geothermal power plant near Laudat is being developed to replace imported diesel, and the island's many rivers supply bottled water."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Dominicans are of African or mixed descent, and a few thousand Kalinago live in their own territory with an elected chief. Although English is official, most people also speak Kwéyòl, a French-based Creole, reflecting French settlement before British rule. Roseau and Portsmouth are the main towns, and the population has been flat or falling for decades as people emigrate to the United States, Britain, Canada and the French Antilles. The island is known for unusual longevity among its elderly. The World Creole Music Festival and the Independence season celebrations showcase bouyon and cadence-lypso music."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Dominica is a parliamentary republic: a president elected by parliament serves as head of state, and a prime minister leads the government, within the Commonwealth. The Dominica Labour Party has governed since 2000, and opposition parties have boycotted some elections over demands for electoral reform. The country is a member of CARICOM and the Organisation of Eastern Caribbean States, and it was an early member of the Venezuelan-led ALBA bloc. It recognizes China, which has financed public buildings and a hospital, and it is outspoken on climate finance and loss-and-damage for small islands."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Kalinago fended off European settlers for nearly two centuries after Columbus named the island in 1493, and it was formally left to them for a time. French settlers and enslaved Africans arrived in the 18th century, and Britain took control in 1763, consolidating its rule by 1805. Communities of escaped slaves, the Maroons, fought the colonial authorities into the early 1800s. Emancipation came in 1834. Dominica achieved independence as a republic in 1978, then suffered Hurricane David in 1979 and two failed coup plots linked to foreign mercenaries in 1981."
+    }
+   ]
+  }
+ },
+ {
+  "id": "192",
+  "name": "Cuba",
+  "official": "Republic of Cuba",
+  "status": "sovereign",
+  "capital": {
+   "name": "Havana",
+   "lon": -82.38,
+   "lat": 23.13
+  },
+  "government": "One-party socialist republic led by the Communist Party",
+  "languages": [
+   "Spanish"
+  ],
+  "religions": "Catholic (nominal) ~50%, none ~25%, Afro-Cuban religions such as Santería widely practiced, Protestant ~5%",
+  "currency": "Cuban peso (CUP)",
+  "line": "The Caribbean's largest island, a communist state since 1959, now in its deepest economic crisis since the 1990s with blackouts, shortages and mass emigration.",
+  "industries": [
+   "Medical services exported abroad",
+   "Tourism",
+   "Nickel and cobalt mining",
+   "Tobacco and cigars",
+   "Rum and sugar",
+   "Biotechnology and pharmaceuticals"
+  ],
+  "exports": [
+   "Medical and professional services",
+   "Nickel and cobalt",
+   "Cigars",
+   "Rum",
+   "Pharmaceuticals and vaccines"
+  ],
+  "notes": [
+   "Since 2021 more than a million Cubans, roughly a tenth of the population, have emigrated, mostly to the United States and Spain, in the largest exodus in the country's history.",
+   "Tens of thousands of Cuban doctors and nurses work abroad under government contracts, which bring in more foreign currency than tourism.",
+   "Cuba's national grid suffered several island-wide collapses in 2024 and 2025, leaving the whole country without power for days.",
+   "The US naval base at Guantánamo Bay occupies Cuban land under a 1903 lease that Havana considers illegitimate and refuses to cash the rent checks for."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Cuba's state-run economy has been in crisis since the pandemic shut down tourism. A botched 2021 currency unification triggered high inflation, and a dual economy has emerged in which goods are often priced in dollars that many Cubans lack. Sugar, once the core of the economy, has collapsed to its smallest harvests in over a century. Earnings come mainly from doctors sent abroad, tourism, nickel and cobalt from Moa, cigars, rum and remittances. Since 2021 small private businesses (mipymes) have been allowed and now import much of the food. Ageing oil-fired power plants, reduced Venezuelan oil shipments and the US embargo, tightened by Cuba's listing as a state sponsor of terrorism, deepen shortages of fuel, food and medicine."
+    },
+    {
+     "title": "People and society",
+     "text": "Cubans are of Spanish, African and mixed descent, and Afro-Cuban traditions such as Santería, rumba and son underpin the music that spread worldwide. Havana is the largest city, followed by Santiago de Cuba, Camagüey and Holguín. Free education and healthcare produced very high literacy and life expectancy, but services have deteriorated, with hospitals short of medicine. The population is among the oldest in Latin America and shrinking, as low birth rates combine with emigration of the young. Old American cars, ration books, baseball and an internet that spread only after 2018 via mobile data are features of daily life. Nationwide protests on 11 July 2021 led to hundreds of prison sentences."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Cuba is a one-party state: the Communist Party is constitutionally the leading force of society, and the National Assembly elects the president. A 2019 constitution introduced term limits, a prime minister and recognition of private property while keeping the socialist system. Leadership passed from the revolutionary generation to younger party figures in 2018-21. Independent media and opposition are repressed. The US embargo, in place since the early 1960s and codified by the Helms-Burton Act, defines relations with Washington; a 2014-16 thaw was largely reversed. Cuba relies on allies such as Russia, China, Venezuela and Mexico for oil, credit and food."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spain held Cuba from 1511 until 1898, making it the world's leading sugar producer on the labor of enslaved Africans; slavery ended only in 1886. Independence wars led by figures such as José Martí ended with US intervention in 1898, and the Platt Amendment gave Washington a right to intervene. Fulgencio Batista's dictatorship fell in 1959 to Fidel Castro's revolution, which nationalized property and allied with the Soviet Union, leading to the Bay of Pigs invasion (1961) and the Missile Crisis (1962). The Soviet collapse brought the 'Special Period' of hunger in the 1990s, eased later by Venezuelan oil."
+    }
+   ]
+  }
+ },
+ {
+  "id": "188",
+  "name": "Costa Rica",
+  "official": "Republic of Costa Rica",
+  "status": "sovereign",
+  "capital": {
+   "name": "San José",
+   "lon": -84.09,
+   "lat": 9.93
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Spanish",
+   "Limón Creole English (Mekatelyu)",
+   "Bribri"
+  ],
+  "religions": "Catholic ~50% (the state religion), evangelical Protestant ~25%, none ~25%",
+  "currency": "Costa Rican colón (CRC)",
+  "line": "Central America's long-stable democracy, which abolished its army in 1948 and built an economy on medical-device exports, ecotourism and nearly all-renewable electricity.",
+  "industries": [
+   "Medical device manufacturing",
+   "Tourism and ecotourism",
+   "Business and IT services",
+   "Agriculture (pineapples, bananas, coffee)",
+   "Semiconductor assembly and testing",
+   "Food processing"
+  ],
+  "exports": [
+   "Medical instruments and devices",
+   "Bananas",
+   "Pineapples",
+   "Electronic integrated circuits",
+   "Coffee"
+  ],
+  "notes": [
+   "Costa Rica abolished its army after the 1948 civil war and wrote the ban into its 1949 constitution; spending went instead to schools and health.",
+   "Almost all of its electricity comes from renewable sources, mainly hydropower plus geothermal and wind, though droughts in 2024 forced power rationing.",
+   "Forest cover, which had fallen to around a fifth of the country in the 1980s, has roughly recovered to over half, helped by payments to landowners for conserving forest.",
+   "It is the world's largest exporter of pineapples, and medical devices made in its free zones now outsell all its farm exports combined."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Coffee and bananas built Costa Rica's economy, but since Intel opened a chip plant in 1997 the country has attracted high-tech manufacturing to free zones around San José and Heredia. Medical devices, from catheters to heart valves, are now the top export, and multinationals run service centers employing bilingual graduates. Tourism, centered on national parks, beaches in Guanacaste and volcanoes like Arenal, is a major earner. Pineapples and bananas dominate farm exports from the Caribbean lowlands. Costa Rica joined the OECD in 2021. Weaknesses include a large fiscal deficit addressed by recent reforms, high living costs, rising inequality and a two-speed economy between free zones and the rest."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Costa Ricans, who call themselves 'ticos', are of Spanish and mestizo descent, with an Afro-Caribbean community around Limón descended from Jamaican railroad workers, Indigenous peoples such as the Bribri and Cabécar, and a large Nicaraguan immigrant population. About half the population lives in the Central Valley around San José, Alajuela, Heredia and Cartago. Universal healthcare through the social security fund and long investment in education underpin high life expectancy; the Nicoya Peninsula is famed as a longevity 'blue zone'. Fertility has dropped below replacement. A recent surge in drug-trafficking violence has pushed homicides to record highs, a shock in a country known for safety."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Costa Rica is a presidential democracy with a single four-year term (re-election only after a gap), a unicameral Legislative Assembly and a respected electoral tribunal. The old two-party system has fragmented, and outsider candidates have won recent elections. Without an army, it relies on international law and the Inter-American system, whose Court of Human Rights sits in San José. The country is a leader in climate and conservation diplomacy, and it recognized China in 2007. Migration from Nicaragua and transit migrants heading north are key regional issues."
+    },
+    {
+     "title": "How it got here",
+     "text": "A poor, sparsely populated Spanish colony without much gold or a large Indigenous labor force, Costa Rica developed small family farms rather than great estates. After independence in 1821, coffee exports from the 1830s built wealth and a liberal state, and a railroad to Limón brought bananas and Caribbean migrants. A brief civil war in 1948 led José Figueres's junta to abolish the army, nationalize banks and extend the welfare state. Costa Rica stayed out of the region's civil wars, and Óscar Arias won the 1987 Nobel Peace Prize for his Central American peace plan."
+    }
+   ]
+  }
+ },
+ {
+  "id": "084",
+  "name": "Belize",
+  "official": "Belize",
+  "status": "sovereign",
+  "capital": {
+   "name": "Belmopan",
+   "lon": -88.77,
+   "lat": 17.25
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Spanish",
+   "Belizean Kriol",
+   "Q'eqchi' and Mopan Maya",
+   "Plautdietsch"
+  ],
+  "religions": "Catholic ~40%, Protestant ~30% (Pentecostal, Seventh-day Adventist, Anglican, Mennonite), none ~15%",
+  "currency": "Belize dollar (BZD), pegged to the US dollar",
+  "line": "The only Central American country with English as its official language, a former British colony with the region's longest barrier reef and a long-running Guatemalan territorial claim.",
+  "industries": [
+   "Tourism (reef, cayes and Maya sites)",
+   "Sugar cane",
+   "Citrus and bananas",
+   "Shrimp and seafood",
+   "Mennonite farming (grains, poultry, dairy)",
+   "Business process outsourcing"
+  ],
+  "exports": [
+   "Raw sugar",
+   "Bananas",
+   "Citrus juice concentrate",
+   "Marine products",
+   "Tourism services"
+  ],
+  "notes": [
+   "The Belize Barrier Reef is the second-largest barrier reef system in the world, and the Great Blue Hole, a circular marine sinkhole, lies in an atoll offshore.",
+   "German-speaking Mennonites, who arrived from Mexico and Canada in the 1950s, produce much of the country's poultry, dairy and grain on farms in Spanish Lookout and Shipyard.",
+   "Belize moved its capital inland to purpose-built Belmopan after Hurricane Hattie devastated coastal Belize City in 1961.",
+   "In a 2021 'blue bond' deal, Belize restructured its debt in exchange for commitments to protect a large share of its ocean."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism is the leading industry, drawing visitors to Ambergris Caye and Caye Caulker, the barrier reef, rainforest lodges in Cayo, and Maya sites such as Caracol and Xunantunich; cruise ships call at Belize City. Agriculture is the main goods exporter: sugar from the north around Orange Walk and Corozal, bananas and citrus in the south and Stann Creek, and farmed shrimp. Mennonite communities have turned large areas into productive farmland. A small oil industry has declined. Belize has repeatedly restructured its foreign debt, most recently via the 2021 blue bond, and faces high crime, a narrow export base and exposure to hurricanes."
+    },
+    {
+     "title": "People and society",
+     "text": "Belize is one of the most diverse small countries anywhere. Mestizos, many descended from refugees of Mexico's Caste War and more recent Central American migrants, are now the largest group, followed by Kriol people of African and British descent, Maya (Yucatec, Mopan and Q'eqchi'), Garifuna, Mennonites, and East Indian, Chinese and Lebanese communities. English is official, Kriol is the common language, and Spanish is widely spoken. Belize City remains the largest town though not the capital. The population is young and growing, and Garifuna Settlement Day on 19 November commemorates the arrival of the Garifuna in Dangriga."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Belize is a Westminster-style democracy with the British monarch as head of state, represented by a governor-general, and two main parties, the People's United Party and the United Democratic Party. Guatemala has long claimed much or all of Belize; both countries approved referendums in 2018-19 to send the dispute to the International Court of Justice, and a Honduran claim to the Sapodilla Cayes is also before the court. Belize belongs to both CARICOM and the Central American Integration System (SICA), bridging the Caribbean and Central America. It recognizes Taiwan."
+    },
+    {
+     "title": "How it got here",
+     "text": "Maya cities such as Caracol and Lamanai thrived for centuries, and Spain never firmly controlled the coast. From the 1600s British buccaneers and loggers, the Baymen, settled to cut logwood and mahogany with enslaved Africans, defeating a Spanish attack at the Battle of St. George's Caye in 1798. The settlement became the colony of British Honduras in 1862. Independence was delayed by Guatemala's claim and came only in 1981, with British troops staying on as a deterrent. The country was renamed Belize in 1973."
+    }
+   ]
+  }
+ },
+ {
+  "id": "052",
+  "name": "Barbados",
+  "official": "Barbados",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bridgetown",
+   "lon": -59.62,
+   "lat": 13.1
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "English",
+   "Bajan Creole"
+  ],
+  "religions": "Protestant ~65% (Anglican, Pentecostal, Seventh-day Adventist, Methodist), none ~20%, Catholic ~4%, other",
+  "currency": "Barbadian dollar (BBD), pegged to the US dollar",
+  "line": "A small, stable coral island east of the Caribbean chain that became a republic in 2021 and is a prominent voice on climate finance for small states.",
+  "industries": [
+   "Tourism",
+   "International business and financial services",
+   "Rum distilling",
+   "Light manufacturing and food processing",
+   "Sugar (in decline)"
+  ],
+  "exports": [
+   "Tourism services",
+   "Financial and business services",
+   "Rum",
+   "Chemicals and pharmaceuticals",
+   "Food and beverages"
+  ],
+  "notes": [
+   "Barbados removed the British monarch as head of state on 30 November 2021, becoming a republic while staying in the Commonwealth.",
+   "Mount Gay rum traces its origins to a 1703 deed, making it among the oldest rum brands in the world.",
+   "Barbados was the first English colony where the sugar-and-slavery plantation system took hold; its 1661 slave code was copied in Jamaica and South Carolina.",
+   "Unlike most Caribbean islands, Barbados never changed colonial hands: it was English, then British, continuously from 1627 to independence in 1966."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism dominates, with upscale resorts along the west 'Platinum Coast', cruise calls at Bridgetown, and long-stay visitors attracted by a remote-work visa introduced in 2020. International business and financial services, built on tax treaties especially with Canada, are the second pillar, though global minimum-tax rules have forced changes. Sugar, the island's historic mainstay, has shrunk to a small industry, but rum is a growing premium export. After a debt default and restructuring in 2018, the government's home-grown BERT recovery programme with IMF support cut debt. The island aims to run on renewable energy by 2030, with rooftop solar spreading quickly."
+    },
+    {
+     "title": "People and society",
+     "text": "The great majority of Barbadians, or Bajans, are of African descent, with small white, Indian, Lebanese-Syrian and mixed communities. Population density is among the highest in the Americas, and much of the island is suburban, stretching from Bridgetown along the south and west coasts. Education levels are high, with free schooling and a long tradition of Anglican church schools. The population is ageing and fertility is low. Cricket is a passion, Crop Over, a summer festival rooted in the end of the sugar harvest, is the main celebration, and the island has produced global stars such as Rihanna."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Barbados has one of the oldest parliaments in the Western Hemisphere, dating from 1639, and a stable two-party democracy between the Barbados Labour Party and the Democratic Labour Party, though recent elections produced one-sided results. Since 2021 a president elected by parliament has been head of state. Barbados hosts the headquarters of several Caribbean bodies and plays an outsized diplomatic role: its 'Bridgetown Initiative' calls for reform of the IMF and World Bank to provide cheaper finance to climate-vulnerable countries. It is a member of CARICOM and recognizes China."
+    },
+    {
+     "title": "How it got here",
+     "text": "The island was uninhabited when English settlers arrived in 1627. In the 1640s planters switched from tobacco and cotton to sugar, importing enslaved Africans in huge numbers and making Barbados the richest English colony and a model for plantation societies across the Americas. A major slave revolt led by Bussa in 1816 preceded emancipation in 1834-38. Riots in 1937 led to labor unions and the political parties that lead today. Barbados became independent in 1966 and built a reputation for stable governance before choosing republic status in 2021."
+    }
+   ]
+  }
+ },
+ {
+  "id": "044",
+  "name": "Bahamas",
+  "official": "Commonwealth of The Bahamas",
+  "status": "sovereign",
+  "capital": {
+   "name": "Nassau",
+   "lon": -77.35,
+   "lat": 25.05
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Bahamian Creole",
+   "Haitian Creole"
+  ],
+  "religions": "Protestant ~70% (Baptist, Anglican, Pentecostal, Methodist), Catholic ~12%, other or none",
+  "currency": "Bahamian dollar (BSD), at par with the US dollar",
+  "line": "An archipelago of hundreds of low coral islands off Florida, one of the richest countries in the Americas thanks to tourism and offshore finance.",
+  "industries": [
+   "Tourism and cruise destinations",
+   "Banking, trust and offshore financial services",
+   "Oil storage and trans-shipment",
+   "Fishing (spiny lobster)",
+   "Salt and aragonite production"
+  ],
+  "exports": [
+   "Tourism services",
+   "Re-exported petroleum products",
+   "Spiny lobster",
+   "Aragonite",
+   "Salt"
+  ],
+  "notes": [
+   "Columbus's first landfall in the Americas in 1492 was on a Bahamian island the Lucayans called Guanahani, most likely today's San Salvador; the Lucayans were wiped out within a generation.",
+   "In 2020 the Bahamas launched the Sand Dollar, the world's first nationwide central bank digital currency.",
+   "In the early 1700s Nassau was a self-governing pirate haven, the 'Republic of Pirates', home to Blackbeard until the British restored order in 1718.",
+   "Great Inagua hosts one of the largest colonies of Caribbean flamingos and a huge solar salt works that supplies much of the region."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism generates most economic activity and employment, from Nassau's mega-resorts on Paradise Island and Cable Beach to cruise lines' private islands and quieter Out Islands such as the Exumas and Eleuthera. Most visitors come from the nearby United States. Financial services, including private banking and trusts, are the second pillar, though international tax-transparency rules have reduced the sector and the 2022 collapse of the FTX crypto exchange, headquartered in Nassau, hurt its image. Grand Bahama hosts a free-trade zone at Freeport, an oil terminal and container port. There is no income tax; revenue comes from VAT and import duties, and hurricanes such as Dorian in 2019 periodically wreck islands."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Bahamians are of African descent, with a white minority descended largely from Loyalists who fled the American Revolution, and a large Haitian community, many undocumented or stateless. About three-quarters of the population lives on New Providence, the island of Nassau, followed by Grand Bahama; many Out Islands have only a few hundred residents. Churches, especially Baptist and Anglican, are central to community life. Junkanoo, a street festival of costumes and goatskin drums held on Boxing Day and New Year's Day, is the defining cultural event. Rising sea levels threaten an archipelago whose highest point is only about 63 metres."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Bahamas is a Westminster-style democracy with the British monarch represented by a governor-general. The Progressive Liberal Party and the Free National Movement alternate in power, and elections often unseat incumbents. The country is a member of CARICOM but not of its single market, and it values its close economic ties with the United States, cooperating on drug interdiction and migration across its many channels. Haitian migration is a sensitive political issue, and a 2016 referendum rejected constitutional changes on gender equality in citizenship. The Bahamas recognizes China."
+    },
+    {
+     "title": "How it got here",
+     "text": "After Spain enslaved and removed the Lucayan inhabitants, the islands were empty until English Puritans from Bermuda settled Eleuthera in 1648. Nassau became a pirate base before British control was imposed in 1718. Loyalists and enslaved Africans arrived after 1783 to start cotton plantations that soon failed. The islands later profited from blockade-running in the US Civil War and rum-running during Prohibition. Tourism and offshore banking grew after the 1950s, especially after the Cuban revolution diverted American visitors. Majority rule came in 1967 and independence in 1973."
+    }
+   ]
+  }
+ },
+ {
+  "id": "028",
+  "name": "Antigua and Barbuda",
+  "official": "Antigua and Barbuda",
+  "status": "sovereign",
+  "capital": {
+   "name": "St. John's",
+   "lon": -61.85,
+   "lat": 17.12
+  },
+  "government": "Parliamentary democracy and constitutional monarchy (Commonwealth realm)",
+  "languages": [
+   "English",
+   "Antiguan and Barbudan Creole",
+   "Spanish"
+  ],
+  "religions": "Protestant ~70% (Anglican, Seventh-day Adventist, Pentecostal, Moravian, Methodist), Catholic ~8%, other or none",
+  "currency": "East Caribbean dollar (XCD)",
+  "line": "A two-island Leeward state whose economy rests on beach and yachting tourism, and whose smaller island, Barbuda, was emptied by Hurricane Irma in 2017.",
+  "industries": [
+   "Tourism and resorts",
+   "Yachting and sailing events",
+   "Citizenship by investment",
+   "Offshore banking and online gaming licensing",
+   "Construction"
+  ],
+  "exports": [
+   "Tourism services",
+   "Citizenship-by-investment services",
+   "Re-exported fuels and machinery"
+  ],
+  "notes": [
+   "Nelson's Dockyard in English Harbour, a Georgian naval base where Horatio Nelson served in the 1780s, is still a working marina and a UNESCO World Heritage Site.",
+   "After Hurricane Irma in 2017, Barbuda's entire population was evacuated to Antigua, leaving the island uninhabited for the first time in centuries.",
+   "Barbudans hold land communally, a tradition disputed since Irma by central government plans to allow private land titles and resort developments.",
+   "Codrington Lagoon on Barbuda hosts one of the largest frigatebird colonies in the world."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism accounts for the bulk of output and jobs, built on hundreds of beaches, all-inclusive resorts and Antigua Sailing Week, one of the Caribbean's major regattas. Cruise ships call at St. John's. Sugar, the colonial mainstay, ended in the 1970s. The government also earns revenue from citizenship by investment and from licensing offshore banks and internet gambling; a 2005 WTO ruling found US restrictions on Antiguan online gambling unlawful. The Stanford International Bank Ponzi scheme, exposed in 2009, damaged the offshore sector. Debt is high, and the economy depends on US and UK visitors and on imported food and fuel."
+    },
+    {
+     "title": "People and society",
+     "text": "Most of the population is of African descent, with small British, Portuguese, Lebanese and Syrian communities and many immigrants from Guyana, Jamaica, Dominica and the Dominican Republic. Almost everyone lives on Antigua, about a third around St. John's; Barbuda has only a small population centered on Codrington. Cricket is a national passion, and the island produced the West Indies legends Viv Richards and Andy Roberts. Carnival takes place in late July and early August, commemorating emancipation. Churches and family networks with the diaspora in the United States and Britain shape community life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Antigua and Barbuda is a Westminster-style democracy with the British monarch represented by a governor-general. The Antigua Labour Party has dominated politics for most of the period since independence, with the United Progressive Party governing between 2004 and 2014; Barbuda has its own council and usually its own parliamentary representative. The government has said it would like to hold a referendum on becoming a republic. The country belongs to CARICOM and the Organisation of Eastern Caribbean States, recognizes China, and is active on climate and small-state finance; it hosted the 2024 UN conference on small island developing states."
+    },
+    {
+     "title": "How it got here",
+     "text": "The English settled Antigua in 1632 and built a sugar economy worked by enslaved Africans; Barbuda was leased to the Codrington family, who used it to raise food and livestock for the sugar estates, which is why its land was never divided into private plantations. English Harbour became Britain's main naval base in the eastern Caribbean. Emancipation came in 1834 without the apprenticeship period used elsewhere. Trade unions led by V. C. Bird grew into the Antigua Labour Party, and independence came in 1981, with Barbuda's demands for separation unmet."
+    }
+   ]
+  }
+ },
+ {
+  "id": "534",
+  "name": "Sint Maarten",
+  "official": "Country of Sint Maarten",
+  "status": "territory",
+  "capital": {
+   "name": "Philipsburg",
+   "lon": -63.05,
+   "lat": 18.03
+  },
+  "government": "Constituent country of the Kingdom of the Netherlands with a parliamentary system",
+  "languages": [
+   "English",
+   "Dutch",
+   "Spanish",
+   "Papiamento"
+  ],
+  "religions": "Christianity ~85% (Catholic, Methodist, Pentecostal, Seventh-day Adventist), other or none",
+  "currency": "Caribbean guilder (XCG), shared with Curaçao; US dollars widely used",
+  "line": "The Dutch southern half of the island shared with French Saint Martin, a self-governing country in the Kingdom of the Netherlands that lives on cruise and resort tourism.",
+  "industries": [
+   "Cruise tourism",
+   "Hotels and timeshares",
+   "Duty-free retail",
+   "Air transport hub for nearby islands",
+   "Construction"
+  ],
+  "exports": [
+   "Tourism services",
+   "Re-exported goods",
+   "Airport and port services"
+  ],
+  "notes": [
+   "At Maho Beach, aircraft landing at Princess Juliana International Airport pass just metres above sunbathers, making it one of the world's most photographed runways.",
+   "English, not Dutch, is the most widely spoken language, and the population includes people from dozens of countries.",
+   "It became a separate country within the Kingdom when the Netherlands Antilles dissolved in 2010.",
+   "After Hurricane Irma in 2017, reconstruction was financed through a Dutch-funded trust fund administered by the World Bank."
+  ]
+ }
+]

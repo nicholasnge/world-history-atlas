@@ -1,0 +1,1405 @@
+[
+ {
+  "id": "716",
+  "name": "Zimbabwe",
+  "official": "Republic of Zimbabwe",
+  "status": "sovereign",
+  "capital": {
+   "name": "Harare",
+   "lon": 31.05,
+   "lat": -17.83
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "Shona",
+   "Ndebele",
+   "English"
+  ],
+  "religions": "Christianity ~84% (mostly Protestant and Apostolic churches), traditional beliefs ~5%, no religion ~10%",
+  "currency": "Zimbabwe Gold (ZiG); US dollar widely used",
+  "line": "A mineral-rich, highly educated country still recovering from the economic collapse of the 2000s, running on US dollars alongside a gold-backed local currency.",
+  "industries": [
+   "Gold mining",
+   "Platinum-group metals mining",
+   "Tobacco farming",
+   "Lithium mining",
+   "Diamond mining",
+   "Tourism around Victoria Falls"
+  ],
+  "exports": [
+   "Gold",
+   "Unmanufactured tobacco",
+   "Platinum-group metals",
+   "Nickel mattes",
+   "Lithium concentrates"
+  ],
+  "notes": [
+   "The country is named after Great Zimbabwe, the medieval stone city in the southeast; the Shona name roughly means 'houses of stone', and the soapstone Zimbabwe Bird from the ruins sits on the flag.",
+   "In 2008 inflation became so extreme that the central bank issued a 100-trillion-dollar note; the local currency was abandoned in 2009 and has been relaunched several times since, most recently as the gold-backed ZiG in 2024.",
+   "Zimbabwe's 2013 constitution recognises 16 official languages, one of the highest counts of any country.",
+   "Since 2022 it has banned exports of raw lithium ore to force processing at home, and Chinese firms have built concentrate plants at mines such as Arcadia and Bikita."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Zimbabwe lives mainly off minerals and tobacco. Gold, much of it from small-scale and artisanal miners, is the largest export, followed by flue-cured tobacco sold at auction floors in Harare and platinum from the Great Dyke. Lithium has become a growth sector, largely Chinese-financed. Remittances from millions of Zimbabweans in South Africa and Britain keep many households afloat. The economy is informal to an unusual degree: most jobs are in street trade, small farms and cross-border trading. The central weakness is monetary credibility. After hyperinflation destroyed the old dollar, successive local currencies have lost value quickly, so most prices are still set in US dollars. Electricity shortages, worsened when drought cut hydropower at Lake Kariba in 2024, and a large unresolved foreign debt limit investment."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Zimbabweans are Shona-speaking, concentrated in the north and east, while Ndebele speakers dominate Matabeleland in the southwest around Bulawayo, the second city. Smaller groups include the Tonga of the Zambezi valley, the Venda and the Shangaan, and a small white and Asian minority. Literacy is among the highest in Africa, a legacy of rapid school expansion after independence, and Zimbabwean teachers, nurses and engineers work across the region and in Britain. Emigration has been heavy since 2000, creating a large diaspora. Apostolic churches, with their white-robed open-air congregations, are a visible part of rural life. Harare and Chitungwiza form the largest urban area, but most people still live in communal farming areas."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Zimbabwe is formally a multiparty presidential republic, but ZANU-PF, the former liberation movement, has governed since independence and dominates the state, security forces and rural patronage networks. Elections are regularly contested by a fragmented urban-based opposition and criticised by observers for intimidation and uneven conditions. Western sanctions, imposed after the land seizures and political violence of the 2000s, have been narrowed, while ties with China and Russia have deepened. Zimbabwe is a member of SADC and seeks readmission to the Commonwealth, which it left in 2003."
+    },
+    {
+     "title": "How it got here",
+     "text": "The plateau hosted the Great Zimbabwe state from about the 11th century and later the Mutapa and Rozvi kingdoms. In the 1890s Cecil Rhodes's British South Africa Company occupied the land, which became Southern Rhodesia, a settler colony where white farmers held the best land. In 1965 the white minority declared independence unilaterally; a guerrilla war followed until the 1979 Lancaster House settlement and independence in 1980. Massacres in Matabeleland in the 1980s, then the fast-track land seizures from 2000, reshaped the country: commercial agriculture collapsed, hyperinflation followed, and in 2017 a military intervention ended the 37-year rule of the founding leader without changing the ruling party."
+    }
+   ]
+  }
+ },
+ {
+  "id": "894",
+  "name": "Zambia",
+  "official": "Republic of Zambia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Lusaka",
+   "lon": 28.28,
+   "lat": -15.42
+  },
+  "government": "Presidential republic, multiparty system",
+  "languages": [
+   "English",
+   "Bemba",
+   "Nyanja",
+   "Tonga",
+   "Lozi"
+  ],
+  "religions": "Christianity ~95% (Protestant ~75%, Catholic ~20%), small Muslim, Hindu and traditional minorities",
+  "currency": "Zambian kwacha (ZMW)",
+  "line": "A landlocked copper giant with a record of peaceful handovers of power, now trying to grow out of a 2020 debt default and drought-driven power cuts.",
+  "industries": [
+   "Copper mining and smelting",
+   "Cobalt mining",
+   "Emerald and gemstone mining",
+   "Maize and sugar farming",
+   "Hydropower",
+   "Wildlife tourism"
+  ],
+  "exports": [
+   "Refined copper",
+   "Copper ores and concentrates",
+   "Gold",
+   "Cobalt",
+   "Emeralds"
+  ],
+  "notes": [
+   "The Kagem mine near Kitwe is the world's largest emerald mine, and Zambia is the second-largest emerald producer after Colombia.",
+   "The 1970s TAZARA railway to Dar es Salaam was built by China to give Zambia a copper route to the sea that avoided white-ruled Rhodesia and South Africa; it was China's largest foreign aid project at the time.",
+   "In 2020 Zambia became the first African country to default on its debt during the pandemic, and its restructuring became the test case for the G20 Common Framework.",
+   "Most of its electricity comes from the Kariba and Kafue Gorge dams, so the 2024 drought, which nearly emptied Lake Kariba, caused power cuts of up to 20 hours a day."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Copper dominates Zambia's exports, mined and smelted on the Copperbelt around Kitwe, Ndola and Chingola and in the newer North-Western mines at Kansanshi and Lumwana. Cobalt, gold and emeralds add to the mineral base. The government aims to roughly triple copper output, betting on electric-vehicle and grid demand, and has courted Western investors alongside long-established Chinese ones. Outside mining most Zambians farm maize, cassava and groundnuts on small plots, and large commercial estates grow sugar, soya and wheat. Heavy dependence on a single metal makes the economy swing with world copper prices, while reliance on hydropower leaves it exposed to drought. Debt restructuring agreed in 2023-24 has eased the fiscal squeeze."
+    },
+    {
+     "title": "People and society",
+     "text": "Zambia has more than 70 ethnic groups, but no single one dominates, which helped keep politics relatively free of ethnic conflict. Bemba is the lingua franca of the Copperbelt and the north, Nyanja of Lusaka and the east, Tonga of the south and Lozi of the western floodplains, with English the language of government and schools. The population is very young and growing fast, and Lusaka is one of the fastest-growing cities in southern Africa. A 1996 constitutional amendment declares Zambia a Christian nation. The Kuomboka ceremony, when the Lozi king moves by royal barge across the flooded Barotse plain, is one of the best-known traditional events in the region."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Zambia is a presidential republic with a strong executive and a National Assembly. Since the return of multiparty politics in 1991 the presidency has passed between parties at the ballot box three times, a rare record in the region, though press freedom and opposition rights have fluctuated. Zambia belongs to both SADC and COMESA, the latter headquartered in Lusaka. It sits at the junction of competing transport corridors: the Chinese-built TAZARA line to Tanzania and the US- and EU-backed Lobito Corridor to Angola's Atlantic coast."
+    },
+    {
+     "title": "How it got here",
+     "text": "Chiefdoms and kingdoms such as the Bemba, Lunda and Lozi occupied the region before Cecil Rhodes's British South Africa Company took control in the 1890s. As Northern Rhodesia, it was turned into a copper exporter after rich deposits were developed in the 1920s, and was folded into the white-dominated Federation of Rhodesia and Nyasaland from 1953 to 1963. Independence came in 1964 under Kenneth Kaunda, whose one-party state nationalised the mines. When copper prices crashed in the 1970s Zambia sank into debt; protests led to multiparty elections in 1991, privatisation of the mines, and a new mining boom in the 2000s that ended in the 2020 default."
+    }
+   ]
+  }
+ },
+ {
+  "id": "800",
+  "name": "Uganda",
+  "official": "Republic of Uganda",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kampala",
+   "lon": 32.58,
+   "lat": 0.35
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "English",
+   "Swahili",
+   "Luganda",
+   "Runyankole",
+   "Lusoga"
+  ],
+  "religions": "Christianity ~82% (Catholic ~39%, Anglican ~32%, Pentecostal ~11%), Islam ~14%",
+  "currency": "Ugandan shilling (UGX)",
+  "line": "A fertile, very young country at the source of the White Nile, run by the same movement since 1986 and about to start pumping oil from Lake Albert.",
+  "industries": [
+   "Coffee growing",
+   "Gold refining and trading",
+   "Oil development around Lake Albert",
+   "Fishing on Lake Victoria",
+   "Sugar and cement manufacturing",
+   "Gorilla and safari tourism"
+  ],
+  "exports": [
+   "Gold",
+   "Coffee",
+   "Fish and fish fillets",
+   "Cocoa beans",
+   "Sugar"
+  ],
+  "notes": [
+   "Uganda hosts more refugees than any other African country, mainly from South Sudan and DR Congo, and gives them plots of land and the right to work rather than confining them to camps.",
+   "The White Nile leaves Lake Victoria at Jinja, a spot long marketed as the source of the Nile and now a hub for whitewater rafting.",
+   "Bwindi Impenetrable Forest and Mgahinga hold roughly half of the world's remaining mountain gorillas.",
+   "The East African Crude Oil Pipeline under construction from Hoima to the Tanzanian port of Tanga will be the longest heated crude pipeline in the world, because Ugandan oil is waxy and solidifies at room temperature."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Uganda is one of Africa's largest coffee exporters, mostly robusta grown by smallholders around Lake Victoria and arabica on the slopes of Mount Elgon. Gold has overtaken coffee as the top export by value, though much of it is refined in Kampala from ore originating in neighbouring countries. Fertile soils and two rainy seasons support bananas (the staple matooke), cassava, maize, sugar and tea, and the Nile perch fishery on Lake Victoria supplies European markets. The big shift is oil: the Tilenga and Kingfisher fields near Lake Albert are expected to start production around 2026, with exports via the EACOP pipeline. Most Ugandans work in farming or informal trade, and job creation lags far behind a fast-growing workforce."
+    },
+    {
+     "title": "People and society",
+     "text": "Uganda has one of the youngest populations in the world and among the highest fertility rates. More than 50 ethnic groups divide broadly into Bantu-speaking peoples in the south, such as the Baganda, Banyankole and Basoga, and Nilotic and Central Sudanic peoples in the north, such as the Acholi, Langi and Lugbara. Luganda is widely spoken in and around Kampala, the sprawling capital on the hills by Lake Victoria. The 1980s response to HIV, with frank public campaigns, was an early African success story. Uganda passed one of the world's harshest anti-homosexuality laws in 2023, which led the World Bank to suspend new lending for a time."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Uganda is a presidential republic in which the National Resistance Movement has held power since its guerrilla victory in 1986. Presidential term and age limits were removed in 2005 and 2017. Elections are held regularly, but opposition candidates face arrests and restrictions, and the army is politically central. Uganda is a key Western security partner, with troops long deployed in Somalia, while also cultivating China and Russia. It has intervened repeatedly in eastern DR Congo and South Sudan, and the restored traditional kingdoms, notably Buganda, remain influential cultural institutions."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Buganda, Bunyoro, Ankole and Toro kingdoms dominated the south when Britain declared a protectorate in 1894, governing largely through Buganda's chiefs, which bred lasting regional rivalries. Independence in 1962 was followed by the abolition of the kingdoms in 1966-67, Idi Amin's 1971 coup and the expulsion of Uganda's Asian community in 1972, and a ruinous period of killings. Tanzanian forces overthrew Amin in 1979, but civil war continued until 1986. The new government restored stability in the south, while the Lord's Resistance Army waged a brutal insurgency in the north until about 2006, displacing much of the Acholi population."
+    }
+   ]
+  }
+ },
+ {
+  "id": "834",
+  "name": "Tanzania",
+  "official": "United Republic of Tanzania",
+  "status": "sovereign",
+  "capital": {
+   "name": "Dodoma",
+   "lon": 35.74,
+   "lat": -6.17
+  },
+  "government": "Presidential republic, dominant-party system; semi-autonomous Zanzibar",
+  "languages": [
+   "Swahili",
+   "English"
+  ],
+  "religions": "Christianity ~63%, Islam ~34% (Zanzibar almost entirely Muslim), traditional beliefs ~2%",
+  "currency": "Tanzanian shilling (TZS)",
+  "line": "East Africa's largest country, home to Kilimanjaro and the Serengeti, where Swahili unites more than 120 ethnic groups and one party has ruled since independence.",
+  "industries": [
+   "Gold mining",
+   "Safari and beach tourism",
+   "Cashew, coffee and tobacco farming",
+   "Port and transit logistics",
+   "Natural gas",
+   "Clove and spice growing on Zanzibar"
+  ],
+  "exports": [
+   "Gold",
+   "Cashew nuts",
+   "Tobacco",
+   "Coffee",
+   "Tourism services"
+  ],
+  "notes": [
+   "The country's name is a blend of Tanganyika and Zanzibar, which merged in 1964 a few months after a revolution overthrew Zanzibar's Arab sultanate.",
+   "Tanzanite, a violet-blue gemstone, is found commercially in only one place on Earth: a few square kilometres in the Mererani Hills near Kilimanjaro.",
+   "Olduvai Gorge in the Ngorongoro area has yielded some of the most important early human fossils and stone tools, spanning nearly two million years.",
+   "Swahili is used in parliament, courts and primary schools, making Tanzania one of the few African countries that governs mainly in an African language."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Agriculture employs most Tanzanians, producing maize, rice and cassava for food and cashews, coffee, tobacco, tea and cotton for export. Gold from the Lake Victoria goldfields around Geita is the largest export earner, and the country also mines diamonds, graphite and tanzanite. Tourism to the Serengeti, Ngorongoro Crater, Kilimanjaro and Zanzibar's beaches is a major source of foreign currency. Dar es Salaam is a key port for landlocked Zambia, Malawi, Rwanda, Burundi and eastern DR Congo, and a new electric standard-gauge railway to Dodoma and Mwanza aims to strengthen that role. Offshore gas reserves are large, but a planned LNG export plant at Lindi has been delayed for years."
+    },
+    {
+     "title": "People and society",
+     "text": "Tanzania has more than 120 ethnic groups, the largest being the Sukuma around Lake Victoria, yet none is large enough to dominate, and the deliberate promotion of Swahili after independence built an unusually strong national identity. Dar es Salaam is the largest city and economic capital, growing rapidly; government ministries have moved to Dodoma since the 2010s. Muslims predominate on the coast and Zanzibar, Christians inland. The Maasai of the northern rangelands are the best-known pastoralists, often in conflict with conservation and tourism over land around Ngorongoro and Loliondo. Fertility remains high and the population is young."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Chama Cha Mapinduzi and its predecessors have governed since independence, making it one of Africa's longest-ruling parties. Multiparty politics returned in 1992, but the opposition operates under heavy restrictions; the October 2025 general election, from which the main opposition party was excluded, was followed by protests in which many people were killed, and the situation remains tense. Zanzibar has its own president and legislature within the union. Tanzania is a founding member of the East African Community, whose secretariat is in Arusha, and also belongs to SADC."
+    },
+    {
+     "title": "How it got here",
+     "text": "Swahili city-states such as Kilwa traded across the Indian Ocean for centuries, and Omani sultans ruled Zanzibar, which became the centre of the East African slave and ivory trade in the 1800s. Germany colonised the mainland as part of German East Africa, crushing the Maji Maji uprising of 1905-07; Britain took over as Tanganyika after the First World War. Independence came in 1961 under Julius Nyerere, whose Arusha Declaration of 1967 launched ujamaa socialism and forced villagisation, which failed economically but left a strong sense of nationhood. Market reforms from the mid-1980s and multiparty politics in 1992 shaped today's state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "748",
+  "name": "Eswatini",
+  "official": "Kingdom of Eswatini",
+  "status": "sovereign",
+  "capital": {
+   "name": "Mbabane",
+   "lon": 31.14,
+   "lat": -26.31
+  },
+  "government": "Absolute monarchy",
+  "languages": [
+   "Swazi (siSwati)",
+   "English"
+  ],
+  "religions": "Christianity ~90% (Zionist and other African independent churches the largest group), traditional beliefs, small Muslim minority",
+  "currency": "Swazi lilangeni (SZL), pegged 1:1 to the South African rand, which also circulates",
+  "line": "One of the world's last absolute monarchies, a small sugar-growing kingdom almost surrounded by South Africa, renamed from Swaziland in 2018.",
+  "industries": [
+   "Sugar cane growing and milling",
+   "Soft-drink concentrate production",
+   "Forestry and wood pulp",
+   "Textiles and apparel",
+   "Citrus and fruit canning"
+  ],
+  "exports": [
+   "Soft-drink concentrates",
+   "Sugar",
+   "Wood and wood products",
+   "Textiles and apparel"
+  ],
+  "notes": [
+   "Political parties are not banned outright but cannot contest elections: parliamentary candidates stand as individuals through local tinkhundla constituencies, and the king appoints the prime minister.",
+   "A Coca-Cola concentrate plant near Matsapha has long made soft-drink concentrate one of the kingdom's largest exports.",
+   "Eswatini has had the world's highest adult HIV prevalence, though treatment programmes have since brought new infections down sharply.",
+   "Each year tens of thousands of young women take part in Umhlanga, the Reed Dance, presenting cut reeds to the Queen Mother at Ludzidzini."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Eswatini's economy is closely tied to South Africa, which supplies most of its imports and buys much of its output. Irrigated sugar estates in the lowveld around Big Bend and Simunye are the backbone of agriculture and exports, and plantation forestry in the highveld feeds wood and pulp industries. Manufacturing around Matsapha produces soft-drink concentrate and textiles, the latter dependent on duty-free access to the US market. A large share of government revenue comes from the Southern African Customs Union revenue pool, which makes the budget vulnerable when those transfers fall. Much of the rural population farms on Swazi Nation Land held in trust by the king, and unemployment is high, especially among young people."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is overwhelmingly Swazi and shares one language, siSwati, which gives the kingdom an unusual degree of ethnic homogeneity for Africa. Most people live in rural homesteads, though Manzini and the capital Mbabane are growing. Chiefs and the monarchy play a strong role in land allocation and social life. HIV has profoundly shaped the society, lowering life expectancy for a generation and leaving many orphans, although widespread antiretroviral treatment has turned the trend. Annual national ceremonies such as Incwala, the kingship ritual, and Umhlanga remain central to national identity, and many families belong to Zionist churches that blend Christianity with local tradition."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The king holds supreme executive, legislative and judicial authority under the 2005 constitution, and the royal family controls a large investment fund, Tibiyo TakaNgwane, that holds stakes across the economy. Pro-democracy protests in 2021 were met with deadly force, and calls for multiparty reform continue. Eswatini is a member of SADC and the Southern African Customs Union, and is the only African country that still recognises Taiwan rather than the People's Republic of China."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Swazi kingdom took shape in the early 19th century under the Dlamini dynasty, which consolidated clans while avoiding destruction by the Zulu and later the Boers. Concessions handed to European speculators carved up much of the land in the 1880s, and Britain ruled the territory as a protectorate from 1903, separate from South Africa. Independence came in 1968 as a constitutional monarchy, but in 1973 the king suspended the constitution and banned parties, establishing rule by royal decree. A new constitution in 2005 kept royal supremacy, and in 2018 the country's name was changed to Eswatini, meaning land of the Swazi."
+    }
+   ]
+  }
+ },
+ {
+  "id": "728",
+  "name": "South Sudan",
+  "official": "Republic of South Sudan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Juba",
+   "lon": 31.58,
+   "lat": 4.85
+  },
+  "government": "Presidential republic under a transitional government",
+  "languages": [
+   "English",
+   "Juba Arabic",
+   "Dinka",
+   "Nuer",
+   "Bari"
+  ],
+  "religions": "Christianity ~60%, traditional beliefs ~33%, Islam ~6%",
+  "currency": "South Sudanese pound (SSP)",
+  "line": "The world's newest UN member state, independent since 2011, almost wholly dependent on oil piped through Sudan and still mired in conflict after a civil war.",
+  "industries": [
+   "Crude oil production",
+   "Cattle herding",
+   "Subsistence farming",
+   "Artisanal gold mining",
+   "Teak and timber logging"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Gold",
+   "Timber",
+   "Livestock"
+  ],
+  "notes": [
+   "The Sudd, formed where the White Nile spreads across the flat plains of the centre, is one of the largest wetlands in the world and long blocked explorers searching for the source of the Nile.",
+   "All oil exports must travel through a pipeline across Sudan to Port Sudan on the Red Sea; when the pipeline was damaged during Sudan's civil war in 2024, government revenue collapsed.",
+   "Cattle are the main store of wealth for the Dinka, Nuer and Mundari, and marriages are sealed with bride wealth paid in cows, which also fuels deadly cattle raiding.",
+   "The annual migration of white-eared kob, tiang and other antelope across the Boma and Badingilo region is among the largest land mammal migrations on Earth."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil from fields in Unity and Upper Nile states provides almost all exports and most government revenue, making South Sudan one of the most oil-dependent countries in the world. Output has never recovered to pre-war levels, and the country pays Sudan large fees to use its pipeline and port. Outside oil, most people live by cattle herding, fishing and small-scale farming of sorghum, maize and groundnuts, though fertile land in the Equatoria region is badly underused. Roads are few and often impassable in the rainy season. Inflation and currency collapse have repeatedly wiped out salaries, and a large share of the population depends on humanitarian food aid. Oil revenues have been widely reported as mismanaged and diverted."
+    },
+    {
+     "title": "People and society",
+     "text": "South Sudan has more than 60 ethnic groups. The Dinka are the largest and the Nuer second, both Nilotic cattle-herding peoples, while the Equatorian peoples of the south, such as the Bari, Zande and Acholi, are mostly farmers. Juba Arabic serves as a street lingua franca and English is the language of government. Decades of war left very low literacy, especially among women, and millions of people have been displaced inside the country or live as refugees in Uganda, Sudan, Ethiopia and Kenya. Since 2023 hundreds of thousands have also arrived fleeing the war in Sudan. Juba, the capital on the White Nile, has grown quickly but has limited paved roads or mains electricity."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Power rests with a presidency backed by the army and the ruling SPLM, governing under a 2018 peace agreement that created a unity government with former rebel leaders. Elections promised under that deal have been postponed repeatedly, and in 2025 the arrest of a senior opposition leader and renewed fighting in Upper Nile raised fears of a return to full-scale war; the situation is very fluid. A large UN peacekeeping mission remains. The country belongs to the East African Community and IGAD, and the disputed Abyei area on the border with Sudan remains unresolved."
+    },
+    {
+     "title": "How it got here",
+     "text": "Under Anglo-Egyptian rule the south was administered separately from northern Sudan and left largely undeveloped. When Sudan became independent in 1956, southerners feared domination by the Arab, Muslim north, and two long civil wars followed, from 1955 to 1972 and 1983 to 2005, killing around two million people. The 2005 Comprehensive Peace Agreement allowed a referendum in which southerners voted almost unanimously to secede, and South Sudan became independent in July 2011. Just two years later a power struggle within the SPLM split the army along largely Dinka and Nuer lines, starting a civil war that lasted until 2018."
+    }
+   ]
+  }
+ },
+ {
+  "id": "710",
+  "name": "South Africa",
+  "official": "Republic of South Africa",
+  "status": "sovereign",
+  "capital": {
+   "name": "Pretoria",
+   "lon": 28.19,
+   "lat": -25.75
+  },
+  "government": "Parliamentary republic with an executive president; coalition government since 2024",
+  "languages": [
+   "Zulu",
+   "Xhosa",
+   "Afrikaans",
+   "English",
+   "Sepedi"
+  ],
+  "religions": "Christianity ~85% (Zion Christian and other African independent churches, Pentecostal, Protestant, Catholic), no religion ~5%, traditional beliefs, Islam ~2%, Hinduism ~1%",
+  "currency": "South African rand (ZAR)",
+  "line": "Africa's most industrialised economy and a constitutional democracy built after apartheid, still marked by some of the world's highest inequality and unemployment.",
+  "industries": [
+   "Platinum-group metals mining",
+   "Coal, gold, iron ore and manganese mining",
+   "Automotive manufacturing",
+   "Banking and financial services",
+   "Citrus, wine and fruit farming",
+   "Tourism"
+  ],
+  "exports": [
+   "Platinum-group metals",
+   "Gold",
+   "Coal",
+   "Iron ore",
+   "Motor vehicles"
+  ],
+  "notes": [
+   "South Africa has three capitals: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial), a compromise inherited from the 1910 union of four colonies.",
+   "It is the only country to have built nuclear weapons and then voluntarily dismantled them, completing the process in the early 1990s before the end of apartheid.",
+   "It holds most of the world's known reserves of platinum, chromium and manganese, and mines in the Bushveld Complex supply the bulk of global platinum.",
+   "The Cradle of Humankind caves near Johannesburg, including Sterkfontein, have produced more early hominin fossils than almost anywhere else, from Mrs Ples to Homo naledi."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "South Africa has the continent's deepest financial markets, centred on the Johannesburg Stock Exchange, a diversified manufacturing base and world-class mining. Gauteng, around Johannesburg and Pretoria, produces about a third of national output. Carmakers such as BMW, Mercedes-Benz, Toyota and Volkswagen export vehicles from plants in Gauteng, KwaZulu-Natal and the Eastern Cape, and the Western Cape exports citrus, grapes and wine. Growth has been weak for over a decade: the state power utility Eskom imposed rolling blackouts from 2008 to 2024, the freight rail and port operator Transnet deteriorated, and corruption hollowed out state firms. Unemployment is extremely high, especially among young Black South Africans, and many households depend on social grants."
+    },
+    {
+     "title": "People and society",
+     "text": "About four-fifths of South Africans are Black African, mainly Zulu, Xhosa, Sotho, Tswana and Pedi, with sizeable Coloured, white and Indian communities. Twelve languages are official, including South African Sign Language since 2023. Johannesburg, Cape Town, Durban and Pretoria are the main cities, and rural-to-urban migration continues, often into informal settlements. Apartheid's spatial planning still shows in townships such as Soweto and Khayelitsha, far from city centres. Inequality in income and wealth is among the highest anywhere, and violent crime is a daily concern. South Africa attracts migrants from across southern Africa, particularly Zimbabwe, Mozambique and Lesotho, which has sometimes provoked xenophobic violence."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The 1996 constitution, with a strong bill of rights and an independent Constitutional Court, is widely admired. Parliament elects the president. The African National Congress governed alone from 1994 until 2024, when it lost its majority and formed a Government of National Unity with the Democratic Alliance and other parties. South Africa is the only African member of the G20, which it chaired in 2025, belongs to BRICS, and pursues a nonaligned foreign policy; its 2023 genocide case against Israel at the International Court of Justice strained relations with the United States."
+    },
+    {
+     "title": "How it got here",
+     "text": "Khoisan and Bantu-speaking peoples lived here long before the Dutch set up a station at the Cape in 1652. Britain took the Cape in 1806; Boer trekkers moved inland, and the discovery of diamonds at Kimberley in 1867 and gold on the Witwatersrand in 1886 led to the Anglo-Boer War of 1899-1902 and the 1910 Union. The National Party introduced apartheid in 1948, enforcing racial classification and segregation. Resistance, sanctions and economic decline led to negotiations, Nelson Mandela's release in 1990 and the first democratic election in 1994."
+    }
+   ]
+  }
+ },
+ {
+  "id": "706",
+  "name": "Somalia",
+  "official": "Federal Republic of Somalia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Mogadishu",
+   "lon": 45.34,
+   "lat": 2.04
+  },
+  "government": "Federal parliamentary republic (fragile; parts of the country outside government control)",
+  "languages": [
+   "Somali",
+   "Arabic"
+  ],
+  "religions": "Islam ~99% (Sunni, Shafi'i school)",
+  "currency": "Somali shilling (SOS); US dollar and mobile money widely used",
+  "line": "A Horn of Africa state rebuilding after decades of collapse, fighting the al-Shabaab insurgency while self-declared Somaliland in the north runs its own affairs.",
+  "industries": [
+   "Livestock herding and export",
+   "Remittance and money-transfer services",
+   "Telecommunications and mobile money",
+   "Fishing",
+   "Frankincense and myrrh harvesting",
+   "Sesame and banana farming"
+  ],
+  "exports": [
+   "Live goats and sheep",
+   "Gold",
+   "Sesame seeds",
+   "Live camels and cattle",
+   "Frankincense"
+  ],
+  "notes": [
+   "Somalia has one of the world's largest camel herds, and camels, goats and sheep shipped from Berbera and Bosaso to Saudi Arabia, especially for the Hajj season, are a mainstay of the economy.",
+   "Without a functioning central bank for two decades, Somalis built one of the world's most cashless economies, paying for everything from tea to rent through mobile money services such as EVC Plus.",
+   "The northeastern region of Puntland and the Cal Madow mountains are among the world's main sources of frankincense, traded from this coast since the days of ancient Egypt's expeditions to the Land of Punt.",
+   "Somaliland, the former British protectorate in the northwest, declared independence in 1991 and has held its own elections and issued its own currency, but no UN member had recognised it as of 2025."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Pastoralism is the backbone of Somalia's economy: herding camels, goats, sheep and cattle across semi-arid plains supports most rural people and provides the bulk of exports. Remittances from a large diaspora in the Gulf, Europe and North America rival or exceed all export earnings, channelled through hawala transfer companies such as Dahabshiil. Private firms filled the gap left by the state, building competitive telecoms, electricity and airline businesses. The long coastline supports fisheries that are only partly exploited and long vulnerable to illegal foreign trawling. Recurrent droughts, locust plagues and floods cause repeated food crises. In 2023 Somalia reached the completion point of the HIPC debt-relief initiative, writing off most of its external debt."
+    },
+    {
+     "title": "People and society",
+     "text": "Somalis share a language, religion and pastoral culture, but society is organised around clans and sub-clans, which shape politics, business and conflict. The main clan families are the Darod, Hawiye, Isaaq and Dir, with the agro-pastoral Rahanweyn in the south and minority groups such as the Somali Bantu, who face discrimination. Mogadishu has grown rapidly as people displaced by drought and conflict arrive. Oral poetry is a prestigious art form, and Somali was written down in the Latin script only in 1972. The population is very young, and the Somali diaspora, with large communities in Minneapolis, London and Nairobi's Eastleigh district, is influential at home."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Somalia is a federation of member states, including Puntland, Jubaland, South West, Hirshabelle and Galmudug, whose relations with the federal government in Mogadishu are often tense. Parliament has been chosen through clan-based indirect elections, with a long-promised shift to one-person-one-vote still contested. The al-Qaeda-affiliated al-Shabaab controls much of the countryside in the south and centre and stages frequent attacks. An African Union force supports government troops, and Turkey, Qatar, the UAE and the United States are major security partners. Somalia joined the East African Community in 2024 and opposes any recognition of Somaliland."
+    },
+    {
+     "title": "How it got here",
+     "text": "Coastal city-states such as Mogadishu and Zeila traded across the Indian Ocean for centuries. In the late 19th century the Somali lands were divided among Britain, Italy, France and Ethiopia. British Somaliland and Italian Somalia united at independence in 1960, but the dream of a Greater Somalia led to a disastrous 1977-78 war with Ethiopia over the Ogaden. Siad Barre's military regime collapsed in 1991, the state disintegrated into clan warfare and famine, and a US-led UN intervention ended in withdrawal after the 1993 Battle of Mogadishu. A federal government was finally established in 2012 after years of transitional arrangements."
+    }
+   ]
+  }
+ },
+ {
+  "id": "690",
+  "name": "Seychelles",
+  "official": "Republic of Seychelles",
+  "status": "sovereign",
+  "capital": {
+   "name": "Victoria",
+   "lon": 55.45,
+   "lat": -4.62
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Seychellois Creole",
+   "English",
+   "French"
+  ],
+  "religions": "Christianity ~90% (Catholic ~76%, Anglican ~6%, other Christian), Hinduism ~2%, Islam ~1%",
+  "currency": "Seychelles rupee (SCR)",
+  "line": "Africa's smallest country by population, an Indian Ocean archipelago of granite and coral islands living off tourism and tuna, with a pioneering ocean-conservation policy.",
+  "industries": [
+   "Luxury tourism",
+   "Tuna fishing and canning",
+   "Offshore financial services",
+   "Port and ship-fuelling services",
+   "Marine conservation finance"
+  ],
+  "exports": [
+   "Canned tuna",
+   "Frozen fish",
+   "Refuelling of ships and aircraft",
+   "Tourism services"
+  ],
+  "notes": [
+   "The coco de mer palm, which grows wild only on Praslin and Curieuse, produces the heaviest seed in the plant kingdom; the Vallée de Mai on Praslin is a UNESCO World Heritage site.",
+   "Aldabra, one of the world's largest raised coral atolls, is home to around 100,000 giant tortoises, more than live on the Galapagos.",
+   "In 2018 Seychelles issued the world's first sovereign blue bond, and a debt-for-nature swap led it to protect about 30 percent of its vast ocean territory.",
+   "The islands had no indigenous population; they were first permanently settled by French colonists and enslaved Africans in 1770."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism is the main source of foreign exchange and employment, focused on high-end resorts on Mahé, Praslin and La Digue and on exclusive single-island resorts. The second pillar is tuna: European and Asian purse-seine fleets fish the surrounding waters under licence, and Port Victoria hosts one of the world's largest tuna canneries, owned by Thai Union. Seychelles also has an offshore company registry and services passing ships. The economy is small and highly exposed to shocks; the 2008 global crisis forced a debt default and IMF programme, and the pandemic briefly shut down tourism. Almost all food and fuel are imported, and rising sea levels threaten the coastal strips where most infrastructure sits."
+    },
+    {
+     "title": "People and society",
+     "text": "Seychellois are of mixed African, French, Indian, Chinese and Malagasy descent, and Seychellois Creole, based on French, is the language of everyday life. Nearly everyone lives on Mahé, especially around Victoria, with smaller communities on Praslin and La Digue; most of the outer coral islands are uninhabited or host only resorts and research stations. Free education and healthcare give Seychelles some of Africa's best social indicators, though the islands struggle with one of the world's highest rates of heroin use. Imported labour, mainly from India and Bangladesh, fills construction and hotel jobs. Creole music such as moutya and sega reflects the islands' African roots."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Seychelles is a presidential republic with a unicameral National Assembly. After decades under one party, it has seen power change hands peacefully at the ballot box, first in 2020 and again in 2025, making it one of Africa's more stable democracies. Its location in the western Indian Ocean draws attention from India, which has sought to build a military facility on Assumption Island, as well as from China and the Gulf states. It is a member of the African Union, SADC, the Commonwealth and La Francophonie."
+    },
+    {
+     "title": "How it got here",
+     "text": "Arab and Austronesian sailors probably knew the islands, but they were uninhabited when France claimed them in 1756, naming them after the finance minister Jean Moreau de Séchelles. Planters brought enslaved Africans to grow spices and cotton. Britain took the islands during the Napoleonic Wars and administered them from Mauritius until 1903. Independence came in 1976, but a coup in 1977 installed a one-party socialist state that lasted until multiparty elections in 1993, with the same party governing until 2020. The 2008 debt crisis prompted market reforms and the later turn towards a blue economy."
+    }
+   ]
+  }
+ },
+ {
+  "id": "646",
+  "name": "Rwanda",
+  "official": "Republic of Rwanda",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kigali",
+   "lon": 30.06,
+   "lat": -1.95
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "Kinyarwanda",
+   "English",
+   "French",
+   "Swahili"
+  ],
+  "religions": "Christianity ~93% (Protestant and Adventist ~50%, Catholic ~40%), Islam ~2%",
+  "currency": "Rwandan franc (RWF)",
+  "line": "A small, densely populated hill country rebuilt after the 1994 genocide into one of Africa's most orderly states, praised for development and criticised for repression.",
+  "industries": [
+   "Gorilla and conference tourism",
+   "Coffee and tea growing",
+   "Tin, tantalum and tungsten mining",
+   "Gold refining and trading",
+   "Construction"
+  ],
+  "exports": [
+   "Gold",
+   "Tin ores",
+   "Tantalum ores (coltan)",
+   "Coffee",
+   "Tea"
+  ],
+  "notes": [
+   "Rwanda has the world's highest share of women in its national parliament, a majority in the lower house since 2008.",
+   "On the last Saturday of each month most adults take part in Umuganda, compulsory community work such as cleaning streets or building schools.",
+   "Plastic bags were banned in 2008, and Kigali is known as one of Africa's cleanest cities.",
+   "In 2008 Rwanda switched its school system from French to English and the next year joined the Commonwealth, despite never having been a British colony."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Rwanda has grown quickly since the early 2000s, driven by state-led investment, donor support and a strategy of positioning itself as a services and conference hub. Kigali hosts international summits and sports events, and gorilla trekking in Volcanoes National Park commands some of the highest permit prices in the world. Coffee and tea from the hills are the main farm exports. Mining of cassiterite, coltan and wolframite is significant, though UN experts have long reported that minerals smuggled from eastern DR Congo are exported through Rwanda. Most people are still smallholder farmers, land is scarce, and heavy public borrowing for projects such as the national airline and new Bugesera airport has raised debt."
+    },
+    {
+     "title": "People and society",
+     "text": "Rwanda is one of the most densely populated countries in Africa, with nearly every hillside farmed. Almost all Rwandans share one language, Kinyarwanda, and the official policy since the genocide is to stress a single Rwandan identity, with discussion of Hutu and Tutsi ethnicity discouraged. Kigali has been rebuilt with planned districts, but most people live in rural areas. Community health workers and a national health insurance scheme have sharply improved child survival. Remembrance of the genocide is central to public life, with national mourning each April and memorials such as the Kigali Genocide Memorial, where many victims are buried."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Rwandan Patriotic Front has dominated politics since 1994. Elections produce overwhelming majorities, while opposition figures and journalists have been jailed, exiled or killed, and the government is accused of targeting critics abroad. Rwanda contributes large numbers of peacekeepers and has deployed troops to Mozambique's Cabo Delgado and the Central African Republic. UN experts accuse it of backing the M23 rebels who seized Goma and Bukavu in eastern DR Congo in 2025, which it denies; a US-brokered peace agreement was signed in 2025, but fighting has continued."
+    },
+    {
+     "title": "How it got here",
+     "text": "A centralised kingdom ruled by a Tutsi monarchy controlled the region before German and then Belgian colonial rule. The Belgians hardened the distinction between Hutu and Tutsi, issuing ethnic identity cards. A Hutu revolution from 1959 overthrew the monarchy, and independence in 1962 was followed by repeated persecution that drove many Tutsi into exile. In 1990 the exiled RPF invaded from Uganda. After the president's plane was shot down in April 1994, extremists organised the killing of around 800,000 people, mostly Tutsi, in about 100 days, until the RPF took Kigali and ended the genocide. The flight of perpetrators into Congo triggered the Congo wars."
+    }
+   ]
+  }
+ },
+ {
+  "id": "516",
+  "name": "Namibia",
+  "official": "Republic of Namibia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Windhoek",
+   "lon": 17.08,
+   "lat": -22.56
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "Oshiwambo",
+   "Khoekhoegowab (Nama/Damara)",
+   "Afrikaans",
+   "Otjiherero",
+   "English"
+  ],
+  "religions": "Christianity ~90% (Lutheran about half), traditional beliefs",
+  "currency": "Namibian dollar (NAD), pegged 1:1 to the South African rand, which also circulates",
+  "line": "A vast, arid and very sparsely populated country on the South Atlantic, living off diamonds, uranium and fish and hoping for a new offshore oil boom.",
+  "industries": [
+   "Marine diamond mining",
+   "Uranium mining",
+   "Hake and pilchard fishing",
+   "Wildlife and desert tourism",
+   "Cattle ranching and beef",
+   "Copper smelting"
+  ],
+  "exports": [
+   "Diamonds",
+   "Uranium",
+   "Refined copper",
+   "Gold",
+   "Fish"
+  ],
+  "notes": [
+   "Most of Namibia's diamonds are now mined from the seabed off the southern coast by specialised ships that vacuum up gravel, rather than from land mines.",
+   "Namibia was among the first countries to write environmental protection into its constitution, and communal conservancies let rural communities earn income from wildlife and tourism, helping desert-adapted elephants and black rhinos recover.",
+   "Germany formally acknowledged in 2021 that its colonial troops committed genocide against the Herero and Nama peoples between 1904 and 1908.",
+   "Major offshore oil discoveries since 2022 in the Orange Basin, near the South African border, could transform the economy within a decade."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Mining is the backbone of exports. Namdeb and Debmarine Namibia, joint ventures between the state and De Beers, produce high-quality gem diamonds from the coast and seabed, while the Husab and Rössing mines in the Erongo region make Namibia one of the world's top uranium producers. Gold, zinc and refined copper from the Tsumeb smelter add to exports. The cold Benguela Current supports a rich fishery landed at Walvis Bay and Lüderitz, and cattle ranches supply beef to Europe. Tourism to Etosha, Sossusvlei and the Skeleton Coast is important. Namibia is also promoting green hydrogen near Lüderitz. Despite high average income, unemployment and inequality are severe."
+    },
+    {
+     "title": "People and society",
+     "text": "Namibia is one of the least densely populated countries in the world. Roughly half the population are Ovambo, living mainly in the wetter north near the Angolan border, where most people are concentrated. Other groups include the Kavango, Herero, Damara, Nama, Caprivians, San, Basters and a white minority of Afrikaans, German and English speakers. Windhoek, the capital and largest city, still has German-era buildings and street names alongside sprawling informal settlements in Katutura. Many Namibians speak several languages, and Afrikaans remains a common lingua franca in the south and centre. Lutheran churches, founded by German missionaries, remain the largest denomination."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Namibia has been a stable multiparty democracy since independence, with regular elections and generally respected courts and press freedom. SWAPO, the former liberation movement, has won every national election, though its majority has narrowed, and in 2024 the country elected its first woman president. Namibia belongs to SADC and the Southern African Customs Union, maintains close ties with South Africa, Angola and Germany, and has attracted investment from China in uranium and Europe in hydrogen."
+    },
+    {
+     "title": "How it got here",
+     "text": "San hunter-gatherers lived here for millennia, later joined by Nama, Herero and Ovambo. Germany claimed the territory as German South West Africa in 1884, and its war against the Herero and Nama uprising killed most of both peoples. South Africa seized the colony in 1915 and ruled it under a League of Nations mandate, later extending apartheid there in defiance of the United Nations. SWAPO waged a liberation war from 1966, linked to the Angolan civil war. A UN-supervised transition brought independence in 1990, and South Africa handed over the port enclave of Walvis Bay in 1994."
+    }
+   ]
+  }
+ },
+ {
+  "id": "508",
+  "name": "Mozambique",
+  "official": "Republic of Mozambique",
+  "status": "sovereign",
+  "capital": {
+   "name": "Maputo",
+   "lon": 32.57,
+   "lat": -25.97
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "Portuguese",
+   "Emakhuwa",
+   "Xichangana",
+   "Cisena",
+   "Elomwe"
+  ],
+  "religions": "Christianity ~59% (Catholic ~27%, Zionist and Evangelical churches), Islam ~19% (mainly in the north), no religion ~14%",
+  "currency": "Mozambican metical (MZN)",
+  "line": "A long Indian Ocean country with huge gas, coal and hydropower resources, held back by poverty, debt scandals, cyclones and an insurgency in the far north.",
+  "industries": [
+   "Aluminium smelting",
+   "Coal mining",
+   "Liquefied natural gas",
+   "Heavy mineral sands mining",
+   "Hydropower",
+   "Cashew, prawn and sugar production"
+  ],
+  "exports": [
+   "Aluminium",
+   "Coal",
+   "Natural gas",
+   "Electricity",
+   "Titanium and zirconium ores"
+  ],
+  "notes": [
+   "Mozambique's flag is the only national flag that shows a modern rifle, an AK-47 with bayonet crossed with a hoe on an open book.",
+   "The Cahora Bassa dam on the Zambezi, completed by the Portuguese just before independence, sells most of its electricity to South Africa.",
+   "In 2016 it emerged that state companies had secretly borrowed about two billion US dollars for tuna boats and maritime security, the hidden debt scandal that led to a default and donor freeze.",
+   "Gorongosa National Park, emptied of large animals during the civil war, has been restocked and is a well-known example of wildlife recovery."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Most Mozambicans are subsistence farmers growing cassava, maize and beans, while a few large projects dominate exports. The Mozal aluminium smelter near Maputo, coal from Moatize in Tete province, titanium-bearing sands from Moma and electricity from Cahora Bassa earn most foreign currency. The Rovuma Basin off Cabo Delgado holds some of Africa's largest natural gas reserves; a floating LNG platform began exporting in 2022, but a much larger onshore project led by TotalEnergies was suspended in 2021 after insurgent attacks. Ports at Maputo, Beira and Nacala serve landlocked neighbours. Cyclones such as Idai in 2019, debt distress and weak infrastructure keep poverty widespread."
+    },
+    {
+     "title": "People and society",
+     "text": "Mozambique is a patchwork of Bantu-speaking peoples, the Makhuwa of the north being the largest, along with the Tsonga, Sena, Lomwe, Shona and others. Portuguese is the official language but only a minority speak it as a first language. Islam is long established on the northern coast, a legacy of Swahili trade, while the south is mostly Christian. The population is young and rural, and Maputo, with its Portuguese-era avenues, is far more prosperous than the rest of the country. Many families in the south have long relied on men working in South African mines. The far north has suffered mass displacement from the conflict in Cabo Delgado."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Frelimo, the liberation movement, has governed since independence, and elections are routinely disputed by opposition parties. The October 2024 election was followed by months of protests in which hundreds were killed. Since 2017 an Islamic State-affiliated insurgency in Cabo Delgado has killed thousands; Rwandan troops have been deployed to help contain it. Mozambique joined the Commonwealth in 1995 despite never being a British colony, and is a member of SADC and the Community of Portuguese Language Countries."
+    },
+    {
+     "title": "How it got here",
+     "text": "Swahili and Arab traders ran ports such as Sofala and Mozambique Island long before Vasco da Gama arrived in 1498. Portugal ruled the coast for centuries but only controlled the interior in the late 1800s, largely through concession companies and forced labour. Frelimo began a guerrilla war in 1964, and independence came in 1975 after Portugal's revolution. A Marxist one-party state followed, and a brutal civil war with Renamo, backed by Rhodesia and apartheid South Africa, lasted until 1992 and killed around a million people. Peace, multiparty elections and market reforms brought fast growth, until renewed Renamo clashes, the hidden debt scandal and the northern insurgency."
+    }
+   ]
+  }
+ },
+ {
+  "id": "480",
+  "name": "Mauritius",
+  "official": "Republic of Mauritius",
+  "status": "sovereign",
+  "capital": {
+   "name": "Port Louis",
+   "lon": 57.5,
+   "lat": -20.16
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Mauritian Creole",
+   "French",
+   "English",
+   "Bhojpuri"
+  ],
+  "religions": "Hinduism ~48%, Christianity ~32% (mostly Catholic), Islam ~17%, Buddhism and others ~1%",
+  "currency": "Mauritian rupee (MUR)",
+  "line": "An Indian Ocean island democracy that turned a sugar colony into one of Africa's richest and most stable countries through textiles, tourism and offshore finance.",
+  "industries": [
+   "Tourism",
+   "Offshore financial services",
+   "Textiles and apparel",
+   "Sugar cane and refined sugar",
+   "Seafood processing",
+   "ICT and business process outsourcing"
+  ],
+  "exports": [
+   "Canned and processed fish",
+   "Apparel",
+   "Sugar",
+   "Financial services",
+   "Tourism services"
+  ],
+  "notes": [
+   "The dodo, a flightless pigeon found only on Mauritius, was extinct within about a century of Dutch settlement, by the late 1600s; it appears on the national coat of arms.",
+   "Mauritius is the only African country with a Hindu majority, descended largely from indentured labourers who arrived after slavery was abolished in 1835; the Aapravasi Ghat in Port Louis, where they landed, is a World Heritage site.",
+   "In 2025 Britain signed a treaty to hand sovereignty over the Chagos Archipelago to Mauritius while leasing back the island of Diego Garcia, home to a US military base, for 99 years.",
+   "The island had no indigenous people; it was uninhabited until the Dutch settled briefly in 1638."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Mauritius is a textbook case of diversification. A sugar monoculture at independence gave way from the 1970s to export-processing zones making knitwear and garments, then to luxury beach tourism and, from the 1990s, an offshore financial centre that channels investment into India and Africa through tax treaties. Port Louis also processes and re-exports tuna caught in the western Indian Ocean. The economy now leans on services, including ICT and outsourcing. Vulnerabilities include dependence on tourism, scrutiny of its offshore sector, an ageing population and climate risks such as cyclones and coral bleaching; the 2020 Wakashio oil spill off Mahébourg showed the fragility of its lagoons."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is mostly descended from Indian indentured labourers, with Creoles of African and Malagasy descent, Franco-Mauritians, and Sino-Mauritians. Kreol, a French-based creole, is spoken by almost everyone at home, French dominates the media, and English is the language of government and law, so most people are at least trilingual. Bhojpuri survives in Hindu villages. Temples, mosques, churches and pagodas sit close together, and Hindu, Muslim, Christian and Chinese festivals are public holidays. Fertility has fallen below replacement and the population is ageing. Most people live on the central plateau towns around Curepipe and Quatre Bornes and in Port Louis."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Mauritius is a Westminster-style parliamentary republic and one of Africa's most consistent democracies, with regular alternation in power; the 2024 election saw the opposition alliance win every directly elected seat. Politics has long been shaped by a small number of family-led parties and communal balancing through a best loser system for minority representation. The country belongs to the African Union, SADC and the Commonwealth, has close ties with India, which has built an airstrip and jetty on the outer island of Agaléga, and claims French-held Tromelin."
+    },
+    {
+     "title": "How it got here",
+     "text": "Arab and Portuguese sailors knew the island, but the Dutch made the first settlement in 1638 and abandoned it in 1710. France developed Isle de France as a sugar colony worked by enslaved Africans and Malagasy and a base for raiding British shipping. Britain captured it in 1810 and kept French law and language in place. After abolition, around half a million Indian indentured workers arrived, reshaping the population. Independence came in 1968, after Britain detached the Chagos Islands and expelled their inhabitants; a republic followed in 1992. Export zones and tourism lifted the island out of the poverty predicted for it in the 1960s."
+    }
+   ]
+  }
+ },
+ {
+  "id": "454",
+  "name": "Malawi",
+  "official": "Republic of Malawi",
+  "status": "sovereign",
+  "capital": {
+   "name": "Lilongwe",
+   "lon": 33.79,
+   "lat": -13.97
+  },
+  "government": "Presidential republic, multiparty system",
+  "languages": [
+   "Chichewa",
+   "English",
+   "Chitumbuka",
+   "Chiyao",
+   "Chilomwe"
+  ],
+  "religions": "Christianity ~77% (Protestant, Catholic), Islam ~14%, traditional beliefs",
+  "currency": "Malawian kwacha (MWK)",
+  "line": "A narrow, densely populated farming country along Lake Malawi, among the world's poorest, where tobacco earns most export income and elections genuinely change governments.",
+  "industries": [
+   "Burley tobacco farming",
+   "Tea estates",
+   "Sugar cane and sugar milling",
+   "Maize subsistence farming",
+   "Lake fishing",
+   "Macadamia and groundnut growing"
+  ],
+  "exports": [
+   "Tobacco",
+   "Tea",
+   "Sugar",
+   "Dried legumes",
+   "Macadamia nuts"
+  ],
+  "notes": [
+   "Lake Malawi contains more fish species than any other lake on Earth, hundreds of them colourful cichlids found nowhere else, many popular in aquariums.",
+   "In 2020 Malawi's Constitutional Court annulled the previous year's presidential election over irregularities, and the rerun brought the opposition to power, a first in Africa.",
+   "The country is sometimes called the Warm Heart of Africa, and it has never had a war since independence.",
+   "Malawi and Tanzania dispute the boundary on the lake: colonial treaties put the border on the Tanzanian shoreline, giving Malawi almost the whole northern lake."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Malawi depends overwhelmingly on rain-fed agriculture. Most households farm small plots of maize, the staple eaten as nsima, and many also grow burley tobacco, sold at auction floors in Lilongwe and Limbe and still the main export despite falling global demand. Tea estates around Thyolo and Mulanje and sugar plantations along the Shire River add export earnings. Manufacturing is small, and there are no major mineral exports yet, though rare earths and heavy mineral sands are being explored. Chronic foreign exchange shortages, high inflation, debt distress and frequent droughts and cyclones keep growth fragile, and many families rely on input subsidies and food aid in lean years."
+    },
+    {
+     "title": "People and society",
+     "text": "Malawi is densely populated, especially in the south, with a young and fast-growing population and a high birth rate. The largest groups are the Chewa in the centre, the Lomwe and Yao in the south and the Tumbuka in the north. Chichewa is the national lingua franca. Islam came with Swahili-Arab traders and is strongest among the Yao around the southern lake. Most people live in villages, but Lilongwe and Blantyre are expanding. The Chewa Gule Wamkulu masked dances are recognised by UNESCO. Land scarcity, deforestation for charcoal and the impact of HIV have weighed on rural life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Malawi is a presidential republic with a National Assembly and has seen power change hands through elections several times since multiparty politics returned in 1994, including in 2020 and 2025. Courts have shown notable independence. Regional loyalties shape voting, with parties drawing support from the north, centre or south. Malawi relies heavily on Western donors, belongs to SADC and COMESA, and troops have served in peacekeeping missions, including in eastern DR Congo."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Maravi state flourished in the region from the 1500s, and the 19th century brought Ngoni invaders from the south and Swahili-Arab slave traders. David Livingstone's journeys inspired Scottish missions, and Britain declared the Nyasaland protectorate in 1891. Nyasaland was forced into the Federation of Rhodesia and Nyasaland in 1953, provoking nationalist resistance. Independence came in 1964 under Hastings Kamuzu Banda, who declared himself president for life and ran a repressive one-party state with dress codes and censorship. Pressure from churches and donors led to a 1993 referendum and multiparty elections in 1994."
+    }
+   ]
+  }
+ },
+ {
+  "id": "450",
+  "name": "Madagascar",
+  "official": "Republic of Madagascar",
+  "status": "sovereign",
+  "capital": {
+   "name": "Antananarivo",
+   "lon": 47.52,
+   "lat": -18.91
+  },
+  "government": "Military-led transitional government following an October 2025 takeover",
+  "languages": [
+   "Malagasy",
+   "French"
+  ],
+  "religions": "Christianity ~85% (Protestant and Catholic, often combined with ancestor veneration), traditional beliefs, Islam ~3%",
+  "currency": "Malagasy ariary (MGA)",
+  "line": "The world's fourth-largest island, with wildlife found nowhere else and most of the world's vanilla, but one of the poorest countries and politically unstable.",
+  "industries": [
+   "Vanilla growing",
+   "Nickel and cobalt mining",
+   "Ilmenite and graphite mining",
+   "Textiles and apparel",
+   "Clove and spice growing",
+   "Nature tourism"
+  ],
+  "exports": [
+   "Vanilla",
+   "Nickel",
+   "Cloves",
+   "Apparel",
+   "Cobalt"
+  ],
+  "notes": [
+   "The Malagasy language is Austronesian, most closely related to Ma'anyan spoken in southern Borneo, reflecting settlement by seafarers from Southeast Asia over a thousand years ago.",
+   "Madagascar produces most of the world's natural vanilla, almost all of it hand-pollinated in the northeastern Sava region around Sambava and Antalaha.",
+   "Lemurs live wild only on Madagascar, and the great majority of its reptiles, amphibians and plants are endemic.",
+   "In the famadihana ceremony of the highlands, families exhume the remains of ancestors, rewrap them in fresh silk shrouds and dance with them before reburial."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Most Malagasy are subsistence farmers growing rice, which is eaten at almost every meal, on terraces in the highlands and paddies elsewhere. Exports rely on vanilla, cloves and lychees, plus minerals: the Ambatovy nickel and cobalt project near Moramanga and Rio Tinto's ilmenite mine near Tolagnaro. Export-processing zones around Antananarivo make garments for Europe and the United States. Tourism draws visitors to the rainforests and the baobabs of the west. Vanilla prices swing wildly, deforestation and soil erosion are severe, and drought in the far south has caused recurrent famine. Power and water shortages are chronic; outages helped spark the 2025 protests."
+    },
+    {
+     "title": "People and society",
+     "text": "The Malagasy share a common language but are divided into some 18 ethnic groups, notably the Merina of the central highlands around Antananarivo and coastal peoples such as the Betsimisaraka and Sakalava, a distinction rooted in history that still affects politics. Ancestors, called razana, are central to belief, and local taboos known as fady govern daily behaviour. The population is young and mostly rural, and Antananarivo is a crowded hill city of churches and rice paddies. Poverty is among the deepest in the world, and malnutrition affects many children. Small Comorian, Indian and Chinese communities are prominent in trade."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Madagascar has a history of disputed elections and unconstitutional changes of power. In September and October 2025 youth-led protests over water and power cuts grew into a national movement; after an elite army unit sided with the protesters, the president fled, parliament impeached him and the army took power, promising a transition and elections within two years. The African Union suspended Madagascar. The situation remains fluid. Madagascar belongs to SADC and La Francophonie, and disputes several small Indian Ocean islands with France."
+    },
+    {
+     "title": "How it got here",
+     "text": "The island was settled by Austronesian seafarers, later joined by Bantu-speaking Africans, and Arab traders established coastal outposts. In the 1800s the Merina kingdom unified most of the island and modernised with British missionary help. France conquered it in 1895-96, exiled the queen and crushed a major uprising in 1947 with heavy loss of life. Independence came in 1960. A socialist regime in the 1970s and 80s left the economy weakened, and since the 1990s politics has seen repeated crises, including the disputed 2001 election, the 2009 coup and the 2025 military takeover."
+    }
+   ]
+  }
+ },
+ {
+  "id": "426",
+  "name": "Lesotho",
+  "official": "Kingdom of Lesotho",
+  "status": "sovereign",
+  "capital": {
+   "name": "Maseru",
+   "lon": 27.48,
+   "lat": -29.31
+  },
+  "government": "Parliamentary constitutional monarchy",
+  "languages": [
+   "Sesotho",
+   "English"
+  ],
+  "religions": "Christianity ~90% (Catholic ~45%, Protestant), traditional beliefs",
+  "currency": "Lesotho loti (LSL), pegged 1:1 to the South African rand, which also circulates",
+  "line": "A mountain kingdom entirely surrounded by South Africa, exporting water, diamonds and clothing, and heavily dependent on its giant neighbour.",
+  "industries": [
+   "Textile and garment manufacturing",
+   "Diamond mining",
+   "Water exports and hydropower",
+   "Wool and mohair production",
+   "Remittances from South Africa"
+  ],
+  "exports": [
+   "Diamonds",
+   "Apparel",
+   "Water",
+   "Wool and mohair"
+  ],
+  "notes": [
+   "Lesotho is one of only three countries entirely surrounded by another country, and the only one whose entire territory lies above 1,000 metres; its lowest point is higher than that of any other country.",
+   "The Letšeng mine, among the highest diamond mines in the world, produces stones with the highest average value per carat of any major mine.",
+   "Under the Lesotho Highlands Water Project, dams such as Katse and Mohale send water through tunnels to Johannesburg and the rest of Gauteng.",
+   "The Basotho blanket, worn as a cloak by men and women in all seasons, and the conical mokorotlo straw hat, which appears on the flag, are national symbols."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Lesotho's economy is tied to South Africa through the customs union, the rand-linked loti and the labour market. For decades men worked in South African gold mines, and remittances still matter, though mine jobs have shrunk. Garment factories around Maseru, many Taiwanese- or Chinese-owned, employ tens of thousands, mostly women, producing denim and knitwear for US brands under duty-free access, which is now uncertain. Diamonds from highland mines such as Letšeng and Liqhobong are the largest export. Water sold to South Africa and royalties from the Highlands Water Project bring steady revenue. Most rural households herd sheep, goats and cattle and grow maize, but soil erosion is severe."
+    },
+    {
+     "title": "People and society",
+     "text": "Lesotho is ethnically homogeneous: almost everyone is Basotho and speaks Sesotho. Most people live in the western lowlands around Maseru, Teyateyaneng and Mafeteng, while the highlands are home to scattered villages reached by gravel roads and pony tracks. Women outnumber men in many villages because of migrant labour, and female literacy has long been higher than male, since boys often herded livestock instead of attending school. Lesotho has one of the world's highest HIV prevalence rates and high levels of migration to South Africa. Initiation schools and chiefs remain important in rural life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Lesotho is a constitutional monarchy in which the king has ceremonial powers and governments are formed in a National Assembly elected by mixed proportional representation. Politics has been unstable, with frequent coalition collapses, army mutinies and attempted coups, prompting repeated SADC mediation and a 1998 South African-led military intervention. Reforms to depoliticise the security forces have been slow. The country depends on South Africa for access to the sea, trade and jobs, and belongs to SADC and the Southern African Customs Union."
+    },
+    {
+     "title": "How it got here",
+     "text": "In the 1820s Moshoeshoe I gathered refugees from the wars of the Mfecane on the flat-topped mountain of Thaba Bosiu and forged the Basotho nation. Wars with Boer settlers cost the Basotho much of their fertile land west of the Caledon River, and in 1868 Moshoeshoe sought British protection to avoid absorption into the Orange Free State. As Basutoland, the territory was never incorporated into South Africa, becoming independent as Lesotho in 1966. A prime minister annulled elections in 1970 and ruled until a 1986 military coup; civilian rule returned in 1993, followed by repeated political crises."
+    }
+   ]
+  }
+ },
+ {
+  "id": "404",
+  "name": "Kenya",
+  "official": "Republic of Kenya",
+  "status": "sovereign",
+  "capital": {
+   "name": "Nairobi",
+   "lon": 36.82,
+   "lat": -1.29
+  },
+  "government": "Presidential republic with devolved county governments",
+  "languages": [
+   "Swahili",
+   "English",
+   "Kikuyu",
+   "Luhya",
+   "Luo"
+  ],
+  "religions": "Christianity ~85% (Protestant and Pentecostal ~60%, Catholic ~20%), Islam ~11%, traditional beliefs",
+  "currency": "Kenyan shilling (KES)",
+  "line": "East Africa's economic and diplomatic hub, a pioneer of mobile money with a competitive democracy, burdened by heavy debt and youth unemployment.",
+  "industries": [
+   "Tea and horticulture",
+   "Mobile money and fintech",
+   "Safari and coastal tourism",
+   "Port and transit logistics",
+   "Geothermal power",
+   "Cut-flower farming"
+  ],
+  "exports": [
+   "Tea",
+   "Cut flowers",
+   "Coffee",
+   "Apparel",
+   "Fruit and vegetables (avocados, beans)"
+  ],
+  "notes": [
+   "M-Pesa, launched by Safaricom in 2007, let people send money by text message and is now used by most Kenyan adults, making Kenya a global pioneer of mobile money.",
+   "Geothermal plants in the Rift Valley at Olkaria near Lake Naivasha supply a large share of Kenya's electricity, among the highest geothermal shares in the world.",
+   "Kenya is one of the world's largest tea exporters, and its flower farms around Lake Naivasha supply a large share of the roses sold in Europe.",
+   "Most of the world's top marathon runners come from the Kalenjin highlands around Iten and Eldoret, at about 2,400 metres altitude."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Kenya has East Africa's largest and most diversified economy. Agriculture remains a major employer, with tea from Kericho and the slopes of Mount Kenya, coffee, flowers and avocados exported to Europe and the Middle East. Nairobi is a regional base for banks, tech start-ups, UN agencies and multinationals, and Mombasa is the main port for Uganda, Rwanda, South Sudan and eastern Congo. Tourism to the Maasai Mara and the coast brings in foreign exchange. Large Chinese-financed infrastructure, such as the Mombasa-Nairobi railway, swelled public debt, and high debt-service costs have driven unpopular tax increases. Most jobs are in the informal jua kali sector."
+    },
+    {
+     "title": "People and society",
+     "text": "Kenya has more than 40 ethnic groups, the largest being the Kikuyu, Luhya, Kalenjin, Luo and Kamba, and ethnicity strongly shapes politics. Swahili and English are spoken widely, and young Nairobians mix them into Sheng slang. Nairobi has both a prosperous middle class and huge informal settlements such as Kibera and Mathare. The population is young, well connected by mobile phones and increasingly urban. Kenya hosts large refugee populations at Dadaab and Kakuma. The arid north is home to pastoralists such as the Turkana, Samburu and Somali, while the Swahili coast around Lamu and Mombasa has a distinct Muslim culture."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The 2010 constitution created a strong presidency checked by an independent judiciary, a bicameral parliament and 47 elected county governments. In 2017 the Supreme Court annulled a presidential election, a first in Africa. Elections are fiercely contested and often followed by disputes; in 2024 youth-led protests against a finance bill stormed parliament and forced the government to withdraw it. Kenya is a key Western security partner, fighting al-Shabaab in Somalia and leading a multinational security mission in Haiti, and hosts UN offices in Nairobi, including UNEP's headquarters."
+    },
+    {
+     "title": "How it got here",
+     "text": "Fossils from Lake Turkana record early human evolution, and Swahili city-states such as Mombasa, Malindi and Lamu traded across the Indian Ocean for centuries. Britain built the Uganda Railway from Mombasa in the 1890s and opened the highlands to white settlers, displacing the Kikuyu and others. The Mau Mau uprising of the 1950s was suppressed brutally, but hastened independence in 1963. Kenya became a one-party state, with multiparty elections restored in 1991. The disputed 2007 election triggered ethnic violence that killed over a thousand people, leading to a power-sharing deal and the 2010 constitution."
+    }
+   ]
+  }
+ },
+ {
+  "id": "231",
+  "name": "Ethiopia",
+  "official": "Federal Democratic Republic of Ethiopia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Addis Ababa",
+   "lon": 38.75,
+   "lat": 9.03
+  },
+  "government": "Federal parliamentary republic, dominant-party system",
+  "languages": [
+   "Oromo",
+   "Amharic",
+   "Somali",
+   "Tigrinya",
+   "Afar"
+  ],
+  "religions": "Ethiopian Orthodox Christianity ~43%, Islam ~34%, Protestant (P'ent'ay) ~19%, traditional beliefs ~3%",
+  "currency": "Ethiopian birr (ETB)",
+  "line": "Africa's second most populous country, an ancient highland empire never colonised, now a landlocked federation building fast but strained by ethnic conflict.",
+  "industries": [
+   "Coffee growing",
+   "Aviation (Ethiopian Airlines)",
+   "Hydropower",
+   "Cut flowers and horticulture",
+   "Textiles and apparel in industrial parks",
+   "Livestock and leather"
+  ],
+  "exports": [
+   "Coffee",
+   "Gold",
+   "Oilseeds (sesame)",
+   "Cut flowers",
+   "Air transport services"
+  ],
+  "notes": [
+   "Ethiopia uses its own calendar, with 13 months and running about seven to eight years behind the Gregorian one, and many people tell time in a 12-hour cycle starting at dawn rather than midnight.",
+   "Coffee is believed to have originated in the forests of southwestern Ethiopia, and the coffee ceremony, with beans roasted and brewed in a clay jebena, is an everyday social ritual.",
+   "The Grand Ethiopian Renaissance Dam on the Blue Nile, inaugurated in 2025, is Africa's largest hydropower plant, and Egypt sees it as a threat to its water supply.",
+   "Addis Ababa hosts the headquarters of the African Union and the UN Economic Commission for Africa, making it a diplomatic capital of the continent."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Ethiopia was one of the world's fastest-growing economies in the 2000s and 2010s, driven by state investment in roads, railways, dams and industrial parks such as Hawassa. Agriculture still employs most people, growing teff, maize, wheat and coffee, and Ethiopia has Africa's largest livestock herd. Ethiopian Airlines, state-owned and highly successful, has made Addis Ababa Bole a major African hub. The GERD and other dams make the country a regional power exporter. The economy has been hit by the Tigray war, debt default in 2023 and chronic foreign exchange shortages; in 2024 the birr was floated as part of an IMF programme, and some state monopolies such as telecoms have been opened."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethiopia has more than 80 ethnic groups. The Oromo are the largest, followed by the Amhara, Somali, Tigrayans and Sidama. Amharic, written in the Ge'ez script, has long been the language of government, though federal working languages were expanded in 2020. The Orthodox church, with its rock-hewn churches at Lalibela, dominates the highlands, Islam is strong in the east and south, and Protestant churches have grown fast. Most people still live in rural highland villages, but Addis Ababa is growing quickly. The population is young, and drought and conflict have displaced millions. Distance runners from the highlands are national heroes."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Ethiopia's 1995 constitution created an ethnic federation of regional states, each with the right to self-determination. The Prosperity Party, formed in 2019 from the old ruling coalition, dominates politics. The 2020-22 war in Tigray killed hundreds of thousands before the Pretoria peace agreement, but insurgencies continue in Amhara, where Fano militias fight the army, and in Oromia. Ethiopia's push for access to the sea, including a 2024 port deal with Somaliland, and the GERD dispute with Egypt and Sudan create regional tensions. It joined BRICS in 2024."
+    },
+    {
+     "title": "How it got here",
+     "text": "The kingdom of Aksum, which adopted Christianity in the 4th century, traded across the Red Sea, and later Solomonic emperors ruled the highlands for centuries. Under Menelik II, Ethiopia expanded south and defeated Italy at Adwa in 1896, staying independent through the colonial scramble except for Italy's occupation from 1936 to 1941. Haile Selassie's empire was overthrown in 1974 by the Marxist Derg, whose rule brought civil war and the 1984-85 famine. Rebel coalitions led by Tigrayans took power in 1991, Eritrea seceded in 1993, leaving Ethiopia landlocked, and the 2018 reforms led to the restructuring of the ruling coalition and the Tigray war."
+    }
+   ]
+  }
+ },
+ {
+  "id": "232",
+  "name": "Eritrea",
+  "official": "State of Eritrea",
+  "status": "sovereign",
+  "capital": {
+   "name": "Asmara",
+   "lon": 38.93,
+   "lat": 15.33
+  },
+  "government": "One-party presidential state; no national elections held since independence",
+  "languages": [
+   "Tigrinya",
+   "Arabic",
+   "English",
+   "Tigre"
+  ],
+  "religions": "Christianity ~50% (mainly Eritrean Orthodox, also Catholic and Lutheran), Islam ~50% (Sunni)",
+  "currency": "Eritrean nakfa (ERN)",
+  "line": "A Red Sea state that won independence from Ethiopia in 1993 after a 30-year war and has since become one of the world's most closed, tightly controlled countries.",
+  "industries": [
+   "Copper, zinc and gold mining",
+   "Subsistence farming and herding",
+   "Fishing",
+   "Potash development",
+   "Remittances and diaspora tax"
+  ],
+  "exports": [
+   "Zinc ores",
+   "Copper ores",
+   "Gold",
+   "Fish"
+  ],
+  "notes": [
+   "Asmara's Italian colonial modernist architecture, including the wing-shaped Fiat Tagliero service station of 1938, was declared a UNESCO World Heritage site in 2017.",
+   "National service is compulsory and often extends indefinitely, which is the main reason Eritreans make up one of the largest groups of refugees reaching Europe.",
+   "Eritreans abroad are asked to pay a 2 percent tax on their income to the government, a levy condemned by the UN Security Council.",
+   "The 1997 constitution was ratified but never implemented, and only four religious groups are officially permitted."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Eritrea's economy is small, state-dominated and largely closed. Most people practise subsistence farming of sorghum, teff and barley or herd livestock, and harvests depend on erratic rains. Mining is the main source of export earnings: the Bisha mine in the western lowlands, jointly owned by the state and a Chinese company, produces copper and zinc concentrates, and the Asmara project and Colluli potash deposit in the Danakil depression are in development. Remittances and the diaspora tax are crucial for foreign currency. The ruling party controls most businesses, private enterprise is restricted, and the long-term conscription of young people into national service withdraws much of the workforce from the private economy."
+    },
+    {
+     "title": "People and society",
+     "text": "Eritrea recognises nine ethnic groups. The Tigrinya, mostly Orthodox Christians in the highlands around Asmara, and the Tigre, mostly Muslims in the lowlands, together form the large majority; smaller groups include the Afar, Saho, Bilen, Kunama, Nara, Beja and Rashaida. Asmara, at about 2,300 metres, retains a café culture of espresso and Italian pastries from the colonial era. There is no independent press, and Eritrea ranks at or near the bottom of world press freedom indexes. Hundreds of thousands of young Eritreans have fled conscription, many crossing Sudan, Libya and the Mediterranean."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The People's Front for Democracy and Justice, the only legal party, controls the state under a president who has ruled since independence. There is no functioning legislature, no national elections and no independent judiciary, and thousands of political prisoners are held without trial. Eritrea and Ethiopia made peace in 2018, and Eritrean troops fought alongside Ethiopian forces in the 2020-22 Tigray war, but relations have since soured again over Ethiopia's ambitions for Red Sea access. Eritrea has close ties with Egypt and Gulf states and is largely isolated from the West."
+    },
+    {
+     "title": "How it got here",
+     "text": "Eritrea's highlands were part of the ancient kingdom of Aksum, and the Red Sea coast passed between Ottoman, Egyptian and Ethiopian control. Italy created the colony of Eritrea in 1890, building Asmara, a railway and a road network. Britain administered it after 1941, and in 1952 the UN federated it with Ethiopia, which annexed it outright in 1962. An armed struggle that began in 1961 ended with the Eritrean People's Liberation Front taking Asmara in 1991, and a referendum brought independence in 1993. A border war with Ethiopia from 1998 to 2000 killed tens of thousands, and the government used the resulting stalemate to justify indefinite mobilisation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "262",
+  "name": "Djibouti",
+  "official": "Republic of Djibouti",
+  "status": "sovereign",
+  "capital": {
+   "name": "Djibouti",
+   "lon": 43.15,
+   "lat": 11.59
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "French",
+   "Arabic",
+   "Somali",
+   "Afar"
+  ],
+  "religions": "Islam ~94% (Sunni), Christianity ~6%",
+  "currency": "Djiboutian franc (DJF), pegged to the US dollar",
+  "line": "A small, arid state at the mouth of the Red Sea that lives off its ports, Ethiopia's trade and renting land to foreign militaries.",
+  "industries": [
+   "Port operations and logistics",
+   "Foreign military base leases",
+   "Railway transit to Ethiopia",
+   "Telecommunications and submarine cables",
+   "Salt production"
+  ],
+  "exports": [
+   "Port and transit services",
+   "Re-exported goods",
+   "Live animals (re-export)",
+   "Salt"
+  ],
+  "notes": [
+   "Djibouti hosts military bases of the United States (Camp Lemonnier, its only permanent base in Africa), France, Japan (its first overseas base since 1945), Italy and China (its first overseas military base, opened in 2017).",
+   "Lake Assal, about 155 metres below sea level, is the lowest point in Africa and one of the saltiest bodies of water on Earth.",
+   "The great majority of landlocked Ethiopia's foreign trade passes through Djibouti's ports, linked to Addis Ababa by an electric railway built by Chinese firms and opened in 2018.",
+   "Its currency has been pegged to the US dollar at the same rate since 1949."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Djibouti has almost no farmland or fresh water, so its economy rests on its position beside the Bab el-Mandeb strait, one of the world's busiest shipping lanes. The Doraleh container and multipurpose ports, the Addis Ababa-Djibouti railway and free trade zones handle cargo for Ethiopia and the wider region. Rent from foreign military bases provides a major and steady source of state revenue. Several submarine internet cables land here, making it a regional data hub. China financed much of the recent infrastructure, raising concerns about debt. Unemployment remains high outside the port economy, and food and water are mostly imported, with water also piped from Ethiopia."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is split mainly between the Somali-speaking Issa, concentrated in the south and in the capital, and the Afar, who live in the north and west. Small Arab, Ethiopian, French and other communities live mainly in the capital. Most people live in Djibouti City, and the rest of the country is largely desert and volcanic plateau where pastoralists herd goats and camels. Chewing khat, imported daily from Ethiopia, is a widespread afternoon habit. French is the language of administration and schooling, while Somali and Afar dominate daily life. Djibouti is also a transit route for Ethiopian migrants heading to Yemen and Saudi Arabia."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Djibouti is a presidential republic in which the ruling party and its coalition dominate parliament, and the same family has held the presidency since independence. The opposition is weak and elections are generally uncompetitive. A 2010 amendment lifted term limits, and in 2025 parliament removed the presidential age limit. Djibouti hosts the regional bloc IGAD and balances relations among the United States, France, China, the Gulf states and Ethiopia. It had a brief border war with Eritrea in 2008."
+    },
+    {
+     "title": "How it got here",
+     "text": "France acquired the area in the 1860s-80s and built the port of Djibouti as the terminus of a railway to Addis Ababa, completed in 1917, which made the colony Ethiopia's gateway to the sea. Known as French Somaliland and later the French Territory of the Afars and the Issas, it voted to stay French in 1958 and 1967 amid tensions between the two groups. Independence came in 1977. An Afar rebellion from 1991 to 1994 led to a power-sharing deal. The Eritrean-Ethiopian war of 1998, which closed Ethiopia's access to Assab, made Djibouti indispensable, and piracy off Somalia drew foreign navies to its bases."
+    }
+   ]
+  }
+ },
+ {
+  "id": "174",
+  "name": "Comoros",
+  "official": "Union of the Comoros",
+  "status": "sovereign",
+  "capital": {
+   "name": "Moroni",
+   "lon": 43.26,
+   "lat": -11.7
+  },
+  "government": "Federal presidential republic",
+  "languages": [
+   "Comorian (Shikomori)",
+   "French",
+   "Arabic"
+  ],
+  "religions": "Islam ~98% (Sunni), small Christian minority",
+  "currency": "Comorian franc (KMF), pegged to the euro",
+  "line": "A volcanic Muslim island nation between Mozambique and Madagascar, one of the world's main sources of ylang-ylang, with a history of more than 20 coups and coup attempts.",
+  "industries": [
+   "Ylang-ylang essential oil",
+   "Vanilla and clove growing",
+   "Remittances from France",
+   "Fishing",
+   "Subsistence farming"
+  ],
+  "exports": [
+   "Cloves",
+   "Ylang-ylang essence",
+   "Vanilla"
+  ],
+  "notes": [
+   "Comoros is one of the world's leading producers of ylang-ylang oil, a key ingredient in perfumes such as Chanel No. 5, distilled from flowers mostly on Anjouan.",
+   "Comoros claims Mayotte, the fourth island of the archipelago, which voted to remain French in the 1970s and became an overseas department of France in 2011.",
+   "Since independence in 1975 the country has seen more than 20 coups and attempted coups, several led by the French mercenary Bob Denard.",
+   "A coelacanth, the fish once thought extinct for 66 million years, was caught here in 1952, and the islands' deep waters remain the main known home of the species."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Comoros is small, poor and dependent on a few cash crops and remittances. Ylang-ylang, vanilla and cloves make up most goods exports, though prices are volatile and output is limited. Most families farm cassava, bananas and coconuts and fish from small boats. Remittances from the large Comorian diaspora in France, especially Marseille, are equivalent to a substantial share of national income and pay for much of the islands' consumption and housing. Electricity, water and transport between the islands are unreliable, and most food, including rice, is imported. Comoros joined the World Trade Organization in 2024."
+    },
+    {
+     "title": "People and society",
+     "text": "Comorians are of mixed Bantu African, Arab, Malagasy and Persian ancestry and speak dialects of Comorian, a language closely related to Swahili. Almost all are Sunni Muslims, and Islam shapes daily life and law. On Grande Comore, the grand mariage, an expensive traditional wedding that confers social status, can consume years of a family's savings. Many young people leave for France or try to reach French-ruled Mayotte by small boat, a dangerous crossing on which many have drowned. Most people live in villages along the coasts of the three islands, Grande Comore (Ngazidja), Anjouan (Nzwani) and Mohéli (Mwali)."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Union is a federation in which each island has its own governor. A 2001 constitution rotated the presidency among the islands to defuse separatism, but a 2018 referendum extended presidential terms and weakened the rotation, and the opposition boycotts or disputes elections. Comoros is a member of the African Union, the Arab League, the Organisation of Islamic Cooperation and La Francophonie, and depends heavily on France and the Gulf states for aid. The Mayotte dispute and migration across the channel are persistent sources of friction with France."
+    },
+    {
+     "title": "How it got here",
+     "text": "Bantu-speaking settlers, Arab and Shirazi traders and Malagasy influences shaped the islands, which were divided among rival sultanates. France took Mayotte in 1841 and the other three islands by 1886, administering them from Madagascar. In 1974 three islands voted for independence while Mayotte voted to stay French; Comoros declared independence in 1975. Decades of coups followed, and in 1997 Anjouan and Mohéli tried to secede. The 2001 federal constitution reunited the country, and in 2008 an African Union-backed force ended Anjouan's renewed defiance."
+    }
+   ]
+  }
+ },
+ {
+  "id": "108",
+  "name": "Burundi",
+  "official": "Republic of Burundi",
+  "status": "sovereign",
+  "capital": {
+   "name": "Gitega",
+   "lon": 29.92,
+   "lat": -3.43
+  },
+  "government": "Presidential republic, dominant-party system",
+  "languages": [
+   "Kirundi",
+   "French",
+   "English",
+   "Swahili"
+  ],
+  "religions": "Christianity ~93% (Catholic ~58%, Protestant ~35%), Islam ~3%, traditional beliefs",
+  "currency": "Burundian franc (BIF)",
+  "line": "A small, densely populated highland country beside Lake Tanganyika, among the world's poorest, still shaped by a Hutu-Tutsi civil war that ended in 2005.",
+  "industries": [
+   "Subsistence farming",
+   "Coffee growing",
+   "Tea growing",
+   "Artisanal gold mining",
+   "Brewing",
+   "Fishing on Lake Tanganyika"
+  ],
+  "exports": [
+   "Gold",
+   "Coffee",
+   "Tea",
+   "Tin, tungsten and tantalum ores"
+  ],
+  "notes": [
+   "The Royal Drum of Burundi ritual, with drummers carrying large drums on their heads and leaping as they play, is on UNESCO's intangible heritage list.",
+   "Burundi moved its political capital from Bujumbura to Gitega, the old royal seat in the centre of the country, in 2019, although Bujumbura remains the largest city and economic hub.",
+   "Lake Tanganyika, along Burundi's western border, is the second-deepest and second-oldest lake in the world.",
+   "The 2000 Arusha peace accords wrote ethnic quotas into the constitution: government and parliament are split roughly 60 percent Hutu and 40 percent Tutsi, and the army is split equally."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Almost all Burundians farm, growing bananas, cassava, beans and sweet potatoes on small, steep hillside plots that shrink with each generation. Coffee, mostly high-quality arabica, and tea are the main agricultural exports, while gold from artisanal mines has become the largest single export. Burundi has deposits of nickel, rare earths and other minerals, but development has been limited. The economy suffers from chronic foreign exchange shortages, fuel scarcities, high inflation and dependence on donor aid, which fell sharply after the 2015 political crisis. Poor roads and its landlocked position mean most trade goes by road or across Lake Tanganyika to Tanzania's ports."
+    },
+    {
+     "title": "People and society",
+     "text": "Burundi has one of the highest population densities in Africa and one of the highest fertility rates. The population is mostly Hutu, with a significant Tutsi minority and a small Twa minority. All share the Kirundi language and much of the same culture, which makes ethnic conflict here a political rather than a linguistic divide. Almost everyone lives on scattered rural hillsides rather than in villages, and urbanisation is among the lowest in the world. Malnutrition and stunting among children are very common. Hundreds of thousands of Burundians fled to Tanzania and Rwanda after 2015, and many have since returned."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The CNDD-FDD, a former Hutu rebel movement, has dominated politics since 2005. A disputed third presidential term in 2015 led to protests, a failed coup attempt, killings of opponents, and withdrawal from the International Criminal Court in 2017. Opposition and media remain tightly restricted. Burundi's troops have served in Somalia and have been deployed in eastern DR Congo, fighting the Rwanda-backed M23. Relations with Rwanda are hostile and the border has been closed at times. Burundi belongs to the East African Community."
+    },
+    {
+     "title": "How it got here",
+     "text": "A kingdom ruled by a Tutsi-linked royal line, the Ganwa, controlled the region for centuries before German colonisation in the 1890s and Belgian rule after the First World War. Unlike Rwanda, Burundi became independent in 1962 as a monarchy, but the monarchy fell in 1966, and Tutsi-dominated military regimes ruled. Massacres of Hutu in 1972 killed tens of thousands. In 1993 the first elected Hutu president was assassinated after a few months, triggering a civil war that killed about 300,000 people. The Arusha accords of 2000 and later ceasefires ended the war, and power-sharing elections were held in 2005."
+    }
+   ]
+  }
+ },
+ {
+  "id": "072",
+  "name": "Botswana",
+  "official": "Republic of Botswana",
+  "status": "sovereign",
+  "capital": {
+   "name": "Gaborone",
+   "lon": 25.91,
+   "lat": -24.65
+  },
+  "government": "Parliamentary republic with an executive president elected by parliament",
+  "languages": [
+   "Setswana",
+   "English",
+   "Kalanga"
+  ],
+  "religions": "Christianity ~79%, no religion ~15%, traditional beliefs (Badimo) ~4%",
+  "currency": "Botswana pula (BWP)",
+  "line": "A dry, sparsely populated diamond producer that went from one of the world's poorest countries to an upper-middle-income democracy, now hit by a global diamond slump.",
+  "industries": [
+   "Diamond mining",
+   "Diamond sorting, cutting and trading",
+   "Safari tourism",
+   "Cattle ranching and beef",
+   "Copper mining",
+   "Financial services"
+  ],
+  "exports": [
+   "Diamonds",
+   "Copper",
+   "Beef",
+   "Soda ash"
+  ],
+  "notes": [
+   "The Okavango Delta is one of the world's largest inland deltas: the Okavango River flows in from Angola and spreads into the Kalahari, where its water evaporates without ever reaching the sea.",
+   "Botswana has the largest elephant population of any country, a source of both tourism income and conflict with farmers.",
+   "In 2024 the Botswana Democratic Party, which had governed since independence in 1966, lost power in an election and handed over peacefully.",
+   "The national currency's name, pula, means rain in Setswana, reflecting how precious water is in this semi-arid country."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Diamonds discovered soon after independence transformed Botswana. Debswana, a 50-50 joint venture between the government and De Beers, runs mines such as Jwaneng, the world's richest diamond mine by value, and Orapa, and in 2013 De Beers moved its rough diamond sales from London to Gaborone. Prudent management of diamond revenues funded roads, schools and clinics and built foreign reserves. But diamonds dominate exports, and demand has slumped since 2023 as lab-grown stones have taken market share, forcing production cuts and straining public finances. The country is trying to diversify through copper mining in the Kalahari Copperbelt, tourism in the Okavango and Chobe, and beef exports to Europe."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are Tswana, with minorities including the Kalanga, Kgalagadi, Herero, Mbukushu and San. Setswana is spoken almost everywhere. The country is sparsely populated, with people concentrated in the east along the railway line through Gaborone and Francistown, while the Kalahari covers most of the land. Cattle are central to culture and wealth. Botswana was hit very hard by HIV, but became one of the first African countries to provide free antiretroviral treatment nationally, sharply cutting deaths. The San have contested their removal from the Central Kalahari Game Reserve in the courts. Unemployment, particularly among young graduates, is high."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Botswana has held regular, peaceful multiparty elections since independence and is often cited as one of Africa's most stable democracies with low corruption. Parliament elects the president, and an advisory House of Chiefs represents traditional leaders. After almost six decades of single-party rule, a change of government in 2024 was widely seen as a sign of democratic maturity. Botswana hosts the headquarters of SADC in Gaborone, belongs to the Southern African Customs Union and has generally been an outspoken voice on regional governance."
+    },
+    {
+     "title": "How it got here",
+     "text": "Tswana chiefdoms dominated the region in the 19th century. Fearing Boer expansion and annexation by Cecil Rhodes's company, three chiefs travelled to London in 1895 to secure direct British protection, and the Bechuanaland Protectorate was run with little investment from Mafikeng, outside its own borders. Independence came in 1966 under Seretse Khama, whose marriage to a white Englishwoman had caused a scandal. With almost no paved roads at independence, the discovery of diamonds at Orapa in 1967 and Jwaneng in 1972, combined with strong institutions, made Botswana one of the world's fastest-growing economies for decades."
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,796 @@
+[
+ {
+  "id": "860",
+  "name": "Uzbekistan",
+  "official": "Republic of Uzbekistan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tashkent",
+   "lon": 69.28,
+   "lat": 41.31
+  },
+  "government": "Presidential republic, authoritarian",
+  "languages": [
+   "Uzbek",
+   "Russian",
+   "Tajik",
+   "Karakalpak"
+  ],
+  "religions": "Islam ~94% (mostly Sunni), Russian Orthodox ~3%, other ~3%",
+  "currency": "Uzbek som (UZS)",
+  "line": "Central Asia's most populous country, opening up since 2016 after decades of isolation, with an economy built on gold, gas, cotton and remittances.",
+  "industries": [
+   "Gold mining",
+   "Natural gas and gas chemicals",
+   "Cotton growing and textiles",
+   "Copper mining and smelting",
+   "Car assembly",
+   "Fruit and vegetable farming"
+  ],
+  "exports": [
+   "Gold",
+   "Natural gas",
+   "Cotton yarn and textiles",
+   "Copper",
+   "Fruit and vegetables"
+  ],
+  "notes": [
+   "Uzbekistan is one of only two doubly landlocked countries in the world, along with Liechtenstein: every neighbour is itself landlocked.",
+   "Cotton was so central to the Soviet plan that schoolchildren and public employees were sent to the fields each autumn; international boycotts ended after the state phased out forced labour in the harvest around 2021.",
+   "The Muruntau open-pit gold mine in the Kyzylkum Desert is among the largest and deepest gold mines on Earth.",
+   "Chevrolet-badged cars from the plant at Asaka dominate the country's roads, a legacy of a 1990s joint venture with Daewoo."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "For a quarter-century after independence Uzbekistan ran a closed, state-directed economy with a black-market exchange rate and controlled cotton procurement. Since 2017 the currency has been floated, convertibility restored, visas relaxed and many state firms opened to private and foreign capital. Gold from Muruntau and copper from Almalyk are the biggest earners, alongside natural gas from the Bukhara-Khiva region, though rising domestic demand has turned the country from a gas exporter into an occasional importer. Cotton is increasingly spun and woven at home rather than shipped raw. Remittances from workers in Russia remain a pillar, which ties household incomes to the rouble. The weak points are an oversized state sector, water scarcity in irrigated farming and dependence on Russian and Kazakh transit routes to reach the sea."
+    },
+    {
+     "title": "People and society",
+     "text": "Uzbeks form the large majority, with Tajik, Kazakh, Karakalpak, Russian and Tatar minorities. Tajik is widely spoken in the ancient cities of Samarkand and Bukhara. Most people live in the irrigated oases and the densely farmed Fergana Valley, while the west is desert. Tashkent, rebuilt after a 1966 earthquake, is the largest city in Central Asia. The population is young and growing, which pushes many men to seek work in Russia, Kazakhstan and increasingly South Korea and Europe. The autonomous Republic of Karakalpakstan in the north-west lives with the aftermath of the shrinking Aral Sea, including salt storms and health problems. Society is broadly secular in practice, with Islam as a cultural identity under close state supervision."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Power is concentrated in a strong presidency. Reforms since 2016 eased repression and opened the economy, but there is no real opposition and the press is constrained. A 2023 referendum lengthened presidential terms to seven years and reset term limits. In 2022 protests in Karakalpakstan over a plan to remove its right to secede were put down by force and the plan withdrawn. Abroad, Uzbekistan balances Russia, China, the United States and Turkey, stays out of the Russian-led CSTO military alliance and observes rather than joins the Eurasian Economic Union. It has repaired relations with its neighbours, settling most border disputes and pressing for regional water and transport deals, including a planned railway to Afghanistan and Pakistan."
+    },
+    {
+     "title": "How it got here",
+     "text": "The cities of Samarkand, Bukhara and Khiva were great centres of the Silk Road, of Timur's fifteenth-century empire and of Islamic scholarship. Russia conquered the khanates of Bukhara, Khiva and Kokand in the 1860s-70s and turned the region into a cotton colony. Soviet planners drew the borders of the Uzbek SSR in 1924, splitting the Fergana Valley in ways that still complicate the region, and diverted the Amu Darya and Syr Darya for cotton, draining the Aral Sea. Independence in 1991 brought a long, closed authoritarian era under the first president. His death in 2016 opened the current period of cautious liberalisation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "795",
+  "name": "Turkmenistan",
+  "official": "Turkmenistan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Ashgabat",
+   "lon": 58.38,
+   "lat": 37.95
+  },
+  "government": "Presidential republic, highly centralised authoritarian rule",
+  "languages": [
+   "Turkmen",
+   "Russian",
+   "Uzbek"
+  ],
+  "religions": "Islam ~93% (Sunni), Eastern Orthodox ~6%, other ~1%",
+  "currency": "Turkmenistan manat (TMT)",
+  "line": "One of the world's most closed states, sitting on some of the largest natural gas reserves on Earth and selling most of it to China.",
+  "industries": [
+   "Natural gas extraction",
+   "Oil refining",
+   "Cotton growing and textiles",
+   "Fertilisers and gas chemicals",
+   "State construction projects"
+  ],
+  "exports": [
+   "Natural gas",
+   "Refined petroleum",
+   "Cotton fibre and yarn",
+   "Polymers and fertilisers"
+  ],
+  "notes": [
+   "Turkmenistan's 'permanent neutrality' was recognised by a UN General Assembly resolution in 1995, and the country stays out of all military alliances.",
+   "Ashgabat holds a Guinness record for the highest density of white marble-clad buildings; black cars have at times been discouraged in the capital.",
+   "The Darvaza gas crater in the Karakum Desert, nicknamed the 'Gateway to Hell', has burned since Soviet geologists set it alight around 1971; the government has talked of putting it out.",
+   "Akhal-Teke horses, a national emblem with a metallic sheen to their coats, appear on the state seal and have their own national holiday."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Natural gas is the economy. The giant Galkynysh field near Mary is among the largest in the world, and since 2009 the Central Asia-China pipeline through Uzbekistan and Kazakhstan has carried most exports east, leaving the country heavily dependent on a single buyer. Sales to Russia have shrunk, and a long-promised TAPI pipeline to Afghanistan, Pakistan and India has advanced only slowly. Refineries at Turkmenbashi on the Caspian and Seydi process oil, and cotton is still grown under a state quota system criticised for forced labour. The state controls most activity, sets prices, rations foreign currency and kept a gap between official and black-market exchange rates for years. Official statistics are widely regarded as unreliable."
+    },
+    {
+     "title": "People and society",
+     "text": "Turkmen make up the large majority, with Uzbek communities near the Amu Darya around Dashoguz and Turkmenabat and a shrinking Russian minority. More than four-fifths of the land is the Karakum Desert, so people cluster in oases along the Kopet Dag foothills, the Murghab and Tejen rivers and the Karakum Canal. Tribal identities such as Teke, Yomut and Ersari still matter. Media and the internet are tightly controlled, and many sites and VPNs are blocked. Emigration to Turkey, Russia and elsewhere has been significant as jobs and goods grew scarce. Carpets, with tribal guls woven into them, are a national symbol and appear on the flag."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Turkmenistan is a personalist state with no meaningful opposition, an elaborate cult of the leadership and a rubber-stamp legislature. In 2022 power passed from father to son in a managed election, with the former president keeping a senior role as head of the upper house. The government invests heavily in prestige projects, including the new city of Arkadag and the Awaza resort on the Caspian. Its neutrality doctrine keeps it out of the CSTO and the Eurasian Economic Union, and it engages Russia, China, Iran, Turkey and the Gulf states pragmatically. It has kept working contacts with the Taliban authorities in Afghanistan to protect border security and pipeline plans."
+    },
+    {
+     "title": "How it got here",
+     "text": "Turkmen tribes, descended from Oghuz Turks who migrated from the east around the eleventh century, lived as herders and raiders between Persia and the Khanate of Khiva. Merv, near modern Mary, was one of the largest cities in the world before the Mongols destroyed it in 1221. Russia defeated the Teke Turkmen at Geok Tepe in 1881 and absorbed the region. The Soviets created the Turkmen SSR in 1924 and dug the Karakum Canal for cotton. After independence in 1991 the first president built an extreme personality cult, renaming months after himself and his mother. His successor from 2006 softened some excesses but kept the system intact."
+    }
+   ]
+  }
+ },
+ {
+  "id": "762",
+  "name": "Tajikistan",
+  "official": "Republic of Tajikistan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Dushanbe",
+   "lon": 68.79,
+   "lat": 38.56
+  },
+  "government": "Presidential republic, authoritarian",
+  "languages": [
+   "Tajik",
+   "Russian",
+   "Uzbek",
+   "Pamiri languages"
+  ],
+  "religions": "Islam ~97% (mostly Sunni, Ismaili Shia in the Pamirs), other ~3%",
+  "currency": "Tajik somoni (TJS)",
+  "line": "A mountainous, Persian-speaking former Soviet republic, among the most remittance-dependent economies on Earth, betting its future on hydropower from the Vakhsh river.",
+  "industries": [
+   "Hydropower",
+   "Aluminium smelting",
+   "Gold, silver and antimony mining",
+   "Cotton growing",
+   "Fruit and dried fruit"
+  ],
+  "exports": [
+   "Gold",
+   "Aluminium",
+   "Zinc, lead and antimony ores",
+   "Cotton fibre",
+   "Electricity"
+  ],
+  "notes": [
+   "Tajik is a form of Persian written in Cyrillic, making Tajikistan the only former Soviet republic whose main language is close to Farsi and Dari.",
+   "The Rogun Dam under construction on the Vakhsh is designed to be the tallest dam in the world, overtaking the nearby Soviet-built Nurek Dam on the same river.",
+   "The Pamir Highway through Gorno-Badakhshan crosses passes above 4,000 metres and is one of the highest international roads in the world.",
+   "Tajikistan is among the world's largest producers of antimony, a metal used in flame retardants and batteries."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tajikistan's economy rests on money sent home by hundreds of thousands of migrants working in Russia, which makes it acutely sensitive to Russian labour policy and the rouble. At home, the giant TALCO aluminium smelter at Tursunzoda turns imported alumina into exports using cheap hydropower, and mining of gold, silver, antimony, lead and zinc has grown, much of it with Chinese investment. Cotton remains important in the south-western lowlands around Bokhtar. Abundant rivers give the country huge hydropower potential but winter shortages of electricity have long been common. The Rogun Dam is meant to fix that and generate exports to Afghanistan and South Asia via the CASA-1000 line, but its cost weighs heavily on public finances and debt to China is substantial."
+    },
+    {
+     "title": "People and society",
+     "text": "Tajiks form the large majority, with a sizeable Uzbek minority concentrated in the north around Khujand and in the south-west, and small Kyrgyz and Russian communities. In the Pamirs of Gorno-Badakhshan, people speak distinct Eastern Iranian languages such as Shughni and Wakhi and follow Ismaili Islam, looking to the Aga Khan as spiritual leader. More than nine-tenths of the country is mountainous, so most people live in the Fergana Valley, the Hissar Valley around Dushanbe and the Vakhsh and Panj lowlands. The population is young and fast-growing, and labour migration shapes family life, with many villages run by women and older men. The state restricts religious dress and regulates mosques closely."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The same leader has ruled since 1992, and a 2016 referendum removed term limits for him and lowered the minimum age for the presidency. The main Islamic opposition party was banned in 2015, independent media and lawyers face prosecution, and unrest in Gorno-Badakhshan was suppressed in 2021-22. Russia keeps a large military base in Tajikistan, its biggest abroad, and the country belongs to the CSTO. China is the main investor and creditor. Tajikistan is the Central Asian state most hostile to the Taliban, partly out of solidarity with Afghanistan's Tajik population. Deadly border clashes with Kyrgyzstan in 2021 and 2022 were followed by a border treaty in 2025."
+    },
+    {
+     "title": "How it got here",
+     "text": "The region was home to Sogdian and Bactrian civilisations and later part of the Persian Samanid state of the ninth and tenth centuries, which Tajiks regard as their founding golden age. The Russian Empire took the north in the 1860s, while the south remained under the Emirate of Bukhara until the Bolsheviks overthrew it. Stalin's borders gave Samarkand and Bukhara, the great Persian-speaking cities, to Uzbekistan, and Tajikistan became a separate SSR in 1929. Independence in 1991 was followed by a civil war in 1992-97 between regional clans and an Islamist-democratic opposition that killed tens of thousands. The peace deal let the current leadership consolidate power over the following decades."
+    }
+   ]
+  }
+ },
+ {
+  "id": "144",
+  "name": "Sri Lanka",
+  "official": "Democratic Socialist Republic of Sri Lanka",
+  "status": "sovereign",
+  "capital": {
+   "name": "Sri Jayawardenepura Kotte",
+   "lon": 79.9,
+   "lat": 6.89
+  },
+  "government": "Unitary semi-presidential republic",
+  "languages": [
+   "Sinhala",
+   "Tamil",
+   "English"
+  ],
+  "religions": "Buddhism ~70%, Hinduism ~13%, Islam ~10%, Christianity ~7%",
+  "currency": "Sri Lankan rupee (LKR)",
+  "line": "An island nation recovering from a 2022 sovereign default and economic collapse, and from a long ethnic civil war that ended in 2009.",
+  "industries": [
+   "Garment manufacturing",
+   "Tea",
+   "Tourism",
+   "Rubber products",
+   "Port and shipping services",
+   "Spices and coconut products"
+  ],
+  "exports": [
+   "Apparel",
+   "Tea",
+   "Rubber tyres and gloves",
+   "Coconut products",
+   "Spices"
+  ],
+  "notes": [
+   "Sri Lanka supplies most of the world's true 'Ceylon' cinnamon, as opposed to the cassia sold as cinnamon in many countries.",
+   "In 1960 Sri Lanka elected the world's first female prime minister.",
+   "The deep-water port at Hambantota, built with Chinese loans, was leased to a Chinese state company for 99 years in 2017 and became a global symbol of debt worries.",
+   "Colombo is the commercial capital, but parliament sits in the suburb of Sri Jayawardenepura Kotte, on an island in an artificial lake."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Sri Lanka earns its foreign currency from garment exports, tea from the central highlands, tourism, remittances from workers in the Gulf and transhipment at the port of Colombo, one of the busiest in South Asia. Years of borrowing, tax cuts in 2019, the collapse of tourism after the 2019 Easter bombings and the pandemic, and a botched overnight ban on chemical fertiliser in 2021 drained reserves. In 2022 the country defaulted on its foreign debt, fuel and medicine ran short and inflation soared. An IMF programme, tax rises, central bank independence and a restructuring of bilateral and bondholder debt have since stabilised prices and the currency, but poverty rose sharply and growth remains fragile."
+    },
+    {
+     "title": "People and society",
+     "text": "Sinhalese, mostly Theravada Buddhist, are the large majority. Sri Lankan Tamils, mostly Hindu, are concentrated in the north around Jaffna and the east, while Malaiyaha or 'Hill Country' Tamils descend from labourers brought by the British to the tea estates. Muslims, often called Moors, are spread across the island, especially in the east, and there are small Burgher and Malay communities. Literacy and life expectancy have long been high for the region thanks to free education and health care. The population is ageing, and emigration surged after the 2022 crisis as doctors, engineers and young workers left. Cricket is close to a national religion."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Sri Lanka has an executive president and a parliament elected by proportional representation. For decades politics was dominated by a few families and two big parties; the 2022 street protests known as the Aragalaya forced the president from office, and in 2024 voters handed both the presidency and a large parliamentary majority to the leftist NPP coalition, an outsider force. Questions of Tamil political rights, wartime accountability and land held by the military remain open. Abroad, the island sits beside major Indian Ocean shipping lanes and balances India, its closest neighbour and frequent lender, against China, a major investor and creditor, with Japan and the West also important."
+    },
+    {
+     "title": "How it got here",
+     "text": "Sinhala kingdoms at Anuradhapura and Polonnaruwa built great irrigation works and Buddhist monuments over more than a millennium. The coast passed successively to the Portuguese, the Dutch and, from 1796, the British, who took the highland Kingdom of Kandy in 1815 and built a plantation economy of coffee, then tea and rubber. Ceylon became independent peacefully in 1948 and renamed itself Sri Lanka in 1972. Sinhala-first language and education policies alienated Tamils, and from 1983 the separatist Tamil Tigers fought the state for a homeland in the north and east. The army crushed them in 2009 at heavy civilian cost. Post-war debt-financed growth ended in the 2022 crash."
+    }
+   ]
+  }
+ },
+ {
+  "id": "586",
+  "name": "Pakistan",
+  "official": "Islamic Republic of Pakistan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Islamabad",
+   "lon": 73.05,
+   "lat": 33.69
+  },
+  "government": "Federal parliamentary republic with a dominant military",
+  "languages": [
+   "Urdu",
+   "English",
+   "Punjabi",
+   "Pashto",
+   "Sindhi"
+  ],
+  "religions": "Islam ~96% (mostly Sunni, Shia minority), Hinduism ~2%, Christianity ~1.5%, Ahmadis and others",
+  "currency": "Pakistani rupee (PKR)",
+  "line": "A nuclear-armed, populous nation built around the Indus River, where the army remains the decisive political force and recurring debt crises bring repeated IMF bailouts.",
+  "industries": [
+   "Textiles and apparel",
+   "Irrigated agriculture (wheat, rice, cotton, sugarcane)",
+   "Cement",
+   "Fertilisers",
+   "Sports goods and surgical instruments",
+   "IT and freelance services"
+  ],
+  "exports": [
+   "Textiles and home linens",
+   "Knitwear and garments",
+   "Rice",
+   "Cotton yarn",
+   "Leather goods"
+  ],
+  "notes": [
+   "Sialkot, a single city in Punjab, makes a large share of the world's hand-stitched footballs and a great many of its surgical instruments.",
+   "The Indus Basin Irrigation System is one of the largest contiguous irrigation networks in the world, and Pakistan's farming depends on it almost entirely.",
+   "Five of the world's fourteen peaks above 8,000 metres, including K2, lie in Pakistani-administered Gilgit-Baltistan.",
+   "The China-Pakistan Economic Corridor links Kashgar in Xinjiang by road across the Karakoram to the deep-water port of Gwadar on the Arabian Sea."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Pakistan lives off irrigated farming in Punjab and Sindh, a large textile industry centred on Faisalabad, Lahore and Karachi, and remittances from workers in the Gulf and Britain. A narrow tax base, loss-making state enterprises, costly energy contracts and an import-hungry pattern of growth produce a recurring cycle of booms and balance-of-payments crises. The 2022 floods, which put a large part of Sindh under water, and a near-default in 2023 led to another IMF programme in 2024 and painful price and tax rises. Chinese loans built power plants and roads under CPEC, but circular debt in the power sector persists. A growing pool of software developers and freelancers is a bright spot."
+    },
+    {
+     "title": "People and society",
+     "text": "Pakistan is one of the most populous countries in the world and very young. Punjabis are the largest group, followed by Pashtuns, Sindhis, Saraikis, Muhajirs (descendants of Urdu-speaking migrants from India at partition) and Baloch. Urdu is the national lingua franca though it is the mother tongue of a minority. Karachi, the port megacity, and Lahore, the cultural capital of Punjab, are the giants; Islamabad is a planned capital built in the 1960s. Many children, especially girls, are out of school, and population growth strains water and jobs. Religious minorities, including Hindus in Sindh, Christians and Ahmadis, face discrimination, and blasphemy laws are a source of violence. Cricket is a national passion."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Pakistan has an elected parliament and four provinces, but the army has ruled directly for long stretches and shapes politics from behind the scenes when it does not; a 2025 constitutional amendment further formalised its top commander's role. The rivalry with India dominates foreign policy: both administer parts of the disputed former princely state of Kashmir, and they have fought several wars, most recently a short air and missile conflict in May 2025. China is the closest ally and main arms supplier, Saudi Arabia and the Gulf states are key financial backers, and ties with the United States fluctuate. Relations with the Taliban government in Afghanistan have soured over militant attacks in Khyber Pakhtunkhwa, while an insurgency simmers in Balochistan."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Indus Valley was home to one of the earliest urban civilisations, at Harappa and Mohenjo-daro, and later to Gandhara, the Delhi Sultanate and the Mughals, whose monuments fill Lahore. Under British rule, Muslim leaders led by the Muslim League demanded a separate homeland, and partition in 1947 created Pakistan in two wings amid mass migration and bloodshed. Disputes over Kashmir began immediately. East Pakistan broke away in 1971 to become Bangladesh after a brutal war. Military rulers in 1958, 1977 and 1999 alternated with civilian governments, Pakistan tested nuclear weapons in 1998, and the Afghan wars of the 1980s and 2000s militarised its north-west."
+    }
+   ]
+  }
+ },
+ {
+  "id": "524",
+  "name": "Nepal",
+  "official": "Federal Democratic Republic of Nepal",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kathmandu",
+   "lon": 85.32,
+   "lat": 27.71
+  },
+  "government": "Federal parliamentary republic",
+  "languages": [
+   "Nepali",
+   "Maithili",
+   "Bhojpuri",
+   "Tharu",
+   "Tamang"
+  ],
+  "religions": "Hinduism ~81%, Buddhism ~8%, Islam ~5%, Kirat ~3%, Christianity ~2%",
+  "currency": "Nepalese rupee (NPR)",
+  "line": "A Himalayan republic between India and China that lives largely on remittances from workers abroad, and whose young population is impatient with its political class.",
+  "industries": [
+   "Tourism and mountaineering",
+   "Hydropower",
+   "Rice, maize and millet farming",
+   "Carpets and pashmina",
+   "Cement"
+  ],
+  "exports": [
+   "Electricity",
+   "Refined edible oils",
+   "Carpets",
+   "Cardamom",
+   "Yarn and textiles"
+  ],
+  "notes": [
+   "Nepal's flag is the only non-rectangular national flag in the world, two stacked pennants.",
+   "Nepal Standard Time is UTC+5:45, one of only a handful of time zones offset by 45 minutes.",
+   "Eight of the world's fourteen peaks above 8,000 metres, including Everest on the border with China, stand wholly or partly in Nepal.",
+   "Gurkha soldiers from Nepal's hills have served in the British Army since 1815 and still do, alongside Gurkha regiments in the Indian Army."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Remittances from workers in the Gulf, Malaysia, India and, increasingly, Japan, Korea and Australia are the single largest source of income for many households and a pillar of the national accounts. Farming employs most people, especially in the flat Terai along the Indian border. Tourism centres on trekking and climbing in the Khumbu and Annapurna regions and on Kathmandu Valley heritage sites. Nepal's steep rivers give it vast hydropower potential, and new plants have turned it from a country with daily power cuts into an exporter of electricity to India and, since 2024, Bangladesh. Trade depends almost entirely on Indian ports and roads, which leaves the economy exposed, as a 2015 border blockade showed."
+    },
+    {
+     "title": "People and society",
+     "text": "Nepal is a mosaic of more than a hundred castes and ethnic groups and over a hundred languages. Hill Brahmins and Chhetris dominated the state for centuries; Janajati peoples such as the Magar, Tamang, Newar, Rai and Sherpa, and the Madhesi and Tharu of the Terai, have pressed for recognition. About half of the population now lives in the Terai rather than the hills. Kathmandu Valley is the main urban area, with Pokhara, Biratnagar and Birgunj growing. So many young men work abroad that villages are often run by women and the elderly. The population is young but fertility has dropped fast. The 2015 earthquake killed about nine thousand people."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The 2015 constitution created a federal republic of seven provinces with a mixed electoral system. Governments have been unstable coalitions of the Nepali Congress, the communist UML and the Maoists, with prime ministers rotating among a small group of veteran leaders. In September 2025 youth-led 'Gen Z' protests, sparked by a social media ban and anger at corruption, turned deadly; parliament and other buildings were set on fire and the government fell, leading to an interim administration and elections in 2026. Nepal balances its two giant neighbours: India is the dominant economic partner and open-border neighbour, while China has expanded investment and road links across the Himalaya."
+    },
+    {
+     "title": "How it got here",
+     "text": "In 1768 Prithvi Narayan Shah of Gorkha conquered the Kathmandu Valley and unified the hill states into a kingdom. A war with the British East India Company in 1814-16 cost territory but Nepal was never colonised. From 1846 the Rana family ruled as hereditary prime ministers and kept the country closed, until a 1951 revolution restored royal power. The king banned parties in 1960, and democracy returned only after the 1990 People's Movement. A Maoist insurgency from 1996 to 2006, and the 2001 palace massacre of the royal family, discredited the monarchy. A second People's Movement in 2006 ended the war, and the monarchy was abolished in 2008."
+    }
+   ]
+  }
+ },
+ {
+  "id": "462",
+  "name": "Maldives",
+  "official": "Republic of Maldives",
+  "status": "sovereign",
+  "capital": {
+   "name": "Malé",
+   "lon": 73.51,
+   "lat": 4.18
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Dhivehi",
+   "English"
+  ],
+  "religions": "Islam (Sunni) ~100% of citizens; Islam is the state religion and required for citizenship",
+  "currency": "Maldivian rufiyaa (MVR)",
+  "line": "A chain of coral atolls in the Indian Ocean, the lowest-lying country on Earth, living on luxury tourism and tuna while facing sea-level rise and heavy debt.",
+  "industries": [
+   "Resort tourism",
+   "Tuna fishing and processing",
+   "Construction and land reclamation",
+   "Shipping and transport",
+   "Offshore finance and trade"
+  ],
+  "exports": [
+   "Tourism services",
+   "Skipjack and yellowfin tuna",
+   "Frozen and canned fish",
+   "Fish meal"
+  ],
+  "notes": [
+   "The Maldives is the lowest country in the world: most of its land lies only about a metre above sea level, and its highest natural point is just a few metres high.",
+   "Resorts follow a 'one island, one resort' model, so most tourists rarely meet ordinary Maldivians; alcohol, banned on inhabited islands, is served only at resorts.",
+   "Hulhumalé, a reclaimed island next to Malé, was built higher than the natural islands partly as a refuge against rising seas.",
+   "Maldivian tuna is caught mainly by pole-and-line, one fish at a time, a method valued for low bycatch."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism drives the economy directly and through construction, transport and government revenue. Since the first resort opened in 1972, uninhabited islands have been leased to developers, and seaplanes and domestic airports link them to Velana International Airport. Fishing, mostly for skipjack tuna, is the main traditional industry and the chief goods export. Almost everything else, from food to fuel, is imported. Heavy borrowing for housing, airport expansion and the bridge linking Malé to Hulhulé, much of it from China, India and bond markets, has pushed debt to levels that rating agencies consider risky, with large repayments due in the mid-2020s. The workforce relies heavily on migrant workers from Bangladesh, India and Sri Lanka."
+    },
+    {
+     "title": "People and society",
+     "text": "Maldivians are a single ethnic group speaking Dhivehi, an Indo-Aryan language related to Sinhala and written in the right-to-left Thaana script. Only about two hundred of the roughly twelve hundred islands are inhabited by locals, and a large share of the population is crammed into Malé, one of the most densely populated cities in the world. Outer islands often have only a few hundred residents and limited schools and hospitals, so people move to the capital. Conservative Sunni Islam shapes law and daily life, and religious freedom for citizens is restricted. Youth unemployment, drug use and housing shortages in Malé are persistent problems."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Maldives has an executive president and a unicameral parliament, the People's Majlis. Politics is intensely personal and polarised between a few parties, and has swung between democratic openings and authoritarian crackdowns. Abroad, the islands sit astride sea lanes between the Gulf and East Asia, making them a focus of competition between India, the traditional partner and security provider, and China, a major lender. A 2023 'India Out' campaign led to the withdrawal of Indian military personnel in 2024, before relations warmed again over Indian financial support. The country is a leading voice on climate change; its cabinet held an underwater meeting in 2009 to draw attention to rising seas."
+    },
+    {
+     "title": "How it got here",
+     "text": "The islands were settled from South Asia and were Buddhist until 1153, when the king converted to Islam, traditionally credited to a visiting scholar. A Muslim sultanate ruled for some eight centuries, briefly interrupted by Portuguese occupation in the sixteenth century. The Maldives became a British protectorate in 1887, with Britain handling defence and foreign affairs while the sultans ran internal matters, and Britain kept an air base on Gan in Addu Atoll. Full independence came in 1965 and the sultanate was abolished in 1968. One president ruled from 1978 to 2008, when a new constitution brought the first multi-party election, followed by a turbulent period including a contested transfer of power in 2012."
+    }
+   ]
+  }
+ },
+ {
+  "id": "417",
+  "name": "Kyrgyzstan",
+  "official": "Kyrgyz Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bishkek",
+   "lon": 74.59,
+   "lat": 42.87
+  },
+  "government": "Presidential republic, increasingly authoritarian",
+  "languages": [
+   "Kyrgyz",
+   "Russian",
+   "Uzbek"
+  ],
+  "religions": "Islam ~90% (Sunni), Russian Orthodox ~7%, other ~3%",
+  "currency": "Kyrgyz som (KGS)",
+  "line": "A mountainous Central Asian state that has toppled three governments by street protest since 2005, and lives on gold, remittances and re-exporting Chinese goods.",
+  "industries": [
+   "Gold mining",
+   "Re-export trade and bazaars",
+   "Livestock herding",
+   "Garment workshops",
+   "Hydropower",
+   "Tourism around Issyk-Kul"
+  ],
+  "exports": [
+   "Gold",
+   "Precious metal ores and concentrates",
+   "Garments",
+   "Dried beans",
+   "Re-exported vehicles and goods"
+  ],
+  "notes": [
+   "The Epic of Manas, an oral poem about a Kyrgyz hero, is among the longest epics in the world, and traditional reciters called manaschi still perform it from memory.",
+   "Issyk-Kul, high in the Tian Shan, is one of the largest mountain lakes in the world and never freezes despite its altitude, thanks to its slight salinity and depth.",
+   "The Kumtor gold mine, high on a glacier, was taken over by the state from its Canadian operator in 2021-22 and is a dominant source of exports.",
+   "The Dordoi bazaar on the edge of Bishkek, built from stacked shipping containers, is one of the largest markets in Central Asia."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Kyrgyzstan's economy is small and open. Gold, mostly from Kumtor, accounts for much of export earnings, and money sent home by workers in Russia supports a large share of households. The country is a trading hub: Chinese goods arrive through the Torugart and Irkeshtam passes and move on to Kazakhstan, Russia and Uzbekistan, a business that boomed after 2022 as re-exports to Russia grew, drawing Western warnings about sanctions evasion. Livestock herding on mountain pastures and farming in the Chuy and Fergana valleys employ many people, and the Toktogul reservoir on the Naryn supplies most electricity. Weaknesses include winter power deficits, corruption and dependence on Russia. A long-planned railway linking China to Uzbekistan through Kyrgyzstan began construction in 2024."
+    },
+    {
+     "title": "People and society",
+     "text": "Kyrgyz make up the large majority, with a significant Uzbek minority in the south around Osh and Jalal-Abad, and Russian, Dungan and other communities in the north. Russian remains widely used in Bishkek and in business. The country is split by mountains into a more Russified north and a more traditional, Uzbek-influenced south, a divide that colours politics. Ethnic violence in Osh in 2010 killed hundreds, mostly Uzbeks. Nomadic heritage is visible in yurts, felt carpets, horse games such as kok-boru and summer pasture life. The population is young, and many men and women migrate for work. Bride kidnapping persists in some areas despite being criminalised."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Kyrgyzstan was long the most pluralistic state in Central Asia, with competitive elections and a lively press. After disputed elections in 2020 triggered protests that brought down the government, a 2021 constitution shifted power from parliament back to the presidency, and since then independent media and critics have faced growing pressure. The country belongs to the Russian-led CSTO and Eurasian Economic Union, and hosts a Russian air base at Kant, while China is the largest creditor and trading partner. Border disputes with Tajikistan led to deadly fighting in 2021 and 2022 before a border treaty in 2025; demarcation with Uzbekistan was largely completed in 2022-23."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Kyrgyz, a Turkic people originally from the Yenisei region of Siberia, settled in the Tian Shan by the sixteenth century as nomadic herders. The north came under the Khanate of Kokand and then the Russian Empire in the 1860s-70s. A 1916 revolt against conscription was crushed and many fled to China. Soviet rule settled the nomads, created the Kirghiz SSR in 1936 and drew complex borders in the Fergana Valley, leaving enclaves of Uzbekistan and Tajikistan inside Kyrgyz territory. After independence in 1991, popular uprisings in 2005 (the Tulip Revolution), 2010 and 2020 each toppled a president accused of corruption and nepotism."
+    }
+   ]
+  }
+ },
+ {
+  "id": "398",
+  "name": "Kazakhstan",
+  "official": "Republic of Kazakhstan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Astana",
+   "lon": 71.45,
+   "lat": 51.17
+  },
+  "government": "Presidential republic, authoritarian",
+  "languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "religions": "Islam ~70% (Sunni), Christianity ~17% (mostly Russian Orthodox), no religion and other ~13%",
+  "currency": "Kazakhstani tenge (KZT)",
+  "line": "The world's largest landlocked country and Central Asia's biggest economy, built on oil and uranium and balancing between Russia, China and the West.",
+  "industries": [
+   "Oil and gas",
+   "Uranium mining",
+   "Metals (copper, ferroalloys, zinc, aluminium)",
+   "Wheat farming",
+   "Coal mining",
+   "Transit logistics"
+  ],
+  "exports": [
+   "Crude oil",
+   "Refined copper",
+   "Ferroalloys",
+   "Uranium",
+   "Natural gas"
+  ],
+  "notes": [
+   "Kazakhstan is the world's largest producer of uranium, mined mostly by pumping solutions into underground deposits rather than digging.",
+   "Russia leases the Baikonur Cosmodrome, from which Yuri Gagarin launched in 1961, and the surrounding town from Kazakhstan.",
+   "The wild apple forests of the Tian Shan foothills near Almaty, whose name is often linked to the word for apple, are where the domestic apple originated.",
+   "After independence Kazakhstan gave up the Soviet nuclear arsenal on its soil, then one of the largest in the world, and closed the Semipalatinsk test site."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil drives the economy, from the giant Tengiz, Kashagan and Karachaganak fields around the Caspian, mostly exported through the CPC pipeline across Russia to the Black Sea. Kazakhstan also produces much of the world's uranium and large volumes of copper, chromium, ferroalloys, zinc and coal, and the northern steppe is a major wheat belt. A sovereign wealth fund and a national oil fund have cushioned price shocks. Since 2022 the country has pushed the Trans-Caspian 'Middle Corridor' to Azerbaijan and Turkey to reduce reliance on Russian routes, and has benefited from trade diverted by sanctions on Russia. Vulnerabilities include dependence on commodities, a large state role, inflation and the risk of disruption to pipelines through Russia."
+    },
+    {
+     "title": "People and society",
+     "text": "Kazakhs were a minority in their own republic at the end of the Soviet era, after famine, deportations and Slavic settlement; through emigration of Russians and Germans, higher Kazakh birth rates and the return of ethnic Kazakhs from abroad, they are now a clear majority. Ethnic Russians remain numerous in the north, and Uzbeks, Ukrainians, Uyghurs, Tatars and Koreans add to the mix. Almaty is the largest city and commercial centre; Astana, the planned capital, grew rapidly after 1997. Russian is still common in cities, while Kazakh is spreading and is being moved from Cyrillic to a Latin alphabet. The population is relatively young by post-Soviet standards and is growing."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Kazakhstan is run by a strong presidency with a parliament dominated by pro-government parties and limited freedom for opposition and media. In January 2022 fuel price protests escalated into deadly unrest, an elite power struggle and a brief CSTO troop deployment; afterwards the founding president's privileges were curtailed and the constitution amended to a single seven-year presidential term. The country's 'multi-vector' foreign policy keeps close ties to Russia through the CSTO and Eurasian Economic Union while courting China, a key investor along the Belt and Road, as well as the EU, the US, Turkey and the Gulf. It did not recognise Russia's annexations in Ukraine and tries to avoid secondary sanctions."
+    },
+    {
+     "title": "How it got here",
+     "text": "The steppe was home to nomadic Turkic peoples; the Kazakh Khanate emerged in the fifteenth century and divided into three hordes or zhuz. The Russian Empire absorbed them over the eighteenth and nineteenth centuries. Soviet forced collectivisation in the early 1930s caused a famine that killed a large share of the Kazakh population. Stalin deported Germans, Chechens, Koreans and others to the region, and the Virgin Lands campaign of the 1950s ploughed up the northern steppe and brought in more settlers. Kazakhstan was the last Soviet republic to declare independence, in December 1991. Its first president ruled for nearly three decades, moving the capital from Almaty to Astana and building an oil-funded state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "356",
+  "name": "India",
+  "official": "Republic of India",
+  "status": "sovereign",
+  "capital": {
+   "name": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61
+  },
+  "government": "Federal parliamentary republic",
+  "languages": [
+   "Hindi",
+   "English",
+   "Bengali",
+   "Marathi",
+   "Telugu"
+  ],
+  "religions": "Hinduism ~80%, Islam ~14%, Christianity ~2%, Sikhism ~2%, Buddhism and Jainism ~1%",
+  "currency": "Indian rupee (INR)",
+  "line": "The world's most populous country and its largest democracy, one of the fastest-growing major economies, still balancing high-tech services with mass rural poverty.",
+  "industries": [
+   "IT and business services",
+   "Generic pharmaceuticals",
+   "Oil refining and petrochemicals",
+   "Automobiles and two-wheelers",
+   "Steel",
+   "Textiles and apparel"
+  ],
+  "exports": [
+   "Software and IT services",
+   "Refined petroleum",
+   "Pharmaceuticals",
+   "Smartphones and electronics",
+   "Diamonds and jewellery"
+  ],
+  "notes": [
+   "India's Unified Payments Interface (UPI) handles more real-time digital payments than any other system in the world, used by street vendors and malls alike.",
+   "The Reliance refinery complex at Jamnagar in Gujarat is the largest oil refining site in the world.",
+   "In 2023 India's Chandrayaan-3 became the first spacecraft to land near the Moon's south pole.",
+   "The constitution recognises 22 scheduled languages, and the rupee banknote prints its value in 15 of them."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "India is now one of the largest economies in the world. Services lead: IT and outsourcing firms in Bengaluru, Hyderabad, Pune and Chennai sell software and back-office work globally, and global companies run large capability centres there. Manufacturing has been weaker than in East Asia, but government incentives have drawn smartphone assembly, including a growing share of Apple's iPhones, and pharmaceutical firms supply a large share of the world's generic medicines. Massive public investment in highways, railways, ports and airports, digital identity (Aadhaar) and payments has reshaped business. Agriculture still employs a large share of workers on small farms. The key weaknesses are too few formal jobs for a vast young workforce, low female labour participation, and dependence on imported oil."
+    },
+    {
+     "title": "People and society",
+     "text": "India is extraordinarily diverse, with hundreds of languages from Indo-Aryan, Dravidian, Austroasiatic and Tibeto-Burman families, and every major religion. Caste remains a powerful social force despite constitutional bans on discrimination and extensive affirmative action. Megacities such as Mumbai, Delhi, Kolkata, Bengaluru and Chennai attract migrants, yet most people still live in villages. Population growth has slowed sharply: fertility has fallen below replacement level nationally, though it remains higher in Bihar and Uttar Pradesh than in the southern states, which are older and richer. Cricket, Bollywood and other regional film industries, and a huge diaspora in the Gulf, North America and Britain are central to modern Indian life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "India is a federal parliamentary republic of 28 states and 8 union territories, with regular elections on a vast scale and a strong Supreme Court. Since 2014 Hindu-nationalist politics has been dominant at the centre, a shift critics say has strained secularism and press freedom while supporters credit it with development and decisiveness. Abroad, India pursues strategic autonomy: it is part of the Quad with the US, Japan and Australia, a member of BRICS and the SCO, and buys Russian oil and arms. It has a tense border with China, where deadly clashes occurred in 2020, and a rivalry with Pakistan; both administer parts of the disputed former princely state of Kashmir, which also includes areas held by China."
+    },
+    {
+     "title": "How it got here",
+     "text": "The subcontinent has hosted the Indus Valley civilisation, the Vedic and Buddhist eras, the Maurya and Gupta empires, Delhi's sultanates and the Mughal Empire, alongside powerful southern kingdoms such as the Cholas and Vijayanagara. The British East India Company expanded from the 1750s, and after the 1857 rebellion the Crown ruled directly. A mass independence movement led by Gandhi and the Congress party won freedom in 1947, but partition with Pakistan caused enormous violence and migration. Under Nehru India became a secular, socialist-leaning democracy; the 1975-77 Emergency was its only suspension. Economic liberalisation after the 1991 balance-of-payments crisis opened the economy and began the growth that defines it today."
+    }
+   ]
+  }
+ },
+ {
+  "id": "064",
+  "name": "Bhutan",
+  "official": "Kingdom of Bhutan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Thimphu",
+   "lon": 89.64,
+   "lat": 27.47
+  },
+  "government": "Constitutional monarchy, parliamentary democracy",
+  "languages": [
+   "Dzongkha",
+   "Nepali",
+   "Tshangla",
+   "English"
+  ],
+  "religions": "Buddhism ~75% (Vajrayana), Hinduism ~23%, other ~2%",
+  "currency": "Bhutanese ngultrum (BTN), pegged to the Indian rupee",
+  "line": "A small Himalayan Buddhist kingdom that measures progress by Gross National Happiness and lives largely on selling hydroelectricity to India.",
+  "industries": [
+   "Hydropower",
+   "Ferroalloys and other energy-intensive manufacturing",
+   "High-value tourism",
+   "Subsistence farming and cardamom",
+   "Cement and mining",
+   "Bitcoin mining"
+  ],
+  "exports": [
+   "Electricity",
+   "Ferrosilicon",
+   "Dolomite and gypsum",
+   "Cardamom",
+   "Cement"
+  ],
+  "notes": [
+   "Bhutan is one of the few countries that is carbon-negative, absorbing more carbon dioxide than it emits thanks to forests the constitution requires to cover at least 60% of the land.",
+   "Television and the internet were only officially introduced in 1999.",
+   "Tourists pay a daily 'Sustainable Development Fee' as part of a 'high value, low volume' tourism policy.",
+   "The state-owned investment arm has used surplus hydropower to mine bitcoin, building up sizable crypto holdings."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Hydropower from fast Himalayan rivers is the backbone of the economy. Plants such as Chukha, Tala and Mangdechhu, mostly built with Indian finance and engineering, sell electricity to India, the country's dominant trade partner. Cheap power attracts ferrosilicon and other energy-intensive industries near the southern border. Tourism is deliberately limited by high fees, and the pandemic shutdown hit it hard. Much of the population still farms rice, maize, potatoes and cardamom on terraced slopes. Bhutan graduated from the UN list of least developed countries in 2023. Its challenges are dependence on a single export and a single market, a shortage of private-sector jobs, and youth emigration. A planned 'Gelephu Mindfulness City' special economic zone aims to draw foreign investment."
+    },
+    {
+     "title": "People and society",
+     "text": "The Ngalop of western Bhutan, whose language Dzongkha is national, the Sharchop of the east, and the Nepali-speaking Lhotshampa of the southern foothills make up most of the population, with smaller indigenous groups. National dress, the gho for men and kira for women, is required in schools and offices, and massive fortress-monasteries called dzongs house both government and monastic bodies. Thimphu, which famously has no traffic lights, is the largest town. Education and health care are free. Since the pandemic, large numbers of young Bhutanese have emigrated, especially to Australia, worrying the government about a shrinking workforce. Archery is the national sport."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Bhutan's monarchy voluntarily introduced democracy: the 2008 constitution created an elected National Assembly and National Council, with the king remaining head of state and influential. Elections are peaceful but voter options are shaped by strict rules on parties. India is Bhutan's closest partner, providing aid, markets, security cooperation and the rupee link, and the Indian Army trains Bhutan's forces. Bhutan has no formal diplomatic relations with China and has held long negotiations over disputed border areas, including the Doklam plateau, where Chinese and Indian troops faced off in 2017. It keeps a small diplomatic footprint and was admitted to the UN in 1971."
+    },
+    {
+     "title": "How it got here",
+     "text": "Buddhism reached Bhutan by the eighth century, traditionally through Padmasambhava. In the 1600s the Tibetan lama Zhabdrung Ngawang Namgyal unified the valleys, built the dzong system and established a dual system of religious and civil rule. After civil wars, the Wangchuck dynasty took power in 1907 with British support. Bhutan kept its independence but accepted British, and later Indian, guidance on foreign affairs under treaties of 1910 and 1949, revised in 2007. Isolation ended gradually from the 1960s with roads and planned development. In the late 1980s and 1990s, citizenship and cultural policies led to the expulsion or flight of many Lhotshampa to camps in Nepal. The fourth king coined Gross National Happiness and began the transition to democracy."
+    }
+   ]
+  }
+ },
+ {
+  "id": "050",
+  "name": "Bangladesh",
+  "official": "People's Republic of Bangladesh",
+  "status": "sovereign",
+  "capital": {
+   "name": "Dhaka",
+   "lon": 90.41,
+   "lat": 23.81
+  },
+  "government": "Unitary parliamentary republic",
+  "languages": [
+   "Bengali",
+   "English"
+  ],
+  "religions": "Islam ~91% (Sunni), Hinduism ~8%, Buddhism and Christianity ~1%",
+  "currency": "Bangladeshi taka (BDT)",
+  "line": "One of the world's most densely populated countries, built on the Ganges-Brahmaputra delta, the second-largest garment exporter, and in political transition after a 2024 uprising.",
+  "industries": [
+   "Ready-made garments",
+   "Agriculture (rice, jute, vegetables)",
+   "Textiles and spinning",
+   "Pharmaceuticals",
+   "Shipbreaking and steel",
+   "Leather and footwear"
+  ],
+  "exports": [
+   "Knitwear",
+   "Woven garments",
+   "Home textiles",
+   "Jute products",
+   "Leather and footwear"
+  ],
+  "notes": [
+   "Bangladesh is the second-largest exporter of clothing in the world after China, and the garment industry employs millions, mostly women.",
+   "The Sundarbans mangrove forest, shared with India, is the largest mangrove forest on Earth and home to Bengal tigers that swim between islands.",
+   "The beaches of Chittagong's Sitakunda coast host one of the largest shipbreaking industries in the world, where ocean-going vessels are run aground and dismantled by hand.",
+   "Camps around Cox's Bazar shelter around a million Rohingya refugees who fled Myanmar, making them one of the largest refugee settlements anywhere."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Bangladesh grew steadily for two decades on garment exports, remittances from workers in the Gulf and Malaysia, and productive rice farming. Factories around Dhaka, Gazipur, Narayanganj and Chittagong sew for global brands; after the 2013 Rana Plaza factory collapse killed more than a thousand workers, safety inspections tightened. Big infrastructure, including the Padma Bridge of 2022, the Dhaka metro and the Russian-built Rooppur nuclear plant, was financed partly by debt. Since 2022 a dollar shortage, high inflation and weak banks, some looted through politically connected lending, have strained the economy. The country is due to graduate from least developed country status, which will eventually cost it trade preferences, so diversifying beyond garments is a priority."
+    },
+    {
+     "title": "People and society",
+     "text": "Bangladesh is ethnically and linguistically very homogeneous: almost everyone is Bengali and speaks Bengali, with small indigenous groups such as the Chakma and Marma in the Chittagong Hill Tracts. Dhaka is one of the largest and most crowded megacities in the world. Social progress has been striking: fertility fell fast, girls' schooling expanded and life expectancy rose, helped by NGOs such as BRAC and by microfinance pioneered by Grameen Bank. Low-lying land makes the country highly exposed to cyclones, floods, river erosion and sea-level rise, driving migration to the cities. Hindus are the largest religious minority and have faced periodic attacks, especially during political upheaval."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Politics was long a bitter rivalry between the Awami League and the Bangladesh Nationalist Party, punctuated by military interventions. From 2009 the Awami League governed with increasing authoritarianism and disputed elections. In July-August 2024 student protests over job quotas grew into a mass uprising; hundreds were killed, the prime minister fled to India and an interim government took office promising reforms, trials and new elections, which were held in early 2026. Bangladesh balances India, which nearly surrounds it and with which relations cooled after 2024, against China, a major investor and arms supplier, while the US, Japan and EU are key markets and donors."
+    },
+    {
+     "title": "How it got here",
+     "text": "Bengal was a rich province of the Mughal Empire and became the base of British power in India after the East India Company's victory at Plassey in 1757. Its Muslim-majority eastern half became East Pakistan at partition in 1947, separated from West Pakistan by India. Resentment at domination by the west, sharpened by the 1952 Language Movement for Bengali, culminated in the 1971 Liberation War, in which the Pakistani army killed large numbers of civilians and Indian intervention secured independence. The founding leader was assassinated in 1975, and military rule followed until democracy returned in 1991, after which the two big parties alternated in power."
+    }
+   ]
+  }
+ },
+ {
+  "id": "004",
+  "name": "Afghanistan",
+  "official": "Islamic Emirate of Afghanistan (Taliban); Islamic Republic of Afghanistan (still used at the UN)",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kabul",
+   "lon": 69.18,
+   "lat": 34.53
+  },
+  "government": "Taliban-run theocratic emirate, largely unrecognised",
+  "languages": [
+   "Pashto",
+   "Dari",
+   "Uzbek",
+   "Turkmen"
+  ],
+  "religions": "Islam ~99.7% (Sunni ~85-90%, Shia ~10-15%)",
+  "currency": "Afghan afghani (AFN)",
+  "line": "A landlocked country ruled since 2021 by the Taliban, who bar girls from secondary school and women from most work, amid deep poverty and isolation.",
+  "industries": [
+   "Subsistence farming and livestock",
+   "Dried fruit and nuts",
+   "Coal mining",
+   "Carpets",
+   "Saffron and medicinal herbs",
+   "Cross-border trade and transit"
+  ],
+  "exports": [
+   "Coal",
+   "Dried fruit and nuts",
+   "Cotton",
+   "Medicinal plants and gum resins",
+   "Fresh fruit and vegetables"
+  ],
+  "notes": [
+   "Afghanistan is the only country in the world where girls are banned from secondary and higher education.",
+   "A Taliban ban on poppy cultivation in 2022 cut Afghan opium production by roughly 95% within a year, upending what had been the world's largest supply.",
+   "The Qosh Tepa canal, being dug by the Taliban to take water from the Amu Darya for northern farmland, worries downstream Uzbekistan and Turkmenistan.",
+   "In 2025 Russia became the first country to formally recognise the Taliban government."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "When the Taliban took power in 2021 foreign aid, which had financed most public spending, stopped abruptly, central bank reserves abroad were frozen and the banking system seized up. The economy shrank sharply, and much of the population depends on humanitarian assistance, which has since been cut back. Farming and herding employ most people; the opium ban removed a major income for rural households without an alternative. The Taliban have suppressed some corruption, collected customs revenue efficiently and promoted exports of coal to Pakistan and of fruit, nuts and saffron. Chinese and other firms have signed deals for copper at Mes Aynak, oil in the Amu Darya basin and lithium, but progress is slow. Bans on women working have cut household incomes."
+    },
+    {
+     "title": "People and society",
+     "text": "Pashtuns are the largest group, concentrated in the south and east around Kandahar and Jalalabad; Tajiks, Hazaras, Uzbeks, Turkmen, Aimaq and Baloch make up much of the rest. Dari, a form of Persian, is the lingua franca and Pashto the other national language. Kabul is by far the largest city, followed by Herat, Mazar-i-Sharif and Kandahar. The population is very young with high fertility. Since 2023 Pakistan and Iran have expelled or pushed back well over a million Afghans, straining services. Restrictions on women extend to parks, gyms, long-distance travel without a male guardian and speaking aloud in public under a 2024 morality law. Earthquakes, including in Herat in 2023 and Kunar in 2025, have caused heavy loss of life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Taliban govern through a supreme leader based in Kandahar, whose decrees override ministers in Kabul; there is no constitution, legislature or elections. Russia formally recognised the government in 2025, and China, Pakistan, Iran, Uzbekistan and Gulf states deal with it and host its diplomats, but most countries and the UN do not recognise it, citing women's rights and terrorism concerns. Relations with Pakistan have become hostile over the Pakistani Taliban (TTP), which Islamabad accuses Kabul of sheltering, leading to deadly border clashes in 2025. The Islamic State affiliate ISKP carries out attacks inside and beyond the country. Armed resistance to the Taliban is small."
+    },
+    {
+     "title": "How it got here",
+     "text": "Afghanistan sat at the crossroads of Persian, Central Asian and Indian empires before Ahmad Shah Durrani founded a Pashtun-led state in 1747. In the nineteenth century it became a buffer between British India and Russia, and the 1893 Durand Line, still unrecognised by Kabul, set its border with what is now Pakistan. A 1978 communist coup and the Soviet invasion of 1979 triggered decades of war; US- and Pakistani-backed mujahideen forced a Soviet withdrawal in 1989, and civil war followed. The Taliban took Kabul in 1996. After the 2001 attacks on the United States, a US-led invasion toppled them, but the Western-backed republic collapsed as US troops withdrew in August 2021."
+    }
+   ]
+  }
+ }
+]

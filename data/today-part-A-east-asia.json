@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "704",
+  "name": "Vietnam",
+  "official": "Socialist Republic of Vietnam",
+  "status": "sovereign",
+  "capital": {
+   "name": "Hanoi",
+   "lon": 105.85,
+   "lat": 21.03
+  },
+  "government": "Communist one-party socialist republic",
+  "languages": [
+   "Vietnamese"
+  ],
+  "religions": "Folk religion and no religion ~70% (ancestor veneration widespread), Buddhism ~15%, Catholicism ~7%, Cao Dai and Hoa Hao ~3%",
+  "currency": "Vietnamese dong (VND)",
+  "line": "A one-party communist state that has become one of Asia's main export factories, absorbing manufacturing that has moved out of China.",
+  "industries": [
+   "Electronics and smartphone assembly",
+   "Textiles, garments and footwear",
+   "Rice, coffee and seafood farming",
+   "Furniture and wood products",
+   "Tourism",
+   "Steel"
+  ],
+  "exports": [
+   "Smartphones and parts",
+   "Computers and electronic components",
+   "Machinery and equipment",
+   "Textiles and garments",
+   "Footwear"
+  ],
+  "notes": [
+   "Vietnam is one of the world's largest coffee exporters, mostly of robusta grown in the Central Highlands around Buon Ma Thuot; coffee was introduced by French missionaries in the 19th century.",
+   "Samsung alone has at times accounted for roughly a fifth of Vietnam's exports, assembling a large share of its phones in factories near Hanoi in Bac Ninh and Thai Nguyen provinces.",
+   "Vietnamese is written in a Latin alphabet with stacked diacritics, chu quoc ngu, devised by Portuguese and French missionaries in the 17th century; it replaced Chinese-derived script for official use only in the early 20th century.",
+   "The country is about 1,650 km long and only about 50 km wide at its narrowest point near Dong Hoi, giving it the shape locals compare to a carrying pole with a rice basket at each end."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Since the Doi Moi reforms of 1986 Vietnam has moved from collective farming and rationing to a market economy still steered by the party and large state-owned firms. Foreign investors, led by South Korean, Japanese, Taiwanese and Singaporean companies, built export plants in industrial parks around Hanoi, Haiphong and Ho Chi Minh City, and the US-China trade war pushed more assembly south from China. Trade agreements with the EU and the CPTPP bloc widened access to rich markets. The Mekong Delta remains one of the world's great rice bowls. Weaknesses include low domestic value added in electronics, dependence on Chinese components, power shortages in the north, a fragile property and banking sector, and exposure to US tariffs, since the United States is its largest export market."
+    },
+    {
+     "title": "People and society",
+     "text": "The Kinh (ethnic Vietnamese) make up about 85 percent of the population; the rest belong to 53 recognized minorities, including Tay, Thai, Muong, Khmer and Hmong, many living in the northern mountains and Central Highlands. Ho Chi Minh City is the commercial giant and Hanoi the political and cultural capital, with Da Nang growing fast in the center. Motorbikes dominate city streets and street food is central to daily life. Fertility has fallen below replacement and the population is ageing quickly by regional standards. Confucian family values, ancestor altars in most homes and a strong emphasis on schooling shape society; Vietnamese students score well in international tests. Large diasporas live in the United States, France, Australia and increasingly in Japan, South Korea and Taiwan as migrant workers."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Communist Party of Vietnam holds a constitutional monopoly on power, with leadership shared among the party general secretary, state president, prime minister and National Assembly chair. A long anti-corruption campaign has removed senior officials and slowed bureaucratic decisions. Foreign policy follows a \"bamboo diplomacy\" of balancing: Vietnam has comprehensive strategic partnerships with China, the United States, Russia, Japan, India and others, while refusing military alliances. It contests China's claims in the South China Sea, holding many of the Spratly features and disputing the Paracels, which China seized in 1974. It is a member of ASEAN."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Red River delta was ruled by China for about a thousand years until independence in 938, after which Vietnamese dynasties expanded south at the expense of Champa and Cambodia, reaching the Mekong Delta by the 18th century. France conquered the country between 1858 and 1885. Ho Chi Minh's Viet Minh declared independence in 1945 and defeated France at Dien Bien Phu in 1954, after which the country was divided at the 17th parallel. The war between the communist North and the US-backed South ended with the fall of Saigon in 1975 and reunification in 1976. Isolation, war with Cambodia and China, and economic collapse led to Doi Moi in 1986 and normalization with the United States in 1995."
+    }
+   ]
+  }
+ },
+ {
+  "id": "626",
+  "name": "Timor-Leste",
+  "official": "Democratic Republic of Timor-Leste",
+  "status": "sovereign",
+  "capital": {
+   "name": "Dili",
+   "lon": 125.57,
+   "lat": -8.56
+  },
+  "government": "Semi-presidential republic",
+  "languages": [
+   "Tetum",
+   "Portuguese",
+   "Indonesian",
+   "English"
+  ],
+  "religions": "Catholicism ~97%, Protestantism ~2%, Islam <1%",
+  "currency": "US dollar (USD)",
+  "line": "Asia's youngest democracy, independent since 2002 after Indonesian occupation, which lives off a dwindling offshore oil fund and joined ASEAN in 2025.",
+  "industries": [
+   "Offshore oil and gas",
+   "Coffee farming",
+   "Subsistence agriculture",
+   "Public administration and construction",
+   "Fishing"
+  ],
+  "exports": [
+   "Crude oil and natural gas",
+   "Coffee",
+   "Sandalwood and candlenut",
+   "Marble"
+  ],
+  "notes": [
+   "Timor-Leste is one of the most Catholic countries in the world, a far higher share than under Portuguese rule; conversion surged during the Indonesian occupation, when the Church sheltered the resistance and atheism was not an accepted category.",
+   "The country has no currency of its own for notes: it uses the US dollar, but mints its own centavo coins.",
+   "Oecusse, a coastal enclave of Timor-Leste, sits entirely inside Indonesian West Timor, a leftover of the old Portuguese and Dutch division of the island.",
+   "In 2018 a treaty with Australia, reached through the first-ever UN compulsory conciliation, set a maritime boundary in the Timor Sea after years of dispute, including revelations that Australia had bugged Timorese cabinet offices during earlier talks."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The state is financed largely by the Petroleum Fund, a sovereign wealth fund built from Timor Sea oil and gas revenues, chiefly from the Bayu-Undan field, which is now essentially exhausted. Government spending drawn from the fund drives most economic activity in Dili, while most rural households rely on subsistence farming of maize, rice and cassava. Arabica coffee from the hills around Ermera is the main non-oil export. The big hope is the Greater Sunrise gas field, whose development has been stalled by a dispute over whether gas should be piped to a plant on Timor's south coast or processed in Darwin. Without new revenue the fund could run down within roughly a decade, so diversification into tourism and agriculture is urgent."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is very young and mostly rural, living in mountain villages along the spine of the island and in the growing capital, Dili. More than a dozen indigenous languages are spoken, among them Tetum, Mambai, Makasae and Bunak; Tetum is the national lingua franca, Portuguese the language of law, and Indonesian widely understood by those schooled before 1999. Traditional sacred houses (uma lulik) and customary law coexist with near-universal Catholicism. Malnutrition and childhood stunting are among the worst in Asia, and youth unemployment is high. Many young Timorese work abroad, notably in the United Kingdom (often via Portuguese passports), South Korea and Australia."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Timor-Leste is a semi-presidential republic with an elected president and a prime minister responsible to the national parliament. Politics has long been dominated by figures from the independence struggle, and governments shift between coalitions led by Fretilin and the CNRT. Elections are competitive and generally peaceful, and press freedom ranks among the best in Southeast Asia. Relations with Indonesia, the former occupier, are pragmatic and friendly, and with Australia, its main donor and neighbor across the Timor Sea, they are close despite past disputes over oil. It became ASEAN's eleventh member in 2025 and belongs to the Community of Portuguese Language Countries."
+    },
+    {
+     "title": "How it got here",
+     "text": "Portuguese traders arrived for sandalwood in the 16th century and the island was eventually split, with the Dutch taking the west. Portugal held the east until its 1974 Carnation Revolution set off decolonization. Fretilin declared independence in November 1975, and Indonesia invaded nine days later, annexing the territory in 1976. The occupation and resistance cost an estimated 100,000 to 180,000 lives through killing, famine and disease. After Indonesia's Suharto fell, a UN-run referendum in 1999 produced a vote of nearly 80 percent for independence, followed by militia violence that destroyed much of the country. A UN transitional administration governed until full independence in 2002; unrest in 2006 and 2008 required renewed foreign peacekeeping."
+    }
+   ]
+  }
+ },
+ {
+  "id": "764",
+  "name": "Thailand",
+  "official": "Kingdom of Thailand",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bangkok",
+   "lon": 100.5,
+   "lat": 13.75
+  },
+  "government": "Constitutional monarchy with a parliamentary system and strong military and royalist influence",
+  "languages": [
+   "Thai",
+   "Isan (Lao)",
+   "Northern Thai",
+   "Southern Thai",
+   "Malay (Pattani)"
+  ],
+  "religions": "Theravada Buddhism ~93%, Islam ~5%, Christianity ~1%",
+  "currency": "Thai baht (THB)",
+  "line": "Southeast Asia's car-making and tourism hub, a constitutional monarchy whose politics swing between elected governments, courts and coups.",
+  "industries": [
+   "Automobile and auto-parts manufacturing",
+   "Tourism",
+   "Electronics and hard disk drives",
+   "Rice, rubber, sugar and cassava farming",
+   "Petrochemicals",
+   "Food processing"
+  ],
+  "exports": [
+   "Computers and parts",
+   "Motor vehicles and parts",
+   "Rubber products",
+   "Integrated circuits",
+   "Processed food and rice"
+  ],
+  "notes": [
+   "Thailand is the only Southeast Asian country never colonized by a European power, keeping independence by ceding border territories to Britain and France and playing them off against each other.",
+   "Its lese-majeste law is among the strictest in the world: insulting the king, queen, heir or regent can bring up to 15 years in prison per count.",
+   "Thailand has had more coups than almost any other country, with a dozen successful ones since the end of absolute monarchy in 1932, the latest in 2014.",
+   "Bangkok's full ceremonial name, beginning Krung Thep Maha Nakhon, is often cited as the longest place name in the world; Thais simply call the city Krung Thep, \"city of angels\"."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Thailand is an upper-middle-income economy built on export manufacturing and tourism. The Eastern Seaboard around Laem Chabang and Rayong, sometimes called the \"Detroit of Asia\", hosts Japanese carmakers and a large pickup-truck industry, and Chinese firms are now building electric-vehicle plants there. It is also a major maker of hard disk drives and electronics, and a leading exporter of rice, rubber, sugar and cassava. Tourism, centered on Bangkok, Phuket, Pattaya and Chiang Mai, makes up an unusually large share of output and was badly hit by the pandemic. Growth has been sluggish for a decade, held back by political instability, high household debt, an ageing workforce and slow upgrading of industry."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are ethnic Thai, but regional identities run deep: the northeast, Isan, speaks Lao-related dialects and is the country's largest and poorest region, a major source of migrants to Bangkok. Thai Chinese families, long assimilated, dominate much of business. The deep south near Malaysia is mainly Malay-speaking and Muslim. Millions of workers from Myanmar, Cambodia and Laos fill jobs in factories, fishing and construction. Bangkok dwarfs every other city. Theravada Buddhism shapes daily life, with many men ordaining briefly as monks. Fertility is among the lowest in Asia, and Thailand is ageing faster than almost any other middle-income country. In 2025 it became the first Southeast Asian country to legalize same-sex marriage."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Thailand is a constitutional monarchy, but the monarchy, army and judiciary hold power beyond the formal constitution. The 2017 military-drafted constitution gave an appointed senate a role in choosing the prime minister during its first term. Courts have repeatedly dissolved parties and removed prime ministers, including the reformist party that won the most seats in 2023. Politics has for two decades pitted the Shinawatra-aligned movement, strong in the north and northeast, against royalist and military establishments. Thailand is a founding member of ASEAN and a longtime US treaty ally, while drawing closer to China economically. A border dispute with Cambodia over temple areas flared into deadly fighting in 2025."
+    },
+    {
+     "title": "How it got here",
+     "text": "Thai kingdoms emerged at Sukhothai in the 13th century and Ayutthaya from 1351, which became a rich trading capital until Burmese armies destroyed it in 1767. The Chakri dynasty founded Bangkok in 1782 and still reigns. Kings Mongkut and Chulalongkorn modernized the state in the 19th century and kept Siam independent as a buffer between British Burma and French Indochina. A 1932 revolution ended absolute monarchy, and the country was renamed Thailand in 1939. After allying with Japan in the Second World War, it became a US ally during the Cold War and grew rapidly from the 1960s. The 1997 Asian financial crisis began with the collapse of the baht, and political conflict since 2006 has produced recurrent coups and mass protests."
+    }
+   ]
+  }
+ },
+ {
+  "id": "410",
+  "name": "South Korea",
+  "official": "Republic of Korea",
+  "status": "sovereign",
+  "capital": {
+   "name": "Seoul",
+   "lon": 126.98,
+   "lat": 37.57
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Korean"
+  ],
+  "religions": "No religion ~51%, Protestantism ~20%, Buddhism ~16%, Catholicism ~11%",
+  "currency": "South Korean won (KRW)",
+  "line": "A technology and cultural powerhouse that went from war-ravaged poverty to rich democracy in two generations, now facing the world's lowest birth rate.",
+  "industries": [
+   "Semiconductors (memory chips)",
+   "Automobiles",
+   "Shipbuilding",
+   "Consumer electronics and displays",
+   "Petrochemicals and steel",
+   "Entertainment and media"
+  ],
+  "exports": [
+   "Semiconductors",
+   "Automobiles and parts",
+   "Refined petroleum",
+   "Ships",
+   "Batteries and displays"
+  ],
+  "notes": [
+   "South Korea has the lowest fertility rate ever recorded for a country, well under one child per woman; some schools in rural areas have closed for lack of children.",
+   "Hangul, the Korean alphabet, was designed by order of King Sejong in the 1440s, and its consonant shapes were meant to depict the position of the mouth and tongue when making each sound.",
+   "A handful of family-run conglomerates, the chaebol such as Samsung, Hyundai, SK and LG, account for a large share of the economy; Samsung Electronics alone is among the world's biggest makers of memory chips and smartphones.",
+   "Seoul lies only about 50 km from the heavily fortified Demilitarized Zone, within range of North Korean artillery, and roughly half the country's people live in the Seoul metropolitan area."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "South Korea is a high-income industrial economy built on exports by large conglomerates. It dominates global memory-chip production and is a leading maker of cars, ships, batteries, displays and steel, with industrial cities such as Ulsan, Pohang and Geoje on the southeast coast and chip fabs south of Seoul in Gyeonggi province. Its pop music, dramas, films and games, the \"Korean Wave\", have become a significant export and source of soft power. Vulnerabilities include heavy dependence on China and the United States as markets, high household debt tied to property, a sharp divide between chaebol jobs and precarious smaller firms, and a shrinking workforce that threatens long-term growth and pension finances."
+    },
+    {
+     "title": "People and society",
+     "text": "South Korea is among the most ethnically homogeneous countries, though immigrant workers and foreign spouses, many from China, Vietnam and Southeast Asia, are a growing minority. Life is intensely urban, concentrated in Seoul and Incheon, with Busan the second city. Education is fiercely competitive, with private evening cram schools (hagwon) and a single national university entrance exam that shapes careers. Long working hours, expensive housing and the cost of raising children help explain the collapse in birth rates, and the population has begun to shrink. Christianity grew rapidly in the 20th century and is unusually strong for East Asia. Elderly poverty is high by rich-country standards, and debates over gender roles are politically charged among the young."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "South Korea is a presidential republic in which the president serves a single five-year term, alongside a unicameral National Assembly. Politics is polarized between conservative and liberal camps, and several former presidents have been jailed or impeached. In December 2024 a brief declaration of martial law was overturned by parliament within hours, leading to the president's impeachment and removal in 2025, a test the democratic institutions passed. The country is a US treaty ally hosting about 28,000 American troops, faces nuclear-armed North Korea across the DMZ, has an uneasy relationship with Japan over colonial history, and depends economically on China. It is a growing arms exporter."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Joseon dynasty ruled Korea from 1392 until Japan annexed the peninsula in 1910. Japanese colonial rule ended in 1945 with division at the 38th parallel between Soviet and American occupation zones, and two rival states were founded in 1948. The Korean War of 1950-53, begun by the North's invasion, killed millions and ended in an armistice, not a peace treaty. Under military-backed rule, especially that of Park Chung-hee from 1961, the state directed chaebol into exports and heavy industry, producing the \"Miracle on the Han River\". Mass protests in 1987 forced democratic elections. The country recovered from the 1997 Asian financial crisis and joined the ranks of rich economies."
+    }
+   ]
+  }
+ },
+ {
+  "id": "702",
+  "name": "Singapore",
+  "official": "Republic of Singapore",
+  "status": "sovereign",
+  "capital": {
+   "name": "Singapore",
+   "lon": 103.85,
+   "lat": 1.29
+  },
+  "government": "Parliamentary republic, dominant-party system",
+  "languages": [
+   "English",
+   "Mandarin",
+   "Malay",
+   "Tamil"
+  ],
+  "religions": "Buddhism ~31%, no religion ~20%, Christianity ~19%, Islam ~16%, Taoism ~9%, Hinduism ~5%",
+  "currency": "Singapore dollar (SGD)",
+  "line": "A wealthy island city-state on the Strait of Malacca that turned its location into a global hub for shipping, trade and finance.",
+  "industries": [
+   "Finance and wealth management",
+   "Semiconductors and electronics",
+   "Petrochemicals and refining",
+   "Shipping and port logistics",
+   "Biomedical manufacturing"
+  ],
+  "exports": [
+   "Integrated circuits",
+   "Refined petroleum",
+   "Gold",
+   "Pharmaceuticals",
+   "Financial and business services"
+  ],
+  "notes": [
+   "Singapore became independent in 1965 not by choice but because it was expelled from Malaysia after two years of union; it still imports much of its water from Johor across the causeway.",
+   "Land reclamation has enlarged the island by roughly a quarter since independence, using sand largely imported from neighbors, several of which later banned sand exports.",
+   "Around four in five residents live in public housing built by the Housing and Development Board, and ethnic quotas in each block are used to prevent enclaves.",
+   "Singapore has no natural fresh water to speak of, so it recycles wastewater into ultra-clean \"NEWater\" and runs large desalination plants."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Singapore is one of the world's richest economies per head, a free-trading hub that combines one of the busiest container ports, a leading oil-refining and petrochemical cluster on Jurong Island, and a financial center that manages vast offshore wealth. Manufacturing, especially semiconductors and pharmaceuticals, remains significant thanks to state incentives. Temasek and GIC, the state investment funds, own stakes across the economy and around the world. Changi Airport and Singapore Airlines anchor aviation. Strengths are rule of law, low taxes and skilled workers; vulnerabilities include total dependence on global trade, high costs, land scarcity, an ageing population and reliance on foreign labor."
+    },
+    {
+     "title": "People and society",
+     "text": "Citizens and permanent residents are mostly Chinese, with large Malay and Indian minorities, and the state manages ethnic relations closely through housing quotas, recognized languages and multiracial holidays. A large share of the population consists of foreigners, from high-earning professionals to construction workers from South Asia and domestic helpers from Indonesia and the Philippines. English is the language of work and schooling, with each child also learning a \"mother tongue\". Fertility is among the lowest in the world and the population is ageing rapidly. Hawker centers, where cheap street food is sold under one roof, are a shared national institution recognized by UNESCO. Public order is strict and crime very low."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Singapore is a parliamentary republic with a largely ceremonial elected president. The People's Action Party has won every general election since 1959, aided by electoral boundaries, a strong record of governance and restrictions on press and protest, though opposition parties have gained seats in recent elections. Government is known for technocratic competence and low corruption. The country is a founding member of ASEAN, a close security partner of the United States (whose navy uses its facilities) while maintaining strong economic ties with China. It conscripts young men for national service and spends heavily on defense."
+    },
+    {
+     "title": "How it got here",
+     "text": "The island was a minor trading post when Stamford Raffles of the British East India Company established a free port in 1819. It grew into the hub of the Straits Settlements, drawing Chinese and Indian migrants. Japan's capture of Singapore in 1942 was a historic British defeat. After self-government in 1959 under Lee Kuan Yew's People's Action Party, Singapore merged with Malaysia in 1963 but was expelled in 1965 amid ethnic and political tension. With few resources, the new state courted multinational manufacturers, built mass public housing, and later moved into finance and high technology, becoming rich within a generation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "608",
+  "name": "Philippines",
+  "official": "Republic of the Philippines",
+  "status": "sovereign",
+  "capital": {
+   "name": "Manila",
+   "lon": 120.98,
+   "lat": 14.6
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Filipino (Tagalog)",
+   "English",
+   "Cebuano",
+   "Ilocano",
+   "Hiligaynon"
+  ],
+  "religions": "Catholicism ~79%, other Christian ~10% (incl. Iglesia ni Cristo), Islam ~6%",
+  "currency": "Philippine peso (PHP)",
+  "line": "A young, English-speaking archipelago of over 7,000 islands whose economy leans on overseas workers' remittances and call centers, and which confronts China at sea.",
+  "industries": [
+   "Business process outsourcing and call centers",
+   "Electronics assembly and semiconductors",
+   "Remittance-driven consumer services",
+   "Nickel and copper mining",
+   "Coconut, banana and rice farming",
+   "Shipping crews and seafaring"
+  ],
+  "exports": [
+   "Integrated circuits and electronic components",
+   "Nickel ore",
+   "Coconut oil",
+   "Bananas",
+   "IT and business process services"
+  ],
+  "notes": [
+   "The Philippines is one of the world's largest suppliers of seafarers; Filipinos make up a large share of crews on the world's merchant ships.",
+   "It is the only predominantly Christian country in Asia apart from Timor-Leste, and one of only two countries (with the Vatican) where divorce remains illegal for most citizens; Muslims can divorce under Sharia courts.",
+   "In 2016 an international arbitral tribunal at The Hague ruled in a case brought by the Philippines that China's \"nine-dash line\" claim had no legal basis; China rejects the ruling.",
+   "The jeepney, a brightly decorated shared minibus descended from surplus US Army jeeps left after the Second World War, is still the backbone of urban transport, though the government is pushing to phase out older vehicles."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The Philippine economy is driven by consumption, fueled by remittances from millions of Filipinos working abroad as nurses, domestic workers, seafarers and engineers, from the Gulf to Hong Kong and the United States. Business process outsourcing, centered on Metro Manila and Cebu, employs well over a million people answering calls and handling back-office work for foreign firms, an industry now exposed to AI automation. Electronics assembly in export zones south of Manila is the largest goods export. The country is a leading producer of nickel ore, mostly shipped to China and Indonesia. Agriculture remains a large employer but is unproductive, and the Philippines is one of the world's biggest rice importers. Weak infrastructure, high power costs and restrictions on foreign ownership have held back manufacturing."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is young and growing, though fertility has fallen sharply in recent years. Dozens of Austronesian languages are spoken; Tagalog-based Filipino and English are official, and Cebuano dominates in the Visayas and much of Mindanao. Metro Manila is one of the world's most densely populated urban areas, with severe traffic and large informal settlements. Catholicism and family ties shape daily life, from fiestas to the long Christmas season that starts in September. Spanish and American influences show in names, food and a love of basketball. Muslim communities are concentrated in western Mindanao and the Sulu archipelago. Inequality is high, and a few dynasties dominate land, business and politics in many provinces."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Philippines has a US-style presidential system with a single six-year presidential term, a bicameral Congress and an elected vice president chosen separately, sometimes from a rival camp. Politics revolves around personalities and family dynasties rather than strong parties. The Bangsamoro Autonomous Region in Muslim Mindanao, created in 2019 under a peace deal with the Moro Islamic Liberation Front, has its own parliament. A communist insurgency persists at low level. The country is a US treaty ally and has expanded American access to its bases, while confrontations with Chinese coast guard vessels at Scarborough Shoal and Second Thomas Shoal are frequent. It is a founding member of ASEAN."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spain claimed the islands after Magellan's arrival in 1521 and ruled for more than three centuries, spreading Catholicism and linking Manila to Mexico through the galleon trade. A revolution in 1896 led to a declaration of independence in 1898, but Spain ceded the islands to the United States after the Spanish-American War, and a bloody Philippine-American War followed. American rule brought English-language schooling and a path to self-government. Japanese occupation in the Second World War devastated Manila, and independence came in 1946. Ferdinand Marcos ruled under martial law from 1972 until the 1986 People Power revolution restored democracy, which has since seen coups attempted, presidents ousted and a hard-line anti-drug campaign under scrutiny by the International Criminal Court."
+    }
+   ]
+  }
+ },
+ {
+  "id": "408",
+  "name": "North Korea",
+  "official": "Democratic People's Republic of Korea",
+  "status": "sovereign",
+  "capital": {
+   "name": "Pyongyang",
+   "lon": 125.75,
+   "lat": 39.03
+  },
+  "government": "Totalitarian one-party state under hereditary dictatorship",
+  "languages": [
+   "Korean"
+  ],
+  "religions": "Officially atheist; state ideology of Juche; small, tightly controlled Buddhist and Christian communities, Cheondoism",
+  "currency": "North Korean won (KPW)",
+  "line": "A nuclear-armed hereditary dictatorship, ruled by the same family since 1948, that is among the most isolated and tightly controlled societies on earth.",
+  "industries": [
+   "Coal and mineral mining",
+   "Military and munitions production",
+   "Agriculture (rice, maize, potatoes)",
+   "Textiles and garment processing",
+   "Fishing",
+   "Cyber theft and overseas labor"
+  ],
+  "exports": [
+   "Wigs and false eyelashes",
+   "Coal and iron ore (banned by UN sanctions)",
+   "Seafood (banned by UN sanctions)",
+   "Munitions (illicit, to Russia)",
+   "Electricity"
+  ],
+  "notes": [
+   "North Korea uses its own calendar era, Juche, which counts years from 1912, the birth year of founder Kim Il Sung, alongside the Gregorian year.",
+   "Because UN sanctions ban most of its exports, its largest legal export to China has become wigs and false eyelashes made from imported hair.",
+   "State-linked hackers are believed to have stolen billions of dollars in cryptocurrency, including a theft of about 1.5 billion dollars from the exchange Bybit in 2025, a major source of foreign currency.",
+   "North Korea has sent thousands of troops to fight for Russia against Ukraine in the Kursk region, its first major overseas combat deployment since the Vietnam War era."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "North Korea has a centrally planned economy that collapsed after the Soviet Union ended subsidized oil and trade, triggering a famine in the 1990s that killed hundreds of thousands. Since then, informal markets (jangmadang) have become the real source of food and goods for most families, tolerated and periodically squeezed by the state. Heavy UN sanctions since 2016-17 ban exports of coal, iron, seafood and textiles and cap oil imports, leaving China as the dominant trading partner and smuggling widespread. The regime earns hard currency from cybercrime, overseas workers, ship-to-ship transfers and, since 2023, arms and troops supplied to Russia. Electricity shortages, poor farm productivity and chronic food insecurity persist."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is ethnically Korean and almost entirely Korean-speaking. Society is organized by songbun, a hereditary class system that ranks families by their ancestors' loyalty to the regime and determines access to Pyongyang, education and jobs. Pyongyang, home to the elite, has new high-rise districts, while rural areas suffer shortages and stunting. Movement within the country requires permission, foreign media is criminalized, and political prisoners are held in a network of camps. Everyday life involves mandatory work units, ideological study and mass mobilization. Smuggled South Korean dramas circulate widely despite severe penalties. Tens of thousands have defected, mostly via China, to settle in South Korea."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Power is concentrated in the Kim family and the Workers' Party of Korea, with a personality cult around three generations of leaders. The ideology of Juche (self-reliance) and the military-first policy have given way to a doctrine of simultaneous nuclear and economic development. North Korea withdrew from the Non-Proliferation Treaty in 2003, conducted six nuclear tests between 2006 and 2017 and has tested long-range missiles capable of reaching the United States. In 2024 it abandoned the goal of peaceful reunification and declared South Korea its principal enemy. China is its treaty ally and economic lifeline, and a 2024 mutual defense treaty with Russia has deepened military cooperation."
+    },
+    {
+     "title": "How it got here",
+     "text": "Korea was a Japanese colony from 1910 to 1945, after which the Soviet Union occupied the north. With Soviet backing, the former guerrilla Kim Il Sung became leader of the new Democratic People's Republic in 1948 and invaded the South in 1950; the war ended in 1953 with armistice lines near the 38th parallel. The North outpaced the South economically into the 1960s with Soviet and Chinese aid, but stagnated thereafter. Kim Il Sung's death in 1994 was followed by famine under his son Kim Jong Il, who pursued nuclear weapons. Power passed to a third generation in 2011, completing the world's only communist hereditary succession."
+    }
+   ]
+  }
+ },
+ {
+  "id": "496",
+  "name": "Mongolia",
+  "official": "Mongolia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Ulaanbaatar",
+   "lon": 106.92,
+   "lat": 47.92
+  },
+  "government": "Semi-presidential parliamentary republic",
+  "languages": [
+   "Mongolian (Khalkha)",
+   "Kazakh"
+  ],
+  "religions": "Tibetan Buddhism ~52%, no religion ~40%, Islam ~3% (Kazakhs), shamanism ~3%, Christianity ~1%",
+  "currency": "Mongolian tugrik (MNT)",
+  "line": "A vast, sparsely populated steppe democracy squeezed between Russia and China, where mining booms coexist with a living tradition of nomadic herding.",
+  "industries": [
+   "Coal mining",
+   "Copper and gold mining",
+   "Livestock herding (sheep, goats, horses, cattle, camels)",
+   "Cashmere processing",
+   "Construction"
+  ],
+  "exports": [
+   "Coal",
+   "Copper concentrate",
+   "Gold",
+   "Iron ore",
+   "Cashmere"
+  ],
+  "notes": [
+   "Mongolia is the most sparsely populated sovereign country in the world, yet nearly half its people live in a single city, Ulaanbaatar, often called the coldest national capital on earth.",
+   "Livestock outnumber people by more than twenty to one, and a harsh winter disaster known as a dzud can kill millions of animals in a single season.",
+   "Oyu Tolgoi in the South Gobi is one of the world's largest copper and gold deposits, mined largely underground in a partnership between the government and Rio Tinto.",
+   "The traditional vertical Mongolian script, written top to bottom, was replaced by Cyrillic under Soviet influence in the 1940s; the government plans to use both in official documents."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Mining dominates exports and government revenue. Huge coal deposits at Tavan Tolgoi and the Oyu Tolgoi copper-gold mine, both in the Gobi near the Chinese border, ship almost all their output to China, making Mongolia acutely dependent on Chinese demand and border crossings. This leads to boom-and-bust cycles, inflation and currency swings, and the country has needed IMF bailouts. Herding remains a way of life for a large minority, and Mongolia is the world's second-largest producer of raw cashmere after China. Landlocked, it relies on rail links through Russia and China to reach the sea. Corruption scandals around coal exports and the management of state mining firms are a constant political issue."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are Khalkha Mongols, with a Kazakh Muslim minority in the far western province of Bayan-Ölgii. Around a quarter of households still herd livestock, moving between seasonal pastures and living in gers (yurts). Ulaanbaatar has absorbed waves of migrants from the countryside, many living in sprawling ger districts without piped water, and in winter coal stoves make its air among the most polluted in the world. The Naadam festival every July celebrates the \"three manly games\" of wrestling, horse racing and archery. Literacy is high and women outnumber men in universities. Buddhism, suppressed under communism, revived after 1990 alongside shamanic practices."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Mongolia has been a multiparty democracy since 1990, a rarity in its region. A directly elected president shares power with a prime minister and a unicameral parliament, the State Great Khural, whose powers were strengthened by constitutional changes in 2019 and 2023 that also enlarged it. Governments change frequently amid coalition disputes and protests over corruption. Sandwiched between Russia and China, Mongolia follows a \"third neighbor\" policy of building ties with the United States, Japan, South Korea, the EU and India. It has declared itself a nuclear-weapon-free zone and contributes troops to UN peacekeeping."
+    },
+    {
+     "title": "How it got here",
+     "text": "Genghis Khan united the Mongol tribes in 1206 and his successors built the largest contiguous land empire in history, stretching from Korea to Hungary. After the empire fragmented, Mongolia fell under the Qing dynasty in the 17th century. When the Qing collapsed in 1911, Outer Mongolia declared independence, and with Soviet help a communist Mongolian People's Republic was proclaimed in 1924, while Inner Mongolia remained part of China. Purges in the 1930s killed tens of thousands, including many Buddhist monks. As a Soviet satellite it was collectivized and urbanized. Peaceful protests in 1990 brought multiparty elections, followed by a painful transition to a market economy and later a mining boom."
+    }
+   ]
+  }
+ },
+ {
+  "id": "458",
+  "name": "Malaysia",
+  "official": "Malaysia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kuala Lumpur",
+   "lon": 101.69,
+   "lat": 3.14
+  },
+  "government": "Federal parliamentary constitutional monarchy with a rotating elected king",
+  "languages": [
+   "Malay",
+   "English",
+   "Chinese (Mandarin, Hokkien, Cantonese)",
+   "Tamil",
+   "Iban and other indigenous languages"
+  ],
+  "religions": "Islam ~64%, Buddhism ~19%, Christianity ~9%, Hinduism ~6%",
+  "currency": "Malaysian ringgit (MYR)",
+  "line": "A multiethnic federation split between the Malay Peninsula and northern Borneo, a key node in global chip supply chains and a major palm oil producer.",
+  "industries": [
+   "Semiconductor packaging and testing",
+   "Palm oil",
+   "Oil and liquefied natural gas",
+   "Electrical and electronic manufacturing",
+   "Rubber gloves and rubber products",
+   "Data centers"
+  ],
+  "exports": [
+   "Integrated circuits",
+   "Refined petroleum",
+   "Liquefied natural gas",
+   "Palm oil",
+   "Rubber gloves"
+  ],
+  "notes": [
+   "Malaysia's king is elected every five years from among the hereditary rulers of nine Malay states, a rotation system unique in the world.",
+   "Penang has been a hub for chip assembly and testing since Intel opened a plant there in 1972, and Malaysia handles a large share of the world's semiconductor back-end work.",
+   "Malaysia is one of the world's largest palm oil producers, together with Indonesia supplying most of the global market.",
+   "Kuala Lumpur's Petronas Towers were the world's tallest buildings from 1998 to 2004; the city's Merdeka 118 tower, completed in 2023, is now the second-tallest building in the world."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Malaysia is an upper-middle-income economy that diversified from tin and rubber into manufacturing and energy. Penang and Kulim are hubs for semiconductor assembly and testing, and Johor has become a magnet for data centers serving Singapore and the AI boom. Petronas, the state oil company, contributes heavily to government finances from offshore fields off Sabah, Sarawak and Terengganu. Plantations of oil palm cover large parts of Borneo and the peninsula, raising deforestation concerns in Europe. Malaysia also leads in rubber gloves. Challenges include a middle-income trap, dependence on low-wage foreign workers, race-based economic policies that critics say breed inefficiency, and a fiscal burden from fuel subsidies that the government is cutting back."
+    },
+    {
+     "title": "People and society",
+     "text": "Malays and other indigenous groups, collectively Bumiputera, form about seven in ten citizens; Chinese Malaysians about a fifth and Indian Malaysians, mostly Tamil, under a tenth. In Sabah and Sarawak on Borneo, indigenous peoples such as the Iban, Kadazan-Dusun and Bidayuh are majorities. Ethnicity shapes language, religion, schooling and politics: Malays are by law Muslim, while Chinese and Tamil vernacular schools persist alongside national ones. Food culture blends these traditions, from nasi lemak to char kway teow and roti canai. The Klang Valley around Kuala Lumpur is the main urban region, with Penang and Johor Bahru other key centers. Millions of migrants from Indonesia, Bangladesh, Nepal and Myanmar work in plantations, factories and construction."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Malaysia is a federation of 13 states and three federal territories, with a parliamentary system and a constitutional monarch elected from the hereditary sultans. Islam is the religion of the federation, and Sharia courts handle family law for Muslims. For six decades the Barisan Nasional coalition, led by UMNO, ruled until a corruption scandal over the 1MDB state fund helped bring its defeat in 2018; politics has since been fragmented, with shifting coalitions and growing support for the Islamist party PAS. Sabah and Sarawak push for greater autonomy. Malaysia is a founding member of ASEAN, claims parts of the Spratlys, and balances economic ties with China against security links with the West."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Malacca Sultanate, founded around 1400, controlled the strait and spread Islam across the region until the Portuguese captured Malacca in 1511, followed by the Dutch. Britain gradually took the Straits Settlements and the Malay states from the late 18th century, importing Chinese labor for tin mines and Indian labor for rubber estates, which created today's ethnic mix. Japan occupied the region from 1941 to 1945, and a communist insurgency, the Malayan Emergency, followed. Malaya became independent in 1957 and joined Sabah, Sarawak and Singapore to form Malaysia in 1963; Singapore left in 1965. Race riots in 1969 led to the New Economic Policy favoring Malays, and rapid industrialization followed from the 1980s."
+    }
+   ]
+  }
+ },
+ {
+  "id": "418",
+  "name": "Laos",
+  "official": "Lao People's Democratic Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Vientiane",
+   "lon": 102.63,
+   "lat": 17.97
+  },
+  "government": "Communist one-party socialist republic",
+  "languages": [
+   "Lao",
+   "Hmong",
+   "Khmu",
+   "French",
+   "English"
+  ],
+  "religions": "Theravada Buddhism ~65%, folk and animist religion ~30%, Christianity ~2%",
+  "currency": "Lao kip (LAK)",
+  "line": "Southeast Asia's only landlocked country, a one-party state betting on Mekong hydropower and a Chinese-built railway, now burdened by heavy debt.",
+  "industries": [
+   "Hydropower and electricity exports",
+   "Copper and gold mining",
+   "Agriculture (rice, cassava, bananas, rubber)",
+   "Timber",
+   "Tourism",
+   "Special economic zones and casinos"
+  ],
+  "exports": [
+   "Electricity",
+   "Gold",
+   "Copper",
+   "Rubber",
+   "Cassava and bananas"
+  ],
+  "notes": [
+   "Laos is the most heavily bombed country per person in history: the United States dropped over two million tonnes of ordnance during a secret campaign from 1964 to 1973, and unexploded cluster bomblets still kill and maim people.",
+   "The Laos-China Railway, opened in 2021, links Vientiane to Kunming through mountains via dozens of tunnels, but its debt has added to the country's financial strain.",
+   "The Plain of Jars in Xieng Khouang province is scattered with thousands of large stone jars, made over a thousand years ago and probably used in funerary rites; it became a UNESCO World Heritage site in 2019.",
+   "Laos has been called the \"battery of Southeast Asia\" because dams on the Mekong and its tributaries generate electricity mainly for export to Thailand."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Laos is a lower-middle-income economy that has borrowed heavily, much of it from China, to build dams, power lines and the railway to Kunming, betting that electricity exports and transit trade would pay the bill. Debt service now consumes much of government revenue, the kip has lost much of its value, and inflation hit painful levels in 2022-23. Mining of copper and gold, plantations leased to foreign investors and special economic zones, including the Golden Triangle zone on the Mekong known for casinos and alleged scam centers, bring revenue but limited jobs. Most people still farm rice, often by subsistence. Hydropower expansion has displaced villages and harmed downstream fisheries in Cambodia and Vietnam."
+    },
+    {
+     "title": "People and society",
+     "text": "The ethnic Lao, living mostly in Mekong lowlands, form around half the population; dozens of other groups include the Khmu in the uplands and the Hmong in the northern mountains. Laos is among the least urbanized countries in Asia, with Vientiane, Savannakhet, Pakse and Luang Prabang the main towns. Theravada Buddhism is central to lowland life; the morning alms round of monks in Luang Prabang is a well-known ritual. Many young Lao work in Thailand, whose language is closely related and whose television is widely watched. The population is young, though fertility is falling. Malnutrition, limited schooling in remote areas and unexploded ordnance remain serious problems."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Lao People's Revolutionary Party has ruled alone since 1975, with a National Assembly elected from party-approved candidates. Dissent, independent media and civil society are tightly restricted. Laos maintains a \"special relationship\" with Vietnam, its revolutionary patron, while China has become the largest lender and investor. Thailand is its main trading partner and buyer of electricity. It joined ASEAN in 1997 and chaired the bloc in 2024. Debates about dams on the Mekong strain relations with downstream neighbors through the Mekong River Commission."
+    },
+    {
+     "title": "How it got here",
+     "text": "The kingdom of Lan Xang, founded in 1353 with its capital at Luang Prabang, was one of the largest in Southeast Asia before splitting into rival kingdoms in the 18th century, which fell under Siamese domination. France took the territory east of the Mekong in 1893 and made it part of French Indochina, while many ethnic Lao remained in what is now northeastern Thailand. Independence came in 1953, followed by a civil war between the royal government and the communist Pathet Lao, entangled in the Vietnam War as the Ho Chi Minh Trail ran through eastern Laos. The communists took power in 1975 and abolished the monarchy. Market reforms began in 1986."
+    }
+   ]
+  }
+ },
+ {
+  "id": "392",
+  "name": "Japan",
+  "official": "Japan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tokyo",
+   "lon": 139.69,
+   "lat": 35.69
+  },
+  "government": "Parliamentary constitutional monarchy",
+  "languages": [
+   "Japanese"
+  ],
+  "religions": "Shinto and Buddhism practiced together by most (often without formal affiliation), Christianity ~1%",
+  "currency": "Japanese yen (JPY)",
+  "line": "A rich, technologically advanced island nation and the world's oldest major society, where shrinking population and decades of low growth shape almost every policy debate.",
+  "industries": [
+   "Automobiles",
+   "Industrial machinery and robotics",
+   "Electronic components and semiconductor equipment",
+   "Chemicals and materials",
+   "Steel",
+   "Tourism and entertainment (anime, games)"
+  ],
+  "exports": [
+   "Motor vehicles and parts",
+   "Semiconductor manufacturing equipment",
+   "Integrated circuits",
+   "Machinery",
+   "Steel"
+  ],
+  "notes": [
+   "Japan has more people aged over 100 than almost any other country, and adult diapers have outsold baby diapers there since the early 2010s.",
+   "Its imperial house claims an unbroken line of emperors going back over 1,500 years, making it the oldest continuous hereditary monarchy in the world.",
+   "The Shinkansen bullet train has carried billions of passengers since 1964 without a single passenger fatality from a derailment or collision.",
+   "Japan sits where four tectonic plates meet and experiences around a fifth of the world's strongest earthquakes; the 2011 Tohoku earthquake and tsunami caused the Fukushima Daiichi nuclear disaster."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Japan is one of the world's largest economies, built on manufacturing excellence. Toyota, Honda and other carmakers lead global markets, and Japanese firms dominate niches such as semiconductor equipment, specialty chemicals, precision components and industrial robots. After a property and stock bubble burst around 1990, the country endured decades of stagnation and deflation, and public debt rose to the highest level among rich nations. Recent years brought a return of inflation, rising wages and the first interest rate rises in a generation, alongside a weak yen that fueled a tourism boom. Major challenges are a shrinking labor force, dependence on imported energy since the Fukushima shutdowns, and competition from China and South Korea in electronics and electric vehicles."
+    },
+    {
+     "title": "People and society",
+     "text": "Japan is one of the most ethnically homogeneous large countries, though small Ainu, Ryukyuan and Korean-Japanese communities exist, and foreign residents, many from China, Vietnam, the Philippines and Nepal, have reached record numbers as labor shortages force gradual opening to immigration. The Tokyo-Yokohama region is the world's largest metropolitan area, while rural towns and villages are emptying and millions of homes stand vacant. The population has been falling since around 2010. Social order, punctuality and low crime are notable. Long office hours, gender gaps in pay and leadership, and the pressure of conformity are widely debated. Most people mark life events with both Shinto and Buddhist rites."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Japan is a parliamentary democracy in which the emperor is a ceremonial symbol of the state. The Liberal Democratic Party has governed for almost all of the period since 1955, though factional funding scandals have weakened it and it has relied on coalition partners. Article 9 of the postwar constitution renounces war, but the Self-Defense Forces are among the world's best equipped, and Japan is doubling defense spending in response to China and North Korea. The US-Japan alliance is the cornerstone of its security, with major American bases in Okinawa. Japan disputes the Senkaku Islands with China, the southern Kurils with Russia and Takeshima/Dokdo with South Korea."
+    },
+    {
+     "title": "How it got here",
+     "text": "Japan developed under strong Chinese cultural influence but was ruled for centuries by military shoguns, the last of whom, the Tokugawa, largely closed the country from the 1630s. The arrival of US warships in 1853 led to the Meiji Restoration of 1868, a crash program of modernization that made Japan an industrial and colonial power, winning wars against China in 1895 and Russia in 1905 and annexing Korea in 1910. Militarism led to war in China and the Pacific, ending with the atomic bombings of Hiroshima and Nagasaki and surrender in 1945. Under US occupation Japan adopted a pacifist democratic constitution and then achieved a postwar economic miracle, becoming the world's second-largest economy until China overtook it in 2010."
+    }
+   ]
+  }
+ },
+ {
+  "id": "360",
+  "name": "Indonesia",
+  "official": "Republic of Indonesia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Jakarta",
+   "lon": 106.85,
+   "lat": -6.21
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Indonesian",
+   "Javanese",
+   "Sundanese",
+   "Madurese",
+   "Minangkabau"
+  ],
+  "religions": "Islam ~87%, Protestantism ~7%, Catholicism ~3%, Hinduism ~2% (mainly Bali), Buddhism ~1%",
+  "currency": "Indonesian rupiah (IDR)",
+  "line": "The world's largest archipelago state and most populous Muslim-majority country, a commodity giant trying to turn its nickel into an electric-vehicle battery industry.",
+  "industries": [
+   "Coal mining",
+   "Palm oil",
+   "Nickel mining and smelting",
+   "Oil, gas and petrochemicals",
+   "Textiles, footwear and garments",
+   "Automobile assembly"
+  ],
+  "exports": [
+   "Coal",
+   "Palm oil",
+   "Iron and steel (nickel pig iron and stainless steel)",
+   "Natural gas",
+   "Footwear and garments"
+  ],
+  "notes": [
+   "Indonesia holds the world's largest nickel reserves and banned raw nickel ore exports in 2020, forcing miners to build smelters at home, mostly with Chinese investment in Sulawesi and Halmahera.",
+   "The government is building a new capital, Nusantara, in East Kalimantan on Borneo, partly because Jakarta is sinking, in some districts by several centimeters a year, as groundwater is pumped out.",
+   "Indonesian, the national language, was deliberately chosen from Malay, a trade lingua franca, rather than Javanese, the language of the largest group, to avoid favoring one ethnic group.",
+   "Indonesia stretches roughly 5,000 km from Sumatra to Papua, about the distance from London to Baghdad, across three time zones."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Indonesia is Southeast Asia's largest economy, driven by domestic consumption and natural resources. It is the world's largest exporter of thermal coal and palm oil, and a dominant producer of nickel, used in stainless steel and battery materials, processed in vast industrial parks such as Morowali in Sulawesi. Policy promotes \"downstreaming\", requiring raw materials to be processed at home. Manufacturing of garments, footwear and cars, and a large digital economy led by firms such as GoTo, add breadth. Weaknesses include red tape, an economy concentrated on Java, environmental damage from mining and plantations, and costly state priorities such as a free school meals program and the new capital, which strain the budget."
+    },
+    {
+     "title": "People and society",
+     "text": "Indonesia has over 600 ethnic groups and hundreds of languages. The Javanese are the largest group, and Java, one of the most densely populated islands on earth, holds over half the population. Most people speak a regional language at home and Indonesian in school and public life. Islam is overwhelmingly Sunni and generally moderate, with mass organizations such as Nahdlatul Ulama and Muhammadiyah, though conservative piety has grown. Bali is mainly Hindu, and parts of North Sumatra, Papua and East Nusa Tenggara are Christian. Greater Jakarta is one of the world's largest urban areas. The population is relatively young, with a large working-age cohort the government hopes will drive growth."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Indonesia is the world's third-largest democracy, with a directly elected president limited to two five-year terms and a legislature elected by proportional representation. Since 1998 it has decentralized power to provinces and districts, and Aceh has special autonomy under Sharia. Critics see recent democratic backsliding, with growing military roles in civilian affairs and the weakening of the anti-corruption commission. Papua has a long-running independence insurgency. Indonesia is the largest member of ASEAN and hosts its secretariat in Jakarta, pursues a \"free and active\" non-aligned foreign policy, joined the BRICS group in 2025, and rejects China's claims to waters near the Natuna Islands."
+    },
+    {
+     "title": "How it got here",
+     "text": "The archipelago hosted Hindu-Buddhist empires such as Srivijaya in Sumatra and Majapahit in Java, and Islam spread through trade from the 13th century. The Dutch East India Company, attracted by spices from the Moluccas, gradually built an empire over three centuries. Japan occupied the islands from 1942, and Sukarno declared independence in 1945, which the Netherlands recognized in 1949 after a war. After an attempted coup in 1965, the army under Suharto carried out mass killings of hundreds of thousands of alleged communists and ruled for over three decades in the \"New Order\", which delivered growth and invaded East Timor. The 1997-98 Asian financial crisis brought Suharto down and opened the way to democracy."
+    }
+   ]
+  }
+ },
+ {
+  "id": "156",
+  "name": "China",
+  "official": "People's Republic of China",
+  "status": "sovereign",
+  "capital": {
+   "name": "Beijing",
+   "lon": 116.4,
+   "lat": 39.9
+  },
+  "government": "Communist one-party socialist republic",
+  "languages": [
+   "Mandarin (Standard Chinese)",
+   "Cantonese (Yue)",
+   "Wu (incl. Shanghainese)",
+   "Min",
+   "Uyghur, Tibetan and Zhuang"
+  ],
+  "religions": "Mostly no formal religion with folk practices and ancestor veneration, Buddhism ~15%, Christianity ~2-5%, Islam ~2%, Taoism",
+  "currency": "Renminbi, yuan (CNY)",
+  "line": "The world's largest manufacturing power, ruled by the Communist Party, now facing a property bust, an ageing population and rivalry with the United States.",
+  "industries": [
+   "Electronics and computer manufacturing",
+   "Electric vehicles and batteries",
+   "Steel, aluminum and cement",
+   "Machinery and industrial equipment",
+   "Solar panels and renewables equipment",
+   "Textiles and consumer goods"
+  ],
+  "exports": [
+   "Smartphones and computers",
+   "Electrical machinery and integrated circuits",
+   "Electric vehicles and batteries",
+   "Solar cells",
+   "Steel products"
+  ],
+  "notes": [
+   "Despite spanning five geographic time zones, the whole of China officially runs on Beijing time; in Xinjiang the sun can rise after 9 or 10 a.m., and many locals keep an unofficial local time.",
+   "China produces over half the world's steel, cement, solar panels and lithium-ion batteries, builds more ships and cars than any other country, and accounts for roughly half of the wind and solar capacity installed worldwide each year.",
+   "Its population peaked around 2021 and is now shrinking; the one-child policy, in force from 1980 to 2015, left a skewed sex ratio with tens of millions more men than women.",
+   "China has built the world's longest high-speed rail network, over 45,000 km, since its first dedicated line opened in 2008."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Since market reforms began in 1978, China has become the world's largest manufacturer and trader of goods, combining state-owned banks and industries with dynamic private firms such as Huawei, BYD, CATL and Tencent. Coastal hubs such as the Pearl River Delta, Shanghai and the Yangtze Delta, and increasingly inland cities such as Chongqing and Chengdu, drive output. China now leads in electric vehicles, batteries, solar panels and high-speed rail, and is a major lender abroad through the Belt and Road Initiative. A real-estate collapse since 2021, indebted local governments, weak consumer spending, youth unemployment and deflationary pressure weigh on growth, while US export controls on advanced chips and tariffs push a drive for technological self-reliance."
+    },
+    {
+     "title": "People and society",
+     "text": "The Han Chinese make up over 90 percent of the population; the state recognizes 55 minority nationalities, including Zhuang, Uyghurs, Hui, Manchu, Tibetans and Mongols, many in border regions. Most people now live in cities, and dozens of cities exceed several million inhabitants. The hukou household registration system still ties access to schools and welfare to birthplace, disadvantaging the hundreds of millions of rural migrants who built the cities. Society is ageing rapidly, and birth rates have dropped despite the end of birth limits. Education is intensely competitive, culminating in the gaokao exam. Daily life is shaped by digital super-apps such as WeChat and Alipay, alongside pervasive surveillance and censorship."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Communist Party of China controls the state, the army and society, with power concentrated in the party general secretary, the Politburo Standing Committee and the Central Military Commission; presidential term limits were abolished in 2018. The party has tightened control in Xinjiang, where mass detention of Uyghurs has drawn international condemnation, in Tibet, and in Hong Kong. China claims Taiwan as its territory and does not rule out force, and claims most of the South China Sea. It is a permanent member of the UN Security Council, a nuclear power with the world's largest navy by number of ships, Russia's main economic partner, and the principal strategic rival of the United States."
+    },
+    {
+     "title": "How it got here",
+     "text": "Imperial dynasties ruled for over two thousand years after unification under the Qin in 221 BC. The last, the Qing, was weakened in the 19th century by internal revolts and defeats by Western powers and Japan, the \"century of humiliation\", and fell in 1911. A republic followed, splintered by warlords, civil war between the Nationalists and Communists, and Japanese invasion. Mao Zedong's Communists won in 1949, and the Nationalists retreated to Taiwan. The Great Leap Forward caused a famine that killed tens of millions, and the Cultural Revolution brought a decade of upheaval. Deng Xiaoping's reforms from 1978, the suppression of the 1989 Tiananmen protests, and WTO entry in 2001 set the pattern of rapid growth under one-party rule."
+    }
+   ]
+  }
+ },
+ {
+  "id": "446",
+  "name": "Macao",
+  "official": "Macao Special Administrative Region of the People's Republic of China",
+  "status": "territory",
+  "capital": {
+   "name": "Macao",
+   "lon": 113.54,
+   "lat": 22.2
+  },
+  "government": "Special administrative region of China under \"one country, two systems\"",
+  "languages": [
+   "Cantonese",
+   "Mandarin",
+   "Portuguese",
+   "English"
+  ],
+  "religions": "Folk religion and Buddhism ~50%, no religion ~40%, Christianity ~7%",
+  "currency": "Macanese pataca (MOP)",
+  "line": "A former Portuguese colony, now a special administrative region of China and the world's largest gambling center by revenue.",
+  "industries": [
+   "Casino gaming",
+   "Tourism and hotels",
+   "Retail and luxury goods",
+   "Conventions and exhibitions",
+   "Financial services"
+  ],
+  "exports": [
+   "Gaming and tourism services",
+   "Garments and textiles",
+   "Watches and jewelry (re-exports)"
+  ],
+  "notes": [
+   "Macao is one of the most densely populated places on earth, and most of its land area is reclaimed; the Cotai strip of mega-casinos was built by filling in the sea between the islands of Taipa and Coloane.",
+   "It was the first and last European colony in China: the Portuguese settled in the 1550s and handed it back in December 1999, two years after Britain returned Hong Kong.",
+   "Macao's gaming revenue overtook that of Las Vegas in the mid-2000s, after the government ended a decades-long casino monopoly held by Stanley Ho.",
+   "Macanese cuisine, a fusion of Portuguese, Chinese, Malay and Indian flavors, and the creole Patuá language reflect four centuries of mixed settlement; the Portuguese egg tart is now its most famous snack."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Macao's economy rests overwhelmingly on casinos, which supply most government revenue and a large share of jobs. Six concessionaires, including American-owned Las Vegas Sands, Wynn and MGM, run mega-resorts on the Cotai Strip and the peninsula, with visitors coming mainly from mainland China. The model left it extremely exposed: pandemic border closures shrank the economy dramatically, and Beijing's crackdown on junket operators that brought high rollers and capital flight ended the VIP era. New concessions from 2023 oblige operators to invest in non-gaming attractions, and the neighboring Hengqin cooperation zone in Zhuhai is meant to diversify into finance, health and technology. Large fiscal reserves and a universal cash handout cushion residents."
+    },
+    {
+     "title": "People and society",
+     "text": "Almost all residents are ethnic Chinese, mostly Cantonese-speaking, many of them migrants or descendants of migrants from Guangdong and Fujian. A small Macanese community of mixed Portuguese and Asian descent and a few thousand Portuguese nationals remain, and many casino and domestic workers come from the Philippines and elsewhere. The historic center, with its mosaic-paved Senado Square, Baroque church ruins of St. Paul's and Chinese temples, is a UNESCO World Heritage site. Housing is cramped and expensive. Many residents cross daily to Zhuhai, where living costs are lower. Portuguese remains an official language used in law and signage, though few people speak it."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Macao is a special administrative region of China under the Basic Law, with its own currency, legal system based on Portuguese civil law, customs territory and immigration controls until 2049. A chief executive is chosen by a Beijing-aligned election committee, and only part of the Legislative Assembly is directly elected; in 2021 pro-democracy candidates were disqualified. Unlike Hong Kong, Macao passed national security legislation in 2009 without mass protest, and its politics are firmly pro-Beijing. It serves as China's platform for relations with Portuguese-speaking countries and is linked to Hong Kong and Zhuhai by a bridge across the Pearl River estuary."
+    },
+    {
+     "title": "How it got here",
+     "text": "Portuguese traders were allowed to settle at Macao in the 1550s, and it became a key link in trade between China, Japan, Southeast Asia and Europe, as well as a base for Jesuit missions. After Hong Kong's founding in 1841 eclipsed its port, Macao turned to gambling and the opium and coolie trades. Portugal declared it a colony in the 1840s, a status China formally accepted in 1887. Riots in 1966 effectively gave Beijing a veto over local affairs. After Portugal's 1974 revolution it offered to return Macao, and a 1987 agreement led to the handover on 20 December 1999. Liberalization of casinos in 2002 then produced an extraordinary boom."
+    }
+   ]
+  }
+ },
+ {
+  "id": "344",
+  "name": "Hong Kong",
+  "official": "Hong Kong Special Administrative Region of the People's Republic of China",
+  "status": "territory",
+  "capital": {
+   "name": "Hong Kong",
+   "lon": 114.16,
+   "lat": 22.28
+  },
+  "government": "Special administrative region of China under \"one country, two systems\"",
+  "languages": [
+   "Cantonese",
+   "English",
+   "Mandarin"
+  ],
+  "religions": "No religion and folk religion ~55%, Buddhism and Taoism ~25%, Christianity ~12%, Islam ~4%",
+  "currency": "Hong Kong dollar (HKD)",
+  "line": "A former British colony, since 1997 a special administrative region of China: a global financial center whose autonomy has been sharply curtailed since 2020.",
+  "industries": [
+   "Financial services and banking",
+   "Trading and logistics",
+   "Professional and business services",
+   "Tourism and retail",
+   "Real estate"
+  ],
+  "exports": [
+   "Re-exported electronics and integrated circuits",
+   "Gold",
+   "Financial services",
+   "Transport and logistics services"
+  ],
+  "notes": [
+   "The Hong Kong dollar has been pegged to the US dollar since 1983, with most banknotes issued by three commercial banks, HSBC, Standard Chartered and Bank of China, backed by US dollar reserves.",
+   "Despite its skyline, around three quarters of Hong Kong's land is countryside, and about 40 percent is protected as country parks, with hiking trails close to the city center.",
+   "Hong Kong has more skyscrapers than any other city in the world, and its housing is among the least affordable anywhere, with some residents living in subdivided flats and \"coffin cubicles\".",
+   "The territory's legal system is still based on English common law, and judges from other common-law countries have sat on its top court, though several resigned after 2020."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Hong Kong is a services economy built on finance, trade and its role as the main gateway between mainland China and the world. It has one of the largest stock exchanges, a leading venue for mainland Chinese companies raising capital, and is a hub for offshore renminbi business and wealth management. Its port, once the busiest in the world, has been overtaken by Shenzhen and Shanghai, but re-exports and logistics remain vital. Low and simple taxes, a free port and a convertible currency attract regional headquarters. The economy has struggled since the 2019 protests and the pandemic, with property prices falling, some multinationals relocating staff to Singapore and growing integration into the Greater Bay Area."
+    },
+    {
+     "title": "People and society",
+     "text": "Over nine in ten residents are ethnic Chinese, mostly Cantonese speakers with roots in Guangdong, plus large communities of Filipino and Indonesian domestic workers and South Asians. People are concentrated along Victoria Harbour on Hong Kong Island and Kowloon and in New Towns in the New Territories such as Sha Tin and Tuen Mun. Life expectancy is among the highest in the world, but fertility is among the lowest. Since 2020 hundreds of thousands have emigrated, many to Britain under a special visa for holders of British National (Overseas) status, while new talent schemes draw mainland migrants. Cantonese pop culture, dim sum and the MTR metro are emblems of the city."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Hong Kong is a special administrative region of China promised a high degree of autonomy under the Basic Law until 2047, with its own currency, courts, customs and immigration. After mass pro-democracy protests in 2019, Beijing imposed a National Security Law in 2020 and overhauled elections so that only \"patriots\" can stand, sharply reducing directly elected seats. A local security law followed in 2024. Opposition parties have disbanded, prominent activists have been jailed, and independent newspapers such as Apple Daily closed. The United States ended Hong Kong's special trade status. It retains membership of the WTO and APEC in its own right as \"Hong Kong, China\"."
+    },
+    {
+     "title": "How it got here",
+     "text": "Britain seized Hong Kong Island in 1841 during the First Opium War, added Kowloon in 1860, and leased the New Territories for 99 years in 1898. The free port grew as a trading entrepot, and refugees fleeing civil war and communism after 1949 brought capital and labor that built a manufacturing boom. From the 1980s factories moved across the border to Shenzhen while Hong Kong became a financial center. The approaching end of the lease led to the 1984 Sino-British Joint Declaration, and sovereignty passed to China on 1 July 1997. Disputes over democracy produced protests in 2003, the Umbrella Movement of 2014 and the much larger 2019 movement, after which Beijing asserted direct control."
+    }
+   ]
+  }
+ },
+ {
+  "id": "116",
+  "name": "Cambodia",
+  "official": "Kingdom of Cambodia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Phnom Penh",
+   "lon": 104.92,
+   "lat": 11.56
+  },
+  "government": "Constitutional monarchy, dominant-party state",
+  "languages": [
+   "Khmer",
+   "Cham",
+   "Vietnamese",
+   "Chinese",
+   "English"
+  ],
+  "religions": "Theravada Buddhism ~97%, Islam ~2% (Cham), Christianity <1%",
+  "currency": "Cambodian riel (KHR); US dollar widely used",
+  "line": "A fast-growing garment and tourism economy still shaped by the Khmer Rouge genocide, ruled by one party since the 1980s and closely tied to China.",
+  "industries": [
+   "Garments, footwear and travel goods",
+   "Tourism (Angkor)",
+   "Rice and cassava farming",
+   "Construction and real estate",
+   "Bicycle and electronics assembly",
+   "Fishing (Tonle Sap)"
+  ],
+  "exports": [
+   "Garments and knitwear",
+   "Footwear",
+   "Travel goods and handbags",
+   "Rice",
+   "Bicycles"
+  ],
+  "notes": [
+   "The US dollar circulates alongside the riel for everyday purchases, with change under a dollar often given in riel notes; ATMs typically dispense dollars.",
+   "The Tonle Sap lake swells to several times its dry-season size each monsoon because the Tonle Sap River reverses direction, pushed back by the swollen Mekong; it supports one of the world's largest freshwater fisheries.",
+   "Angkor Wat, built in the 12th century as a Hindu temple and later converted to Buddhist use, is the largest religious monument in the world and appears on Cambodia's national flag.",
+   "Huge online scam compounds, often staffed by trafficked foreigners forced to run fraud schemes, have been documented in towns such as Sihanoukville, drawing international sanctions and crackdowns."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Cambodia's economy has grown fast for most of the past three decades on garment exports, tourism, construction and farming. Factories around Phnom Penh, many Chinese-owned, sew clothes and shoes for Western brands and employ hundreds of thousands, mostly young women. Angkor and the coast draw tourists. Chinese investment poured into Sihanoukville, transforming it into a casino town before a 2019 online gambling ban left half-built towers. Agriculture, especially rice, still employs many. The economy is heavily dollarized, limiting monetary policy. The EU partly withdrew trade preferences in 2020 over human rights, and US tariffs threaten the garment model, while land grabs, deforestation and the Funan Techo canal project are contested."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethnic Khmer make up about nine in ten people, with Cham Muslims, ethnic Vietnamese, Chinese and highland minorities in the northeast. The population is young, because the Khmer Rouge years killed so many of the older generations, and most people still live in villages across the central plains around the Mekong and Tonle Sap. Phnom Penh is growing rapidly with new high-rises. Buddhism is central to village life through pagodas and festivals such as Khmer New Year and the Water Festival. Many Cambodians work in Thailand, South Korea and Malaysia. Healthcare and schooling have improved but remain weak in rural areas, and land mines still contaminate parts of the northwest."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Cambodia is formally a constitutional monarchy with an elected parliament, but the Cambodian People's Party controls all branches of government. The main opposition party was dissolved by the courts in 2017, and its successor was barred from the 2023 election; independent media have been closed. Power passed from a long-serving prime minister to his son in 2023, while the father remains Senate president and party leader. Cambodia is one of China's closest partners in Southeast Asia, and a Chinese-funded upgrade of the Ream naval base on the Gulf of Thailand worries the United States. A border dispute with Thailand over temple areas led to deadly clashes in 2025. It is a member of ASEAN."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Khmer Empire, ruling from Angkor between the 9th and 15th centuries, dominated much of mainland Southeast Asia. After its decline Cambodia was squeezed between Siam and Vietnam until France made it a protectorate in 1863. Independence came in 1953 under King Norodom Sihanouk. Spillover from the Vietnam War, including heavy US bombing, and a 1970 coup led to civil war, won by the communist Khmer Rouge in 1975. Under Pol Pot cities were emptied and around 1.5 to 2 million people died from execution, starvation and forced labor. Vietnam invaded in 1979 and installed a new government, and civil war continued until the 1991 Paris Peace Agreements and UN-run elections in 1993 restored the monarchy."
+    }
+   ]
+  }
+ },
+ {
+  "id": "104",
+  "name": "Myanmar",
+  "official": "Republic of the Union of Myanmar",
+  "status": "sovereign",
+  "capital": {
+   "name": "Naypyidaw",
+   "lon": 96.13,
+   "lat": 19.75
+  },
+  "government": "Military-led government after the 2021 coup; contested by armed resistance",
+  "languages": [
+   "Burmese",
+   "Shan",
+   "Karen",
+   "Rakhine",
+   "Chin and Kachin languages"
+  ],
+  "religions": "Theravada Buddhism ~88%, Christianity ~6%, Islam ~4%, animism and Hinduism ~2%",
+  "currency": "Myanmar kyat (MMK)",
+  "line": "Torn by civil war since the military seized power in 2021, Myanmar is fragmented between the junta and dozens of ethnic armies and resistance forces.",
+  "industries": [
+   "Rice and pulses farming",
+   "Natural gas",
+   "Garments",
+   "Jade, gemstones and rare earth mining",
+   "Timber",
+   "Opium and methamphetamine (illicit)"
+  ],
+  "exports": [
+   "Natural gas",
+   "Garments",
+   "Rice and beans",
+   "Rare earths and tin",
+   "Jade"
+  ],
+  "notes": [
+   "Myanmar has overtaken Afghanistan at times as the world's largest source of opium, much of it grown in Shan State, part of the Golden Triangle where it meets Thailand and Laos.",
+   "The military moved the capital in 2005 from Yangon to the purpose-built city of Naypyidaw, with highways up to 20 lanes wide that are largely empty.",
+   "Kachin State's mines near Hpakant produce most of the world's high-quality jadeite, much of it smuggled to China, and Myanmar has become a major supplier of heavy rare earths.",
+   "The Shwedagon Pagoda in Yangon, covered in gold leaf and topped with thousands of diamonds and rubies, is the country's most sacred Buddhist site."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Myanmar is one of Asia's poorest economies, and conflict since 2021 has caused a deep contraction, high inflation, a collapsing kyat and widespread electricity shortages. Before the coup, a decade of opening had brought foreign investment in telecoms, garments and energy; many Western firms have since left. Offshore gas fields piped to Thailand and China remain a key earner for the junta. Agriculture, especially rice and pulses, employs most workers. Much mining of jade, gold, tin and rare earths occurs in areas run by ethnic armed groups, feeding a war economy. Opium cultivation has surged, and scam centers along the Thai border became notorious before crackdowns in 2025. A severe earthquake near Mandalay in March 2025 compounded the damage."
+    },
+    {
+     "title": "People and society",
+     "text": "The Bamar (Burman) majority lives mainly in the central Irrawaddy valley, surrounded by a horseshoe of highlands home to the Shan, Karen, Kachin, Chin, Mon, Rakhine and many other groups; the state officially recognizes 135 ethnic groups. Yangon is the commercial center and Mandalay the cultural heart of the north. The Rohingya, a Muslim minority in Rakhine State denied citizenship, were driven out in a 2017 military campaign that the UN has described as having genocidal intent; around a million live in camps in Bangladesh. Since the coup, millions have been internally displaced, conscription has driven young people abroad, and many work in Thailand."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "In February 2021 the military overthrew the elected National League for Democracy government and detained its leaders. Mass protests turned into armed resistance by People's Defense Forces allied with the opposition National Unity Government and ethnic armies; in late 2023 an offensive by the Three Brotherhood Alliance captured large areas of northern Shan State. The junta held a staged election in phases from December 2025, widely dismissed as illegitimate. ASEAN has barred junta leaders from its summits. China, which has pipelines and investments through Myanmar to the Bay of Bengal, and Russia, a key arms supplier, are its main backers. The situation remains highly fluid."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Bagan kingdom unified the Irrawaddy valley in the 11th century, and later the Toungoo and Konbaung dynasties built powerful states. Britain annexed Burma in three wars between 1824 and 1885 and ruled it as part of British India until 1937. Independence came in 1948, quickly followed by ethnic insurgencies. General Ne Win's 1962 coup led to decades of isolation under the \"Burmese Way to Socialism\". A 1988 uprising was crushed, and the military ignored the NLD's 1990 election victory and kept Aung San Suu Kyi under house arrest for years. A military-drafted 2008 constitution enabled a partial transition, with the NLD governing from 2016 until the 2021 coup."
+    }
+   ]
+  }
+ },
+ {
+  "id": "096",
+  "name": "Brunei",
+  "official": "Nation of Brunei, the Abode of Peace (Brunei Darussalam)",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bandar Seri Begawan",
+   "lon": 114.94,
+   "lat": 4.89
+  },
+  "government": "Absolute monarchy (sultanate)",
+  "languages": [
+   "Malay",
+   "English",
+   "Chinese",
+   "Iban and other indigenous languages"
+  ],
+  "religions": "Islam ~80% (Sunni, official), Buddhism ~8%, Christianity ~7%, indigenous beliefs",
+  "currency": "Brunei dollar (BND), at par with the Singapore dollar",
+  "line": "A small, oil-rich Islamic sultanate on the north coast of Borneo, where the monarch rules with full executive authority and citizens pay no income tax.",
+  "industries": [
+   "Crude oil production",
+   "Liquefied natural gas",
+   "Oil refining and petrochemicals",
+   "Government services",
+   "Aquaculture and halal food"
+  ],
+  "exports": [
+   "Liquefied natural gas",
+   "Refined petroleum products",
+   "Crude oil",
+   "Organic chemicals (methanol)",
+   "Fertilizers (urea)"
+  ],
+  "notes": [
+   "Brunei consists of two separate pieces of land divided by the Malaysian district of Limbang in Sarawak; a bridge opened in 2020 now links the two parts across Brunei Bay.",
+   "The Brunei dollar and Singapore dollar have been interchangeable at par since 1967, and both are legal tender in each other's country.",
+   "Kampong Ayer, a cluster of villages built on stilts over the Brunei River in the capital, has been inhabited for centuries and was once home to most of the population.",
+   "Over half of Brunei's land is still covered by tropical rainforest, including the Ulu Temburong National Park, reachable only by boat or canopy walkway."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil and gas account for most of Brunei's exports and government revenue, produced largely by Brunei Shell Petroleum, a joint venture between the government and Shell, from fields near Seria and offshore. The LNG plant at Lumut has shipped gas to Japan and other Asian buyers since the 1970s. Wealth funds the welfare state, with free healthcare and education, subsidized housing and fuel, and no personal income tax. Declining reserves are the core vulnerability, and the government has sought diversification through a Chinese-built refinery and petrochemical complex on Pulau Muara Besar, aquaculture and halal products. Most citizens work for the state, and the private sector remains small."
+    },
+    {
+     "title": "People and society",
+     "text": "Malays make up about two thirds of the population, with a substantial Chinese community, many of whom are long-term residents without citizenship, and indigenous groups such as the Iban and Dusun. Large numbers of foreign workers come from Indonesia, the Philippines, Malaysia and South Asia. Most people live in the Brunei-Muara district around Bandar Seri Begawan and in the oil towns of Seria and Kuala Belait. The state ideology of Melayu Islam Beraja (Malay Islamic Monarchy) shapes schooling and public life. Alcohol sales are banned and public celebration of Christmas is restricted for Muslims. Living standards are high, and life is quiet by regional standards."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The sultan is head of state and government, also serving as prime minister, defense minister, finance minister and foreign minister, and rules by decree under emergency powers in force since 1962. There are no national elections; the Legislative Council is appointed. In 2019 Brunei fully introduced a Sharia penal code including severe corporal and capital punishments, drawing international criticism, though it has declared a moratorium on the death penalty. Brunei is a member of ASEAN and the Commonwealth, keeps a battalion of British Gurkhas, and claims part of the South China Sea, though it presses its claims quietly."
+    },
+    {
+     "title": "How it got here",
+     "text": "In the 15th and 16th centuries the Bruneian Sultanate controlled much of the coast of Borneo and parts of the southern Philippines. It declined under pressure from European powers, and in the 19th century ceded territory to the White Rajahs of Sarawak and to British North Borneo, shrinking to its present size. It became a British protectorate in 1888. Oil was discovered at Seria in 1929. A 1962 revolt by the Brunei People's Party, which had won elections, was put down with British troops, and emergency rule began. Brunei declined to join Malaysia in 1963, partly over oil revenues and the sultan's status, and gained full independence from Britain in 1984."
+    }
+   ]
+  }
+ },
+ {
+  "id": "158",
+  "name": "Taiwan",
+  "official": "Republic of China (Taiwan)",
+  "status": "disputed",
+  "capital": {
+   "name": "Taipei",
+   "lon": 121.56,
+   "lat": 25.03
+  },
+  "government": "Semi-presidential republic",
+  "languages": [
+   "Mandarin",
+   "Taiwanese Hokkien",
+   "Hakka",
+   "Formosan languages"
+  ],
+  "religions": "Buddhism and Taoism mixed with folk religion ~70%, no religion ~14%, Christianity ~5%, I-Kuan Tao ~2%",
+  "currency": "New Taiwan dollar (TWD)",
+  "line": "A self-governing democracy that makes most of the world's advanced chips; it is claimed by the People's Republic of China, which has never ruled it.",
+  "industries": [
+   "Semiconductor manufacturing",
+   "Electronics and computer hardware (contract assembly)",
+   "Petrochemicals and plastics",
+   "Machinery and machine tools",
+   "Bicycles and precision components"
+  ],
+  "exports": [
+   "Integrated circuits",
+   "Computers and servers",
+   "Electronic components",
+   "Machinery",
+   "Plastics and chemicals"
+  ],
+  "notes": [
+   "TSMC, headquartered at Hsinchu Science Park, manufactures the large majority of the world's most advanced chips, used by Apple, Nvidia and others.",
+   "Only about a dozen states, including the Holy See, formally recognize Taiwan; most others, including the United States, maintain unofficial relations through representative offices.",
+   "Taiwan competes in the Olympics as \"Chinese Taipei\" under a special flag and anthem, a compromise reached in 1981.",
+   "In 2019 Taiwan became the first place in Asia to legalize same-sex marriage."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Taiwan is a high-income, export-driven economy and the hub of global semiconductor manufacturing. TSMC dominates contract chipmaking, and firms such as MediaTek design chips, while Foxconn, Quanta and others assemble iPhones, servers and AI hardware, largely in mainland China, Southeast Asia and Mexico. The AI server boom has driven exports to record highs. Small and medium firms making machine tools, bicycles and components remain important, especially around Taichung. Vulnerabilities include dependence on imported energy, water stress, an ageing workforce, and the concentration of critical chip production on an island under military threat; investment in TSMC plants in Arizona, Japan and Germany partly reflects that risk."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are Han Chinese, divided historically into Hoklo (Hokkien-speaking), Hakka and the families of those who arrived with the Nationalists after 1949; indigenous Austronesian peoples, whose languages are related to Malay and Polynesian, make up about 2 percent. Most live on the densely populated western plains in Taipei, New Taipei, Taichung, Tainan and Kaohsiung, while the mountainous east is sparsely settled. A majority now identify as Taiwanese rather than Chinese. Fertility is among the lowest in the world. Night markets, convenience stores, temple festivals and a dense high-speed rail and metro network shape daily life, and Taiwan is known for strong civic participation."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Taiwan is governed by the Republic of China constitution, with a directly elected president, a premier and a legislature. Politics divides between the Democratic Progressive Party, which stresses a separate Taiwanese identity, and the Kuomintang, which favors closer ties with Beijing; recent governments have faced a legislature controlled by the opposition. The People's Republic of China claims Taiwan, has not renounced force, and stages frequent large military exercises around the island. Taiwan controls Taiwan, Penghu, Kinmen, Matsu and some South China Sea islets. The United States does not formally recognize it but sells it arms under the Taiwan Relations Act. It is excluded from the UN."
+    },
+    {
+     "title": "How it got here",
+     "text": "Austronesian peoples lived on the island for thousands of years before Dutch and Spanish outposts in the 17th century. The Ming loyalist Koxinga expelled the Dutch in 1662, and the Qing annexed Taiwan in 1683, encouraging Han settlement from Fujian and Guangdong. Japan took the island in 1895 and developed its infrastructure. After 1945 the Republic of China took over; the February 28 Incident of 1947 saw thousands killed, and in 1949 Chiang Kai-shek's Nationalist government retreated to Taiwan after losing the civil war. Martial law lasted until 1987. Export-led industrialization turned Taiwan into an \"Asian Tiger\", and democratization brought the first direct presidential election in 1996."
+    }
+   ]
+  }
+ }
+]

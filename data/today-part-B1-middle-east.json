@@ -1,0 +1,1184 @@
+[
+ {
+  "id": "887",
+  "name": "Yemen",
+  "official": "Republic of Yemen",
+  "status": "sovereign",
+  "capital": {
+   "name": "Sanaa",
+   "lon": 44.21,
+   "lat": 15.35
+  },
+  "government": "Divided: internationally recognised presidential council based in Aden vs Houthi (Ansar Allah) authorities in Sanaa",
+  "languages": [
+   "Arabic",
+   "Mehri",
+   "Soqotri"
+  ],
+  "religions": "Islam ~99% (Sunni Shafi'i ~60-65%, Zaydi Shia ~35%)",
+  "currency": "Yemeni rial (YER), with separate old and new banknotes circulating in Houthi and government areas",
+  "line": "The Arab world's poorest country, split since 2014-15 between the Houthi movement in the populous northwest and a fractious Saudi- and UAE-backed government coalition.",
+  "industries": [
+   "Subsistence agriculture and herding",
+   "Remittances from the Gulf",
+   "Crude oil and gas (largely halted)",
+   "Fishing",
+   "Qat cultivation",
+   "Coffee"
+  ],
+  "exports": [
+   "Crude petroleum (when flowing)",
+   "Fish and shellfish",
+   "Scrap metal",
+   "Coffee"
+  ],
+  "notes": [
+   "Coffee's trade name 'mocha' comes from the Red Sea port of Mocha, which shipped Yemeni beans to the world in the 16th-18th centuries before Dutch and French plantations broke its monopoly.",
+   "Qat, a mildly stimulant leaf chewed at daily afternoon gatherings, takes a large share of irrigated farmland and groundwater, which helps explain why Sanaa is among the world's capitals most at risk of running dry.",
+   "The island of Socotra was cut off long enough to evolve hundreds of endemic species, including the umbrella-shaped dragon's blood tree.",
+   "The mud-brick tower houses of Shibam in Hadramawt, some rising over a dozen storeys, earned it the nickname 'Manhattan of the desert'."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Yemen was poor before the war, relying on modest oil and gas exports from Marib and Shabwa and on remittances from workers in Saudi Arabia. A decade of conflict has collapsed output, split the central bank between Aden and Sanaa, and produced two competing versions of the rial with very different values. Oil exports from government areas stopped in late 2022 after Houthi drone strikes on export terminals, removing the government's main revenue. Most people now depend on remittances, small farming, fishing and humanitarian aid, and the country has one of the world's largest aid operations. Food is overwhelmingly imported through Hodeidah and Aden, so shipping disruptions in the Red Sea and currency swings translate directly into hunger. Scarce groundwater, overdrawn for qat and cities, is a long-term threat that outlasts the war."
+    },
+    {
+     "title": "People and society",
+     "text": "Yemenis are overwhelmingly Arab Muslims, divided roughly between Sunnis of the Shafi'i school in the south and Tihama coast and Zaydi Shia in the northern highlands, though the war is not simply sectarian. Tribal confederations such as the Hashid and Bakil remain powerful in the north. The population is very young and largely rural, scattered across thousands of mountain villages, while Sanaa, Aden, Taiz and Hodeidah are the main cities. In the far east, Mehri and Soqotri preserve ancient South Arabian languages distinct from Arabic. Millions have been internally displaced, schooling and health care have broken down in many areas, and cholera outbreaks have recurred. Afternoon qat chews remain the centre of social and political life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Two authorities claim to govern. The Houthis, a Zaydi revivalist movement aligned with Iran, hold Sanaa and the densely populated northwest. The recognised government, led by a Presidential Leadership Council formed in 2022, sits in Aden but is a loose alliance that includes the southern separatist Southern Transitional Council and other armed factions whose rivalries periodically turn violent. A Saudi-led coalition intervened in 2015; fighting along the front lines has largely frozen since a 2022 truce. Since late 2023 Houthi attacks on Red Sea shipping, declared in solidarity with Gaza, drew US, British and Israeli strikes and diverted global trade away from the Suez route. The war's settlement remains unresolved and fluid."
+    },
+    {
+     "title": "How it got here",
+     "text": "Ancient Yemen was Arabia Felix, home to the Sabaean kingdom of Marib and the frankincense trade. Zaydi imams ruled the northern highlands for over a millennium, while Britain held Aden from 1839. In 1962 a revolution overthrew the imamate and created North Yemen, and in 1967 the British left Aden, which became the Marxist People's Democratic Republic of South Yemen, the only communist state in the Arab world. The two unified in 1990, but the south lost a brief civil war in 1994 and resentment endured. The 2011 Arab Spring forced out the long-serving president; in 2014 the Houthis seized Sanaa, and the Saudi-led intervention of 2015 turned a domestic power struggle into a regional war."
+    }
+   ]
+  }
+ },
+ {
+  "id": "784",
+  "name": "United Arab Emirates",
+  "official": "United Arab Emirates",
+  "status": "sovereign",
+  "capital": {
+   "name": "Abu Dhabi",
+   "lon": 54.37,
+   "lat": 24.45
+  },
+  "government": "Federation of seven hereditary absolute monarchies",
+  "languages": [
+   "Arabic",
+   "English",
+   "Hindi/Urdu",
+   "Malayalam",
+   "Tagalog"
+  ],
+  "religions": "Islam ~75% (mostly Sunni), Christianity ~13%, Hinduism and others ~12% (largely among foreign residents)",
+  "currency": "UAE dirham (AED), pegged to the US dollar",
+  "line": "A federation of seven emirates where Abu Dhabi's oil wealth and Dubai's trade, aviation and finance hub support a population that is mostly foreign workers.",
+  "industries": [
+   "Crude oil and natural gas",
+   "Re-export trade and logistics",
+   "Aviation and tourism",
+   "Real estate and construction",
+   "Finance and sovereign wealth investment",
+   "Aluminium smelting"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Gold",
+   "Refined petroleum",
+   "Broadcasting and telephone equipment (re-exports)",
+   "Diamonds and jewellery"
+  ],
+  "notes": [
+   "Emirati citizens are only around a tenth of the population; the rest are foreign residents, with Indians the single largest group.",
+   "Dubai's own oil was always modest and has nearly run out, so the emirate built its fortune on Jebel Ali port, Emirates airline and Dubai International, one of the busiest airports for international passengers.",
+   "In 2021 the Hope probe made the UAE the first Arab country to reach Mars orbit, and the Barakah plant made it the first Arab state to generate nuclear power.",
+   "The country moved its official weekend from Friday-Saturday to Saturday-Sunday in 2022 to align with global markets."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Abu Dhabi holds almost all of the federation's oil, among the largest proven reserves in the world, and channels the revenue into sovereign funds such as ADIA and Mubadala that own assets on every continent. Dubai, with little oil, made itself the Gulf's trade and services hub: Jebel Ali is the largest port in the Middle East, free zones host tens of thousands of foreign firms, and Emirates and Etihad connect Europe, Asia and Africa. Sharjah and the northern emirates are poorer and more industrial. The state has pushed diversification into aluminium, tourism, logistics, renewable energy and artificial intelligence, and introduced VAT in 2018 and corporate tax in 2023. Vulnerabilities include dependence on hydrocarbons and imported labour, property cycles in Dubai, and reliance on desalinated water."
+    },
+    {
+     "title": "People and society",
+     "text": "Most residents are foreigners on renewable work visas: South Asians from India, Pakistan and Bangladesh dominate construction and services, alongside Filipinos, Egyptians, other Arabs and Western professionals. Citizens enjoy generous state employment, housing and welfare, and Emiratisation quotas push them into private-sector jobs. Over four-fifths of people live in the coastal cities of Dubai, Abu Dhabi and Sharjah, with Al Ain the main inland city. English is the everyday lingua franca of business and retail. Gender gaps among citizens have narrowed sharply, with women outnumbering men at universities. Migrant labour conditions, including the sponsorship system and summer heat, draw persistent international criticism, though reforms have loosened some restrictions."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The UAE is a federation of seven hereditary monarchies; the ruler of Abu Dhabi has always been president and the ruler of Dubai vice-president and prime minister. A Federal National Council, half chosen by a limited electorate, is advisory only, and political parties and dissent are not tolerated. Abroad the country punches far above its size: it intervened in Yemen and Libya, has deep economic stakes in the Horn of Africa and Sudan, and normalised relations with Israel under the 2020 Abraham Accords. It hosted the COP28 climate summit in 2023, balances close security ties with the United States against growing trade with China and India, and keeps a long-running claim to three Gulf islands held by Iran."
+    },
+    {
+     "title": "How it got here",
+     "text": "The coast was once known to the British as the Pirate Coast. From 1820 a series of truces turned the sheikhdoms into the Trucial States, under British protection that controlled their foreign affairs but left local rulers in place. Pearling sustained the economy until Japanese cultured pearls and the Depression ruined it in the 1930s. Oil was discovered in Abu Dhabi in 1958 and exports began in 1962. When Britain announced its withdrawal from east of Suez, six emirates formed the UAE in December 1971, and Ras al-Khaimah joined in 1972; Bahrain and Qatar chose independence. Oil revenue then paid for the rapid build-out of cities, ports and a citizen welfare state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "792",
+  "name": "Turkey",
+  "official": "Republic of Türkiye",
+  "status": "sovereign",
+  "capital": {
+   "name": "Ankara",
+   "lon": 32.85,
+   "lat": 39.93
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Turkish",
+   "Kurdish (Kurmanji, Zazaki)",
+   "Arabic"
+  ],
+  "religions": "Islam ~95-99% (mostly Sunni, with a large Alevi minority), small Christian and Jewish communities",
+  "currency": "Turkish lira (TRY)",
+  "line": "A large, industrialised NATO member straddling Europe and Asia, with a manufacturing base tied to the EU and an assertive foreign policy across its many neighbourhoods.",
+  "industries": [
+   "Automotive manufacturing",
+   "Textiles and clothing",
+   "Construction and contracting",
+   "Tourism",
+   "Steel and iron",
+   "Defence industry and drones"
+  ],
+  "exports": [
+   "Cars and vehicle parts",
+   "Clothing and textiles",
+   "Iron and steel",
+   "Machinery",
+   "Gold and jewellery"
+  ],
+  "notes": [
+   "Istanbul controls the Bosporus, the only sea route between the Black Sea and the Mediterranean, and the 1936 Montreux Convention lets Turkey restrict warship passage in wartime, which it invoked in 2022.",
+   "Turkish drones such as the Bayraktar TB2 became battlefield brands in Libya, Nagorno-Karabakh and Ukraine, turning Turkey into a significant arms exporter.",
+   "Göbekli Tepe near Şanlıurfa, a ring of carved stone pillars built around 9500 BC, predates Stonehenge by about six thousand years.",
+   "Turkey hosts the largest refugee population of any country, mostly Syrians who fled the civil war."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Turkey has a diversified, upper-middle-income economy built on manufacturing for European markets under a customs union with the EU since 1996. Bursa and Kocaeli make cars for European brands, while Istanbul, Izmir and the Anatolian Tiger cities such as Kayseri and Gaziantep produce textiles, appliances, steel and furniture. Turkish construction firms work across Russia, Central Asia, Africa and the Gulf, and tourism along the Aegean and Mediterranean coasts is among the world's largest. The economy's weakness is macroeconomic: unorthodox low-interest-rate policy drove a currency collapse and very high inflation from 2021 to 2023, followed by a sharp return to orthodox tightening. Heavy dependence on imported energy, a large current-account deficit and the 2023 earthquakes in the southeast are further strains."
+    },
+    {
+     "title": "People and society",
+     "text": "Turks form the majority, and Kurds, concentrated in the southeast around Diyarbakır but also in western cities, are the largest minority, perhaps a fifth of the population. Alevis, a heterodox Muslim tradition, number in the millions. Istanbul is by far the largest city and economic heart; Ankara, Izmir, Bursa and Antalya follow. Mass migration from the countryside since the 1950s made Turkey predominantly urban. Fertility has fallen below replacement and the population is ageing, while millions of Syrian, Afghan and other refugees have arrived. Society is polarised between secular and religious-conservative outlooks, a divide visible in debates over headscarves, education and alcohol. A large diaspora lives in Germany and elsewhere in Europe."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "A 2017 referendum replaced the parliamentary system with an executive presidency, concentrating power. Elections remain competitive but are held on an uneven field, with media consolidation and prosecutions of opposition politicians, journalists and Kurdish activists. Turkey is a NATO member with the alliance's second-largest army and a long-stalled EU candidate. It positions itself as a regional power: it has troops in northern Syria and Iraq, backed Azerbaijan, mediates between Russia and Ukraine, and has maritime disputes with Greece and Cyprus. The four-decade PKK insurgency moved toward an end in 2025, when the group announced it would disarm and dissolve."
+    },
+    {
+     "title": "How it got here",
+     "text": "Anatolia was the core of Byzantium until Seljuk Turks won at Manzikert in 1071. The Ottomans took Constantinople in 1453 and built an empire spanning three continents that slowly declined through the 19th century. Defeat in the First World War, the Armenian genocide and Greek-Turkish population exchanges reshaped the land's population. Mustafa Kemal Atatürk led the War of Independence and founded the republic in 1923, abolishing the caliphate, adopting the Latin alphabet and imposing secularism. Multi-party politics from 1950 were punctuated by military coups in 1960, 1971 and 1980, and a failed one in 2016. Since 2002 a religious-conservative party has dominated, reshaping the Kemalist state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "760",
+  "name": "Syria",
+  "official": "Syrian Arab Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Damascus",
+   "lon": 36.29,
+   "lat": 33.51
+  },
+  "government": "Transitional government under an interim constitution (since the fall of the Assad regime in December 2024)",
+  "languages": [
+   "Arabic",
+   "Kurdish",
+   "Armenian",
+   "Aramaic",
+   "Turkmen"
+  ],
+  "religions": "Islam ~87% (Sunni ~74%, Alawite ~10-12%, Druze ~3%), Christianity ~5-10%",
+  "currency": "Syrian pound (SYP)",
+  "line": "Emerging from a civil war that began in 2011, Syria is rebuilding under a transitional Islamist-led government after the Assad dynasty fell in December 2024.",
+  "industries": [
+   "Agriculture (wheat, cotton, olives)",
+   "Food processing",
+   "Textiles",
+   "Oil and gas (small, war-damaged)",
+   "Phosphate mining",
+   "Remittances"
+  ],
+  "exports": [
+   "Olive oil",
+   "Nuts and seeds",
+   "Spices (cumin, anise)",
+   "Phosphates",
+   "Captagon (illicit, during the war)"
+  ],
+  "notes": [
+   "Damascus and Aleppo both claim to be among the oldest continuously inhabited cities in the world.",
+   "During the war the amphetamine-type pill captagon became Syria's most lucrative export, an illicit trade worth more than all its legal exports combined.",
+   "Aleppo soap, made from olive and laurel oil, has been produced in the city for centuries and is thought to be an ancestor of Castile and Marseille soaps.",
+   "In the village of Maaloula, a dialect of Western Aramaic, close to the language spoken by Jesus, is still spoken."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Before 2011 Syria had a mixed economy based on farming in the Euphrates valley and Jazira, modest oil output in the northeast, textiles in Aleppo and growing tourism. Thirteen years of war destroyed infrastructure, emptied industrial zones, and shrank output to a fraction of its pre-war size, while sanctions cut the country off from international finance. The pound lost almost all its value and most of the population fell into poverty. Since the end of Assad's rule, the US, EU and UK have lifted most sanctions, Gulf states and Turkey have pledged investment, and electricity and reconstruction deals are under way, but the scale of rebuilding is enormous. Oil and the best farmland lie in the northeast, whose integration with Damascus remains unfinished."
+    },
+    {
+     "title": "People and society",
+     "text": "Syria was a mosaic: a Sunni Arab majority alongside Alawites on the coast around Latakia and Tartus, Druze in the southern Suwayda region, Christians of many churches, Kurds in the north, Ismailis, Turkmen and Armenians. The war killed hundreds of thousands and displaced roughly half the population; millions fled to Turkey, Lebanon, Jordan and Germany, and returns began after December 2024. Damascus, Aleppo, Homs and Hama are the main cities, many with heavily damaged districts. Sectarian violence after the regime's fall, including mass killings of Alawites on the coast in March 2025 and clashes in Suwayda, has heightened minority fears about the new order."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "An offensive led by Hayat Tahrir al-Sham, an Islamist group that had governed Idlib, toppled the Assad government in December 2024. A transitional administration adopted an interim constitution in 2025 setting a multi-year transition, with an indirectly selected legislature. Its authority is incomplete: the Kurdish-led Syrian Democratic Forces control much of the northeast under an agreement to merge into state institutions that is still being implemented, Druze factions resist in the south, and Israel has occupied a buffer zone beyond the Golan Heights, which it has held since 1967. Russia and Iran, Assad's backers, lost their positions, while Turkey, the Gulf states and the West have engaged the new authorities. The situation remains fluid."
+    },
+    {
+     "title": "How it got here",
+     "text": "Damascus was the capital of the Umayyad caliphate in the 7th-8th centuries. Ottoman rule lasted four centuries until 1918, after which France ruled Syria and Lebanon under a League of Nations mandate, splitting off Lebanon and ceding Alexandretta (Hatay) to Turkey. Independence came in 1946, followed by repeated coups and a brief union with Egypt (1958-61). The Baath Party seized power in 1963, and Hafez al-Assad took control in 1970, building a security state anchored in the Alawite minority; his son succeeded him in 2000. Peaceful protests in 2011 met violent repression and escalated into a multi-sided civil war involving ISIS, Kurdish forces, Russia, Iran and Turkey, ending with the regime's sudden collapse in 2024."
+    }
+   ]
+  }
+ },
+ {
+  "id": "682",
+  "name": "Saudi Arabia",
+  "official": "Kingdom of Saudi Arabia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Riyadh",
+   "lon": 46.72,
+   "lat": 24.71
+  },
+  "government": "Absolute monarchy",
+  "languages": [
+   "Arabic",
+   "English",
+   "Urdu",
+   "Hindi",
+   "Tagalog"
+  ],
+  "religions": "Islam ~93% (Sunni majority, Shia ~10-15% of citizens); Christians and Hindus among foreign workers",
+  "currency": "Saudi riyal (SAR), pegged to the US dollar",
+  "line": "The world's leading oil exporter and guardian of Islam's two holiest cities, now spending heavily to diversify its economy and loosen social rules under Vision 2030.",
+  "industries": [
+   "Crude oil and natural gas",
+   "Petrochemicals and plastics",
+   "Religious pilgrimage (Hajj and Umrah)",
+   "Construction and giga-projects",
+   "Mining (phosphate, aluminium, gold)",
+   "Tourism and entertainment"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Refined petroleum",
+   "Ethylene polymers",
+   "Other petrochemicals",
+   "Fertilisers"
+  ],
+  "notes": [
+   "Saudi Aramco is one of the most profitable companies on Earth, and the Ghawar field it operates is the largest conventional oil field ever found.",
+   "Women were allowed to drive only from 2018, and cinemas, banned for about 35 years, reopened the same year.",
+   "Saudi Arabia has no permanent rivers; much of its water comes from desalination plants and fossil aquifers that are being drained.",
+   "The kingdom is the only country named after its ruling family, the House of Saud."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil underwrites everything: Aramco's revenues fund public-sector jobs for most working citizens, subsidies and the vast Public Investment Fund. As OPEC's leading producer, the kingdom acts as the oil market's swing supplier, often cutting its own output to support prices. Petrochemical complexes at Jubail and Yanbu add value to crude and gas. Vision 2030, launched in 2016, aims to shift the economy toward tourism, entertainment, mining, logistics and manufacturing, with giga-projects such as NEOM and the Red Sea resorts, though several have been scaled back as costs mounted. Riyadh will host Expo 2030 and the 2034 football World Cup. VAT was introduced and later tripled. The main vulnerabilities remain oil-price swings and the challenge of creating private jobs for a young workforce."
+    },
+    {
+     "title": "People and society",
+     "text": "Citizens make up around three-fifths of residents; the rest are foreign workers, largely from South Asia, Egypt, the Philippines and Yemen, under a sponsorship system that has been partly reformed. Riyadh, Jeddah, Mecca, Medina and the Dammam-Dhahran-Khobar conurbation in the oil-rich Eastern Province hold most people, and the Shia minority is concentrated in the east around Qatif and al-Ahsa. Millions of pilgrims visit Mecca and Medina each year. Society has changed quickly since the late 2010s: the religious police lost their powers of arrest, concerts and mixed-gender venues appeared, and women's workforce participation has risen sharply. Political and religious speech, however, remains tightly controlled."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The king rules with the senior princes of the Al Saud family, without elected legislature or parties; an appointed Consultative Council advises. Power has been concentrated in the crown prince, who also serves as prime minister. Dissent is punished severely, and the 2018 killing of journalist Jamal Khashoggi in Istanbul damaged the kingdom's reputation. Saudi Arabia is a long-standing US security partner and a leader of the Gulf Cooperation Council, but it also trades heavily with China and coordinates oil policy with Russia in OPEC+. It led the 2015 intervention in Yemen, restored relations with Iran in a 2023 China-brokered deal, and has discussed normalisation with Israel conditional on a path to Palestinian statehood."
+    },
+    {
+     "title": "How it got here",
+     "text": "In 1744 Muhammad ibn Saud allied with the preacher Muhammad ibn Abd al-Wahhab, binding the family's power to a strict Islamic reform movement. Two earlier Saudi states rose and were crushed by Ottoman-Egyptian forces and rivals. Abdulaziz ibn Saud recaptured Riyadh in 1902, conquered the Hejaz with Mecca and Medina from the Hashemites in 1924-25, and proclaimed the Kingdom of Saudi Arabia in 1932. American geologists struck commercial oil at Dammam in 1938. The 1973 oil embargo and price boom brought immense wealth. The 1979 seizure of the Grand Mosque pushed the state toward religious conservatism, a course reversed from 2017 by a new generation of leadership."
+    }
+   ]
+  }
+ },
+ {
+  "id": "634",
+  "name": "Qatar",
+  "official": "State of Qatar",
+  "status": "sovereign",
+  "capital": {
+   "name": "Doha",
+   "lon": 51.53,
+   "lat": 25.29
+  },
+  "government": "Hereditary absolute monarchy (emirate)",
+  "languages": [
+   "Arabic",
+   "English",
+   "Hindi/Urdu",
+   "Malayalam",
+   "Nepali"
+  ],
+  "religions": "Islam ~65% (mostly Sunni), Hinduism ~15%, Christianity ~14%, Buddhism ~3% (largely among foreign workers)",
+  "currency": "Qatari riyal (QAR), pegged to the US dollar",
+  "line": "A small peninsula that sits on a share of the world's largest natural gas field, making it a top LNG exporter and an outsized diplomatic mediator.",
+  "industries": [
+   "Liquefied natural gas",
+   "Crude oil and condensate",
+   "Petrochemicals and fertilisers",
+   "Aviation (Qatar Airways)",
+   "Construction",
+   "Finance and sovereign investment"
+  ],
+  "exports": [
+   "Liquefied natural gas",
+   "Crude petroleum",
+   "Petroleum gases and condensate",
+   "Refined petroleum",
+   "Fertilisers"
+  ],
+  "notes": [
+   "The North Field it shares with Iran's South Pars is the largest natural gas reservoir known; Qatar is expanding its LNG capacity by more than half.",
+   "Citizens are only around a tenth of residents; most of the population are migrant workers, largely men from South Asia.",
+   "In 2022 Qatar became the first Arab and Muslim-majority country to host the football World Cup, building seven new stadiums.",
+   "During the 2017-2021 blockade by Saudi Arabia, the UAE, Bahrain and Egypt, Qatar airlifted thousands of dairy cows to build a domestic milk industry almost overnight."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Natural gas from the offshore North Field is liquefied at Ras Laffan and shipped to Asia and Europe, giving Qatar some of the highest incomes in the world. Long-term LNG contracts with Japan, Korea, China, India and, since the Ukraine war, European buyers provide stable revenue, and a major expansion due through the late 2020s will raise output substantially. The Qatar Investment Authority holds stakes in companies and landmarks such as Harrods, the Shard and Paris Saint-Germain. Qatar Airways and Hamad International Airport make Doha a transfer hub. Diversification into finance, education, media and tourism continues, but the economy rests on hydrocarbons and imported labour, and the domestic market is small."
+    },
+    {
+     "title": "People and society",
+     "text": "Almost everyone lives in and around Doha, with Al Rayyan and Al Wakrah effectively its suburbs. Qataris enjoy free utilities, state jobs, land grants and no income tax; most foreigners come from India, Nepal, Bangladesh, the Philippines, Egypt and Pakistan, creating a heavily male population. Labour conditions became an international issue before the World Cup, prompting reforms such as a minimum wage and relaxed exit-permit rules, though enforcement is uneven. Education City hosts branch campuses of several American and European universities. Local culture remains conservative and tribal ties matter; the official religious tradition is Wahhabi Sunni Islam, though applied more loosely than in Saudi Arabia."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The ruling Al Thani family governs; an advisory Shura Council became partly elected in 2021, but a 2024 referendum returned it to being fully appointed. Qatar hosts Al Udeid, the largest US air base in the Middle East, while keeping working relations with Iran and offices for groups such as Hamas and, earlier, the Afghan Taliban. That combination makes it a frequent mediator, notably in Gaza hostage and ceasefire talks and in Afghanistan. Al Jazeera, founded in Doha in 1996, extends its influence. Saudi Arabia, the UAE, Bahrain and Egypt blockaded Qatar from 2017 to 2021 over its foreign policy; ties have since been restored."
+    },
+    {
+     "title": "How it got here",
+     "text": "For centuries Qatar's people lived from pearling, fishing and herding, under shifting Bahraini, Ottoman and Saudi influence. The Al Thani emerged as leaders in the mid-19th century, and an 1868 agreement with Britain marked Qatar as separate from Bahrain. A British protectorate treaty followed in 1916. Oil was found at Dukhan in 1940, just as the pearl industry collapsed. Qatar declined to join the UAE and became independent in 1971. The decisive turn came after a 1995 palace takeover, when the new leadership bet on developing the North Field's gas through LNG, transforming a modest oil state into one of the richest countries per person."
+    }
+   ]
+  }
+ },
+ {
+  "id": "512",
+  "name": "Oman",
+  "official": "Sultanate of Oman",
+  "status": "sovereign",
+  "capital": {
+   "name": "Muscat",
+   "lon": 58.41,
+   "lat": 23.59
+  },
+  "government": "Absolute monarchy (sultanate)",
+  "languages": [
+   "Arabic",
+   "English",
+   "Balochi",
+   "Swahili",
+   "Hindi/Urdu"
+  ],
+  "religions": "Islam ~86% (Ibadi majority among citizens, Sunni and Shia minorities), Christianity ~6%, Hinduism ~6%",
+  "currency": "Omani rial (OMR), pegged to the US dollar",
+  "line": "A sultanate on the Arabian Sea and Strait of Hormuz known for neutral mediation, with less oil than its Gulf neighbours and a push to diversify.",
+  "industries": [
+   "Crude oil and natural gas",
+   "LNG",
+   "Petrochemicals and refining",
+   "Ports and logistics (Sohar, Duqm, Salalah)",
+   "Fishing",
+   "Tourism"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Liquefied natural gas",
+   "Refined petroleum",
+   "Iron and steel",
+   "Fertilisers"
+  ],
+  "notes": [
+   "Most Omanis follow Ibadism, a branch of Islam distinct from both Sunni and Shia, found in large numbers almost nowhere else.",
+   "Oman ruled Zanzibar and much of the Swahili coast; in the 19th century its sultan moved his capital to Zanzibar, and Swahili is still spoken in many Omani families.",
+   "Ancient falaj channels, some over a thousand years old, still carry groundwater by gravity to villages and date groves.",
+   "Dhofar in the south catches the khareef monsoon each summer, turning hills green, and its Boswellia trees have supplied frankincense since antiquity."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil and gas provide most government revenue, but Oman's reserves are smaller and costlier to extract than those of its neighbours, so it ran large deficits when prices fell in 2014 and 2020. Austerity, a VAT introduced in 2021 and higher prices have since restored the public finances, and Oman plans to become the first Gulf state to levy personal income tax on high earners. LNG from Sur supplies Asian buyers. Diversification centres on ports outside the Strait of Hormuz, especially Duqm, Sohar and Salalah, along with mining, fisheries, tourism and green hydrogen. Creating private jobs for young Omanis, and replacing foreign workers with nationals, is the central economic challenge."
+    },
+    {
+     "title": "People and society",
+     "text": "Omanis are mostly Arab, but centuries of maritime empire left Baloch, Swahili-speaking and South Asian-origin communities, and the Kumzari speakers of the Musandam peninsula and the Jibbali- and Mehri-speaking people of Dhofar keep their own languages. Foreign workers make up a large share of residents. The capital area around Muscat holds the largest concentration of people, followed by the Batinah coast, Salalah and the interior oasis towns such as Nizwa. Society is conservative but notably tolerant, with churches and Hindu temples operating openly. A young population and high unemployment among graduates led to protests in 2011 and 2021."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The sultan holds supreme executive and legislative authority, serving as prime minister and controlling defence and foreign affairs; a 2021 basic law created a crown prince for the first time to formalise succession. A partly elected consultative council offers limited input. Oman's foreign policy is defined by neutrality and discreet mediation: it kept relations with Iran, hosted secret US-Iran talks that led to the 2015 nuclear deal and later rounds in 2025, and talks with the Houthis in Yemen. It stayed out of the 2017 Gulf blockade of Qatar. It shares control of the Strait of Hormuz shipping lanes with Iran."
+    },
+    {
+     "title": "How it got here",
+     "text": "Omani sailors traded across the Indian Ocean for millennia. Portugal held Muscat from 1507 until the Ya'ariba imams expelled them in 1650 and built a maritime empire reaching East Africa. The Al Said dynasty, in power since 1744, ruled both Muscat and Zanzibar until they were split in 1861. In the 20th century the country became isolated and closed under a reclusive sultan, while a Marxist-backed rebellion in Dhofar flared. In 1970 a palace coup brought a new sultan who used newly flowing oil money to build roads, schools and hospitals, defeated the Dhofar insurgency by 1976 and ruled for nearly fifty years until his death in 2020."
+    }
+   ]
+  }
+ },
+ {
+  "id": "422",
+  "name": "Lebanon",
+  "official": "Lebanese Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Beirut",
+   "lon": 35.5,
+   "lat": 33.89
+  },
+  "government": "Parliamentary republic with sectarian power-sharing (confessionalism)",
+  "languages": [
+   "Arabic",
+   "French",
+   "English",
+   "Armenian"
+  ],
+  "religions": "Islam ~65% (Sunni and Shia roughly equal, Druze ~5%), Christianity ~33% (mainly Maronite, Greek Orthodox, Greek Catholic)",
+  "currency": "Lebanese pound (LBP), with the US dollar widely used",
+  "line": "A small, mountainous Mediterranean country whose sectarian power-sharing system has produced repeated paralysis, a historic financial collapse since 2019, and war with Israel in 2024.",
+  "industries": [
+   "Banking (much reduced)",
+   "Tourism and hospitality",
+   "Remittances from the diaspora",
+   "Agriculture (fruit, vegetables, wine)",
+   "Food processing",
+   "Jewellery"
+  ],
+  "exports": [
+   "Gold and jewellery",
+   "Precious stones",
+   "Food and fruit",
+   "Scrap metal",
+   "Chemicals"
+  ],
+  "notes": [
+   "Its president must be a Maronite Christian, the prime minister a Sunni Muslim and the speaker of parliament a Shia Muslim, under an unwritten 1943 pact.",
+   "No official census has been taken since 1932 because any new count could upset the sectarian balance of power.",
+   "The 2020 Beirut port explosion, caused by improperly stored ammonium nitrate, was one of the largest non-nuclear blasts on record.",
+   "The cedar on the flag recalls forests prized by Phoenicians, Egyptians and Solomon's builders; only small groves survive, such as the Cedars of God near Bsharri."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "For decades Lebanon lived on services: banks attracted diaspora deposits with high interest rates, financing a state that pegged the pound to the dollar and ran large deficits. In 2019 the scheme collapsed in what the World Bank called one of the worst economic crises since the mid-19th century. The pound lost almost all its value, depositors' savings were frozen, the state defaulted on its debt, and much of the middle class emigrated. The economy has partly re-dollarised and leans on remittances, tourism in Beirut, Byblos and the mountains, and farming in the Bekaa Valley. Reforms demanded by the IMF, including bank restructuring, have advanced slowly, and the 2024 war caused further heavy damage in the south and Beirut's southern suburbs."
+    },
+    {
+     "title": "People and society",
+     "text": "Lebanon's population is divided among eighteen officially recognised religious communities, with Sunnis concentrated in Beirut, Tripoli and Sidon, Shia in the south and Bekaa, Druze in the Chouf mountains and Christians in Mount Lebanon and east Beirut. Personal status matters such as marriage are governed by religious courts, so there is no civil marriage at home. The country hosts large numbers of Syrian refugees and long-settled Palestinian refugees who lack most civil rights. Education is multilingual, with French and English widely spoken. The diaspora, in Brazil, West Africa, Australia, France and North America, is several times larger than the resident population."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Power is shared among sects by fixed quotas for top posts and parliamentary seats, which ensures representation but entrenches patronage and frequent deadlock, including long periods without a president or cabinet. Hezbollah, a Shia party and militia backed by Iran, long held more military power than the state's army. Its war with Israel in 2023-24 ended in a November 2024 ceasefire after its leadership was killed; Israel has kept troops at several points in the south. A new president and government took office in 2025 and committed to bringing all weapons under state control, a process that remains contested. Saudi Arabia, France and the United States are key outside actors."
+    },
+    {
+     "title": "How it got here",
+     "text": "The coast was home to the Phoenician cities of Tyre, Sidon and Byblos. Under the Ottomans, Mount Lebanon became an autonomous Christian-Druze district after civil war in 1860. France created Greater Lebanon in 1920 by adding Muslim-majority coastal cities and the Bekaa, and independence came in 1943 with the sectarian National Pact. Beirut flourished as a banking and cultural capital until a civil war from 1975 to 1990 involving Palestinian factions, Syria and Israel. The 1989 Taif Agreement rebalanced power toward Muslims, Syria kept troops in the country until 2005, and Israel occupied the south until 2000. Hezbollah's growth, the 2006 war and the 2019 collapse followed."
+    }
+   ]
+  }
+ },
+ {
+  "id": "414",
+  "name": "Kuwait",
+  "official": "State of Kuwait",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kuwait City",
+   "lon": 47.98,
+   "lat": 29.38
+  },
+  "government": "Hereditary constitutional emirate; parliament suspended since 2024",
+  "languages": [
+   "Arabic",
+   "English",
+   "Hindi/Urdu",
+   "Malayalam",
+   "Tagalog"
+  ],
+  "religions": "Islam ~75% (citizens ~60-70% Sunni, ~30-35% Shia), Christianity ~18%, Hinduism and others (largely foreign residents)",
+  "currency": "Kuwaiti dinar (KWD), pegged to a currency basket",
+  "line": "A small oil-rich Gulf state with the world's highest-valued currency unit and, until 2024, the region's most powerful elected parliament.",
+  "industries": [
+   "Crude oil",
+   "Oil refining",
+   "Petrochemicals",
+   "Sovereign wealth investment",
+   "Banking",
+   "Shipping and logistics"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Refined petroleum",
+   "Petroleum gases",
+   "Ethylene polymers"
+  ],
+  "notes": [
+   "The Kuwaiti dinar is the highest-valued currency unit in the world.",
+   "Kuwait's sovereign fund, founded in 1953, is the oldest in the world and was crucial in financing the country in exile during the 1990-91 Iraqi occupation.",
+   "Retreating Iraqi forces set more than 600 Kuwaiti oil wells on fire in 1991; it took firefighters around eight months to put them all out.",
+   "Kuwait regularly records some of the highest air temperatures on Earth, with summer readings above 50 C."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Kuwait sits on very large oil reserves, chiefly the Burgan field, one of the largest in the world, and oil provides the overwhelming share of exports and government income. Most citizens work for the state, which provides housing, free health care, education and subsidised utilities, so public wages and subsidies absorb most of the budget. The Kuwait Investment Authority manages assets several times the size of the economy. Al-Zour, one of the largest refineries in the Middle East, came online in the 2020s. Kuwait has lagged its Gulf neighbours in diversification because parliament long resisted spending cuts, VAT and debt legislation, leaving it among the most oil-dependent economies anywhere."
+    },
+    {
+     "title": "People and society",
+     "text": "Kuwaiti citizens are a minority of residents; foreigners, mostly from India, Egypt, Bangladesh, the Philippines and Pakistan, dominate private employment and domestic work. Nearly everyone lives in the Kuwait City metropolitan area along the bay. Citizenship is closely guarded and the government has revoked it from tens of thousands in recent campaigns. Kuwait also has a large population of stateless Bidoon, long-term residents denied nationality. Diwaniyas, regular evening gatherings hosted by men in their homes, are central to social and political life. Kuwaiti women gained the vote in 2005, and the country is known for a relatively lively press and a strong theatre and television tradition."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Al Sabah family has ruled since the 18th century. The 1962 constitution created a National Assembly with real power to question ministers and block legislation, making Kuwait the most participatory Gulf monarchy, but chronic clashes between elected members and appointed cabinets led to repeated dissolutions. In May 2024 the emir suspended parliament and parts of the constitution for up to four years. Kuwait depends on the United States for its security, hosting several US bases, and generally pursues cautious, mediating diplomacy within the Gulf Cooperation Council. Its border with Iraq was demarcated by the UN after 1991."
+    },
+    {
+     "title": "How it got here",
+     "text": "Founded as a trading and pearling port in the 18th century by Bani Utbah clans, Kuwait had a deep natural harbour and the Al Sabah as rulers. Fearing Ottoman control, the ruler signed a protection treaty with Britain in 1899. Oil was discovered at Burgan in 1938, and exports after 1946 transformed the town into a welfare state. Kuwait became independent in 1961, and Iraq's claim to it was deterred by British and Arab troops. On 2 August 1990 Iraq invaded and annexed Kuwait; a US-led coalition expelled Iraqi forces in February 1991. The occupation and liberation still shape Kuwaiti identity and its reliance on Western security."
+    }
+   ]
+  }
+ },
+ {
+  "id": "400",
+  "name": "Jordan",
+  "official": "Hashemite Kingdom of Jordan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Amman",
+   "lon": 35.93,
+   "lat": 31.95
+  },
+  "government": "Constitutional monarchy with strong royal powers",
+  "languages": [
+   "Arabic",
+   "English",
+   "Circassian",
+   "Armenian"
+  ],
+  "religions": "Islam ~97% (Sunni), Christianity ~2%",
+  "currency": "Jordanian dinar (JOD), pegged to the US dollar",
+  "line": "A resource-poor kingdom that has stayed stable amid regional wars, absorbing waves of Palestinian, Iraqi and Syrian refugees and relying heavily on Western and Gulf aid.",
+  "industries": [
+   "Phosphate and potash mining",
+   "Fertilisers and chemicals",
+   "Garments (export zones)",
+   "Pharmaceuticals",
+   "Tourism",
+   "Remittances and services"
+  ],
+  "exports": [
+   "Garments",
+   "Potash and fertilisers",
+   "Phosphates",
+   "Pharmaceuticals",
+   "Gold and jewellery"
+  ],
+  "notes": [
+   "Jordan is one of the most water-scarce countries in the world and is building a large desalination and pipeline project to bring Red Sea water from Aqaba to Amman.",
+   "Its shoreline on the Dead Sea is the lowest dry land on Earth, and the sea's level is falling by around a metre a year as the Jordan River is diverted upstream.",
+   "Petra, the rock-cut Nabataean city, is the country's most visited site and drew a large share of foreign tourists before regional conflicts cut arrivals.",
+   "A large share of citizens are of Palestinian origin, and Jordan has granted citizenship to more Palestinian refugees than any other Arab state."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "With almost no oil and scarce water, Jordan earns its living from phosphate and potash mined from the desert and the Dead Sea, garments made in export zones for the US market, pharmaceuticals, tourism and remittances from Jordanians working in the Gulf. The port of Aqaba is its only outlet to the sea. Large inflows of foreign aid, especially from the United States, the EU and Gulf states, help cover chronic budget and trade deficits, and Jordan runs successive IMF programmes. Unemployment, particularly among young people and women, is persistently high. Energy and water are major vulnerabilities: Jordan buys gas from Israel, and a planned deal to swap Jordanian solar power for Israeli desalinated water was frozen after the Gaza war began."
+    },
+    {
+     "title": "People and society",
+     "text": "Jordanian society blends East Bank tribal families, who dominate the army and state, with a large population of Palestinian origin, prominent in business. Circassians and Chechens, settled by the Ottomans in the 19th century, and a long-standing Christian community add to the mix. Waves of refugees, from Palestine in 1948 and 1967, Iraq after 2003 and Syria after 2011, have repeatedly swelled the population, and the Zaatari camp became one of the largest refugee camps in the world. Most people live in the northwest highlands, in Amman, Zarqa and Irbid. Education levels are high, and the population is young."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The king appoints the government, can dissolve parliament and controls the army and foreign policy; an elected lower house has growing but limited influence, and reforms since 2022 aim to strengthen political parties. The Muslim Brotherhood was banned in 2025. Jordan made peace with Israel in 1994 and is a close US security partner, yet public sympathy for Palestinians runs deep and the Hashemite dynasty is the custodian of Muslim and Christian holy sites in Jerusalem. The kingdom positions itself as a stable buffer and mediator, working to keep the wars in Gaza, Syria and Iraq from spilling across its borders."
+    },
+    {
+     "title": "How it got here",
+     "text": "The land east of the Jordan River was home to the Nabataeans of Petra and the Roman cities of the Decapolis, including Jerash. After the Ottoman collapse, Britain created the Emirate of Transjordan in 1921 under the Hashemite Abdullah, son of the Sharif of Mecca who had led the Arab Revolt. Independence came in 1946. In the 1948 war Jordan took the West Bank and East Jerusalem, annexing them and absorbing refugees, but lost them to Israel in 1967. Conflict with Palestinian armed groups culminated in Black September in 1970, when the army expelled them. Jordan renounced its claim to the West Bank in 1988."
+    }
+   ]
+  }
+ },
+ {
+  "id": "376",
+  "name": "Israel",
+  "official": "State of Israel",
+  "status": "sovereign",
+  "capital": {
+   "name": "Jerusalem (status disputed; most embassies are in Tel Aviv)",
+   "lon": 35.21,
+   "lat": 31.77
+  },
+  "government": "Parliamentary republic (no written constitution; Basic Laws)",
+  "languages": [
+   "Hebrew",
+   "Arabic",
+   "Russian",
+   "English",
+   "Amharic"
+  ],
+  "religions": "Judaism ~73%, Islam ~18%, Christianity ~2%, Druze ~1.6%",
+  "currency": "Israeli new shekel (ILS)",
+  "line": "A high-tech, Jewish-majority state on the eastern Mediterranean whose conflict with the Palestinians and wars with neighbouring armed groups dominate its politics and global image.",
+  "industries": [
+   "Software and cybersecurity",
+   "Semiconductors and electronics",
+   "Defence and aerospace",
+   "Pharmaceuticals and medical devices",
+   "Diamond cutting and trading",
+   "Natural gas (offshore)"
+  ],
+  "exports": [
+   "Integrated circuits and electronics",
+   "Software and IT services",
+   "Cut diamonds",
+   "Defence equipment",
+   "Pharmaceuticals"
+  ],
+  "notes": [
+   "Israel has one of the highest densities of tech start-ups in the world, and firms such as Intel, Nvidia, Google and Microsoft run major research centres there.",
+   "Hebrew is the only example of a language revived from mainly liturgical and literary use to become the everyday mother tongue of millions.",
+   "Israel recycles most of its wastewater for agriculture, far more than any other country, and desalination now supplies most of its drinking water.",
+   "Ultra-Orthodox (Haredi) Jews have the highest birth rates in the developed world and have long been largely exempt from military service, a central political fault line."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Israel's economy is driven by technology: software, cybersecurity, chip design and manufacturing, and medical devices account for a large share of exports and output, clustered around Tel Aviv, Herzliya, Haifa and Jerusalem. Compulsory military service, especially intelligence units, feeds a pipeline of engineers and founders, and venture capital flows heavily into the sector. The discovery of the Tamar and Leviathan offshore gas fields from 2009 made the country an energy exporter to Egypt and Jordan. Weaknesses include high living costs, very expensive housing, low workforce participation among Haredi men and Arab women, and the fiscal and labour shocks of the war since October 2023, including reservist mobilisation and lost Palestinian labour."
+    },
+    {
+     "title": "People and society",
+     "text": "About three-quarters of citizens are Jewish, divided among Ashkenazi, Mizrahi and Sephardi, Ethiopian and former Soviet origins, and across a spectrum from secular to ultra-Orthodox. Arab citizens, around a fifth, are mostly Muslim, with Christian and Druze minorities, and live largely in the Galilee, the Triangle and the Negev, where Bedouin communities are concentrated. Most people live on the coastal plain between Tel Aviv and Haifa. Fertility is the highest in the OECD, so the population is young and growing. Society is split over religion and state, the role of the courts, settlements and the Palestinians, divisions sharpened by the 2023 judicial overhaul protests."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Israel is a parliamentary democracy with a single-chamber Knesset elected by nationwide proportional representation, producing fragmented coalitions. It has occupied the West Bank and East Jerusalem since 1967, building settlements considered illegal under international law by most states, a view Israel disputes; it annexed East Jerusalem and the Golan Heights, moves recognised by few countries. After the Hamas-led attack of 7 October 2023, Israel waged a long war in Gaza, fought Hezbollah in Lebanon and exchanged strikes with Iran; a US-brokered Gaza ceasefire took effect in October 2025. The war brought genocide proceedings at the International Court of Justice, which Israel rejects. The United States is its key ally; it has peace treaties with Egypt and Jordan and normalised ties with the UAE, Bahrain and Morocco in 2020."
+    },
+    {
+     "title": "How it got here",
+     "text": "Zionism, a 19th-century movement for a Jewish homeland, brought immigrants to Ottoman Palestine, and Britain's 1917 Balfour Declaration and subsequent mandate encouraged further settlement amid Arab opposition. After the Holocaust, the UN proposed partition in 1947; Israel declared independence in 1948 and won the ensuing war, during which most Palestinian Arabs fled or were expelled, an event Palestinians call the Nakba. Hundreds of thousands of Jews from Arab countries then arrived. The 1967 war brought the West Bank, Gaza, Sinai and Golan under Israeli control. Peace with Egypt in 1979 returned Sinai, the 1993 Oslo Accords created limited Palestinian self-rule, and Israel withdrew from Gaza in 2005."
+    }
+   ]
+  }
+ },
+ {
+  "id": "275",
+  "name": "Palestine",
+  "official": "State of Palestine",
+  "status": "disputed",
+  "capital": {
+   "name": "Ramallah (administrative seat; East Jerusalem is the declared capital)",
+   "lon": 35.2,
+   "lat": 31.9
+  },
+  "government": "Semi-presidential system under the Palestinian Authority, which administers parts of the West Bank; Gaza devastated by war and outside PA control",
+  "languages": [
+   "Arabic",
+   "Hebrew",
+   "English"
+  ],
+  "religions": "Islam ~93-98% (Sunni), Christianity ~1-2%, Samaritans and others",
+  "currency": "No national currency: Israeli new shekel (ILS) used, with Jordanian dinar and US dollar",
+  "line": "Recognised by most UN members but not by Israel or the United States; its West Bank is under Israeli occupation and Gaza was devastated by war from 2023.",
+  "industries": [
+   "Public administration and services",
+   "Agriculture (olives, citrus, dates)",
+   "Stone and marble quarrying",
+   "Construction",
+   "Work in Israel and settlements",
+   "Tourism (Bethlehem, Jericho)"
+  ],
+  "exports": [
+   "Building stone and marble",
+   "Olive oil",
+   "Furniture",
+   "Dates and vegetables",
+   "Iron and steel products"
+  ],
+  "notes": [
+   "Palestine is a non-member observer state at the UN; in 2025 France, the United Kingdom, Canada and Australia were among the countries that newly recognised it.",
+   "Under the Oslo Accords the West Bank is divided into Areas A, B and C, and Israel retains full control of Area C, about three-fifths of the territory.",
+   "Jericho is often cited as the oldest walled town in the world, and Hebron and Nablus have centuries-old traditions of glassblowing and olive-oil soap.",
+   "Israel collects customs and VAT on goods destined for the Palestinian Authority and transfers the revenue, giving it a lever over the PA's budget that it has repeatedly used."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The Palestinian economy is shaped by the occupation: Israel controls borders, most water, airspace, trade and the movement of people and goods, and the Paris Protocol of 1994 ties the territories to Israel in a customs union using the shekel. In the West Bank, income comes from public-sector salaries, farming, stone quarrying around Hebron, small manufacturing, services in Ramallah and Nablus, and wages from work in Israel and settlements. Gaza, under an Israeli and Egyptian blockade since 2007, was already impoverished before the war that began in October 2023 destroyed most of its buildings, farmland and infrastructure. Both territories depend heavily on donor aid, and the PA faces recurrent fiscal crises when tax transfers are withheld."
+    },
+    {
+     "title": "People and society",
+     "text": "Palestinians in the territories are overwhelmingly Sunni Muslim Arabs with an old Christian minority centred on Bethlehem, Ramallah and Jerusalem. A large share are descendants of refugees from 1948, registered with the UN agency UNRWA, and many still live in camps. Gaza, before the war, was among the most densely populated places on Earth, with a very young population; nearly all its residents have since been displaced, many repeatedly, and tens of thousands have been killed. Hebron, Nablus, Ramallah and East Jerusalem are the main West Bank cities, alongside hundreds of thousands of Israeli settlers. Literacy and university enrolment are high. A large diaspora lives in Jordan, Lebanon, Syria, the Gulf and the Americas."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The State of Palestine was declared in 1988 and is recognised by roughly three-quarters of UN members. The Palestine Liberation Organization represents Palestinians internationally, while the Palestinian Authority, dominated by Fatah, administers cities in the West Bank. Hamas won the 2006 legislative elections and seized Gaza in 2007; no national elections have been held since. Israel disputes Palestinian statehood claims, controls the West Bank militarily and expanded settlements, and after 7 October 2023 waged war against Hamas in Gaza. A ceasefire in October 2025 set out a framework for Gaza's governance and reconstruction, whose implementation remains uncertain. A negotiated two-state solution remains the stated international goal but is stalled."
+    },
+    {
+     "title": "How it got here",
+     "text": "After four centuries of Ottoman rule, Palestine became a British mandate in 1920, where Jewish immigration and Arab nationalism collided. The 1948 war that followed Israel's founding left Jordan holding the West Bank and Egypt administering Gaza, while some 700,000 Palestinians became refugees. Israel occupied both territories in 1967. The PLO waged an armed and diplomatic struggle from Jordan, Lebanon and Tunisia; the First Intifada in 1987 led to the 1993 Oslo Accords, which created the PA but deferred borders, Jerusalem, refugees and settlements. The collapse of talks in 2000, the Second Intifada, Israel's 2005 Gaza withdrawal and the Fatah-Hamas split set the stage for today's division."
+    }
+   ]
+  }
+ },
+ {
+  "id": "368",
+  "name": "Iraq",
+  "official": "Republic of Iraq",
+  "status": "sovereign",
+  "capital": {
+   "name": "Baghdad",
+   "lon": 44.36,
+   "lat": 33.31
+  },
+  "government": "Federal parliamentary republic with an autonomous Kurdistan Region",
+  "languages": [
+   "Arabic",
+   "Kurdish",
+   "Turkmen",
+   "Syriac (Neo-Aramaic)",
+   "Armenian"
+  ],
+  "religions": "Islam ~95-98% (Shia ~60-65%, Sunni ~30-35%), Christianity ~1%, Yazidis and Mandaeans",
+  "currency": "Iraqi dinar (IQD)",
+  "line": "A major oil producer in ancient Mesopotamia, rebuilding after dictatorship, invasion, sectarian war and ISIS, with power shared uneasily among Shia, Sunni and Kurdish parties.",
+  "industries": [
+   "Crude oil",
+   "Public sector employment",
+   "Agriculture (wheat, dates, barley)",
+   "Construction",
+   "Religious tourism (Karbala, Najaf)",
+   "Natural gas (underused, much flared)"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Refined petroleum",
+   "Dates",
+   "Gold",
+   "Petroleum gases"
+  ],
+  "notes": [
+   "Oil provides almost all of Iraq's export earnings and the great majority of government revenue, one of the highest levels of dependence anywhere.",
+   "Each year the Arbaeen pilgrimage brings many millions of Shia Muslims, many walking from Najaf and Basra, to Karbala in one of the largest annual gatherings on Earth.",
+   "The Mesopotamian Marshes, drained by Saddam Hussein in the 1990s and partly re-flooded after 2003, are a UNESCO site now threatened again by drought and upstream dams.",
+   "Iraq flares more gas than almost any other country while importing gas and electricity from Iran to keep the lights on."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Iraq holds some of the world's largest oil reserves, mostly in the south around Basra, and is OPEC's second-largest producer. Oil revenue pays the salaries of a vast public sector, which employs a large share of the workforce. The Kurdistan Region in the north produces its own oil, but exports through Turkey were halted from 2023 by an arbitration dispute and resumed only in 2025. Beyond oil, the private sector is weak, hampered by corruption, unreliable electricity, and decades of war. Summer power shortages provoke protests. Agriculture along the Tigris and Euphrates is squeezed by drought, salinity and dams in Turkey and Iran, making water scarcity one of Iraq's gravest long-term threats."
+    },
+    {
+     "title": "People and society",
+     "text": "Arabs form the large majority and Kurds a substantial minority concentrated in the north around Erbil and Sulaymaniyah. Shia Arabs dominate the south and Baghdad, Sunni Arabs the west and north around Anbar and Mosul. Turkmen, Assyrian and Chaldean Christians, Yazidis, Shabak and Mandaeans form smaller communities, several of which were devastated by ISIS, including the 2014 genocide against the Yazidis. The population is very young and growing fast, and Baghdad, Basra, Mosul and Erbil are the largest cities. Shia shrine cities Najaf and Karbala are centres of religious authority, and Najaf's senior clergy wield great moral influence."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The 2005 constitution created a federal parliamentary system in which, by convention, the prime minister is a Shia Arab, the president a Kurd and the speaker a Sunni Arab. Government formation involves long bargaining among blocs, and patronage and corruption are widespread; mass protests in 2019 forced a government's resignation. State-sanctioned Popular Mobilisation Forces, many aligned with Iran, hold significant power. Iraq balances between its two main partners, Iran and the United States, whose coalition presence against ISIS is winding down. Relations between Baghdad and the Kurdistan Regional Government over oil, budgets and disputed territories such as Kirkuk remain tense."
+    },
+    {
+     "title": "How it got here",
+     "text": "Mesopotamia saw the rise of Sumer, Akkad, Babylon and Assyria, and Baghdad was the Abbasid capital in Islam's golden age. After Ottoman rule, Britain formed Iraq in 1920 from three provinces and installed a Hashemite king; independence came in 1932. A 1958 revolution ended the monarchy, and the Baath Party took power in 1968. Saddam Hussein ruled from 1979, waging war on Iran (1980-88) and invading Kuwait in 1990, which led to defeat and sanctions. A US-led invasion toppled him in 2003, unleashing insurgency and Sunni-Shia civil war. ISIS seized Mosul and a third of the country in 2014 before being defeated by 2017."
+    }
+   ]
+  }
+ },
+ {
+  "id": "364",
+  "name": "Iran",
+  "official": "Islamic Republic of Iran",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tehran",
+   "lon": 51.39,
+   "lat": 35.69
+  },
+  "government": "Theocratic Islamic republic: elected president and parliament under an unelected Supreme Leader",
+  "languages": [
+   "Persian (Farsi)",
+   "Azerbaijani Turkish",
+   "Kurdish",
+   "Luri",
+   "Arabic"
+  ],
+  "religions": "Islam ~99% (Shia ~90%, Sunni ~9%), small Christian, Jewish, Zoroastrian and Baha'i minorities",
+  "currency": "Iranian rial (IRR); prices are commonly quoted in toman (10 rials)",
+  "line": "A large, populous Shia theocracy with vast oil and gas reserves, isolated by sanctions over its nuclear programme and locked in confrontation with Israel and the United States.",
+  "industries": [
+   "Oil and natural gas",
+   "Petrochemicals",
+   "Steel and metals",
+   "Automotive manufacturing",
+   "Agriculture (pistachios, saffron)",
+   "Cement and construction materials"
+  ],
+  "exports": [
+   "Crude petroleum (mostly to China)",
+   "Petrochemicals and plastics",
+   "Iron and steel",
+   "Liquefied petroleum gas",
+   "Pistachios and fruit"
+  ],
+  "notes": [
+   "Iran produces most of the world's saffron and is one of the largest pistachio growers.",
+   "It holds the second-largest natural gas reserves in the world, yet suffers gas and electricity shortages because of underinvestment under sanctions.",
+   "The Persian solar calendar, among the most accurate in use, starts its year at the spring equinox with Nowruz, celebrated across Central Asia and the Caucasus.",
+   "Iranian universities have more women than men in many fields, and women have long made up a majority of science and engineering graduates."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Iran combines huge hydrocarbon reserves with an unusually diversified industrial base, from steel and cars to petrochemicals and pharmaceuticals, much of it controlled by state firms, religious foundations and enterprises linked to the Revolutionary Guards. US sanctions, tightened after Washington left the 2015 nuclear deal in 2018, and UN sanctions reimposed in 2025, cut Iran off from Western finance and most oil buyers; China takes the bulk of its exports, often through intermediaries. Chronic high inflation, a collapsing rial, capital flight and emigration of skilled workers have eroded living standards. Water scarcity, land subsidence around Tehran and Isfahan, and power cuts are worsening structural problems."
+    },
+    {
+     "title": "People and society",
+     "text": "Persians form a majority, alongside large Azerbaijani Turkish communities in the northwest around Tabriz, Kurds in the west, Lurs, Arabs in Khuzestan, Baloch in the southeast and Turkmen in the northeast. Most people live in the mountainous north and west and around Tehran, Mashhad, Isfahan, Shiraz and Tabriz, while the central plateau holds great salt deserts. Fertility fell dramatically after the 1990s, so the population is ageing quickly. Society is highly educated and urban, and many Iranians, especially younger ones, are at odds with the state's religious rules; the 2022 protests after the death of Mahsa Amini in morality-police custody challenged mandatory veiling, which many women now openly defy."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Under the system of velayat-e faqih, a Supreme Leader chosen by the Assembly of Experts holds ultimate authority over the military, judiciary and media, while an elected president and parliament run day-to-day government; the Guardian Council vets candidates, narrowing choice. The Revolutionary Guards are a major military, political and economic force. Iran built a regional network of allied groups including Hezbollah, Iraqi militias and the Houthis, though it was weakened by Israel's 2024 campaign in Lebanon and the fall of Assad. Its nuclear programme, enriching uranium close to weapons grade, provoked a short war in June 2025 in which Israel and the United States struck nuclear and military sites."
+    },
+    {
+     "title": "How it got here",
+     "text": "Persia was the heart of the Achaemenid, Parthian and Sasanian empires before the Arab conquest of the 7th century, and Persian language and culture survived to shape the wider Islamic world. The Safavids made Shia Islam the state religion from 1501. In the 20th century the Pahlavi dynasty pursued forced modernisation; a 1953 coup backed by the US and Britain overthrew a prime minister who had nationalised oil. The 1979 revolution established the Islamic Republic, followed by the US embassy hostage crisis and the devastating war with Iraq (1980-88). Since then, cycles of reform and repression, sanctions and confrontation over the nuclear programme have defined the country."
+    }
+   ]
+  }
+ },
+ {
+  "id": "268",
+  "name": "Georgia",
+  "official": "Georgia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tbilisi",
+   "lon": 44.79,
+   "lat": 41.72
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Georgian",
+   "Azerbaijani",
+   "Armenian",
+   "Russian",
+   "Abkhaz"
+  ],
+  "religions": "Eastern Orthodox Christianity ~83%, Islam ~11%, Armenian Apostolic ~3%",
+  "currency": "Georgian lari (GEL)",
+  "line": "A Caucasus EU candidate whose Western course has stalled amid political crisis, while Russia keeps troops in the breakaway regions of Abkhazia and South Ossetia.",
+  "industries": [
+   "Tourism",
+   "Transit and logistics",
+   "Mining (manganese, copper and gold)",
+   "Wine and agriculture",
+   "Re-export of vehicles",
+   "Hydropower"
+  ],
+  "exports": [
+   "Cars (re-exports)",
+   "Copper ores",
+   "Ferroalloys",
+   "Wine and spirits",
+   "Mineral water"
+  ],
+  "notes": [
+   "Archaeologists have found traces of grape wine at sites near Tbilisi dating to around 6000 BC, among the oldest known, and Georgians still ferment wine in buried clay vessels called qvevri.",
+   "Georgian has its own alphabet, one of only a handful of unique scripts in the world still in everyday use for a national language.",
+   "The Dmanisi site yielded the oldest hominin fossils found outside Africa, around 1.8 million years old.",
+   "Abkhazia and South Ossetia, about a fifth of Georgia's internationally recognised territory, are recognised as independent only by Russia and a few other states."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Georgia's small, open economy rests on tourism to Tbilisi, Batumi and the Caucasus mountains, transit trade between the Black Sea and Central Asia, and remittances. Liberal reforms after 2003 cut red tape and corruption, earning it high business-climate rankings. Exports include copper and gold concentrates, ferroalloys from manganese mined at Chiatura, wine, hazelnuts and mineral water such as Borjomi, and large-scale re-export of used cars to neighbouring countries. Since 2022 an influx of Russians, capital and redirected trade boosted growth. Russia remains a major market and source of remittances despite poor relations, and the economy is vulnerable to political instability and the lari's exchange rate."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethnic Georgians make up most of the population, with sizeable Azerbaijani communities in the southeast and Armenians in Samtskhe-Javakheti, and smaller groups of Russians, Ossetians, Abkhaz and others. Muslim Georgians live in Adjara around Batumi. Tbilisi holds about a third of the people; Batumi and Kutaisi are the next largest cities. The Georgian Orthodox Church is the most trusted institution and shapes social conservatism. The population has shrunk since independence through emigration and low birth rates, and hundreds of thousands of people displaced from Abkhazia and South Ossetia still live elsewhere in Georgia. The supra feast, led by a toastmaster called a tamada, is a defining tradition."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Georgia moved from a semi-presidential to a parliamentary system, with a largely ceremonial president. One party has governed since 2012 and won the disputed 2024 election; it then suspended EU accession talks, prompting months of mass protests, arrests and Western sanctions on officials, and its relations with the EU and United States deteriorated. Georgia applied to join NATO and received EU candidate status in 2023, while most citizens consistently tell pollsters they favour EU membership. Russian forces occupy Abkhazia and South Ossetia, and the borderline with South Ossetia has crept forward through Russian 'borderisation'."
+    },
+    {
+     "title": "How it got here",
+     "text": "Georgia adopted Christianity in the 4th century, making it one of the first Christian kingdoms, and reached a golden age under King David the Builder and Queen Tamar around 1100-1200. Mongol, Persian and Ottoman invasions fragmented it, and from 1801 the Russian Empire absorbed Georgian kingdoms. A brief independent republic (1918-21) was ended by the Red Army; Stalin, born in Gori, was Georgian. Independence in 1991 brought civil war and secessionist wars in Abkhazia and South Ossetia. The 2003 Rose Revolution brought sweeping pro-Western reforms, but a 2008 war with Russia ended in Moscow recognising the two breakaway regions."
+    }
+   ]
+  }
+ },
+ {
+  "id": "196",
+  "name": "Cyprus",
+  "official": "Republic of Cyprus",
+  "status": "sovereign",
+  "capital": {
+   "name": "Nicosia",
+   "lon": 33.36,
+   "lat": 35.17
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Greek",
+   "Turkish",
+   "English"
+  ],
+  "religions": "Eastern Orthodox Christianity ~75% (Greek Cypriots), Islam ~20% (mainly in the north), others ~5%",
+  "currency": "Euro (EUR) in the Republic; Turkish lira used in the north",
+  "line": "An EU island state divided since 1974: the Republic of Cyprus governs the south, while a Turkish Cypriot administration recognised only by Turkey controls the north.",
+  "industries": [
+   "Tourism",
+   "Shipping and ship management",
+   "Financial, legal and accounting services",
+   "Real estate and construction",
+   "Pharmaceuticals",
+   "Agriculture (halloumi, citrus, potatoes)"
+  ],
+  "exports": [
+   "Refined petroleum (re-exports)",
+   "Pharmaceuticals",
+   "Ships",
+   "Halloumi cheese",
+   "Shipping and business services"
+  ],
+  "notes": [
+   "Nicosia is the last divided capital in Europe, split by a UN-patrolled buffer zone known as the Green Line; crossings have been open since 2003.",
+   "Britain kept two Sovereign Base Areas, Akrotiri and Dhekelia, when Cyprus became independent; they remain British territory, not part of the EU.",
+   "Limassol is one of the world's largest ship-management centres, and the Cypriot merchant fleet is among the largest in the EU.",
+   "Halloumi, a grilling cheese traditionally made from goat and sheep milk, has protected designation of origin status in the EU as a Cypriot product."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The Republic's economy is service-based: tourism concentrated in Paphos, Ayia Napa and Limassol, shipping management, and financial, legal and accounting services for international companies drawn by low corporate taxes. A 2013 banking crisis, caused by exposure to Greek debt, forced an EU bailout and a levy on large deposits, but the economy recovered strongly. Limassol attracted Russian business before 2022, then Israeli, Ukrainian and other firms after sanctions shifted flows. Offshore gas discoveries such as Aphrodite promise future revenue but are entangled in maritime disputes with Turkey. The Turkish Cypriot north, isolated from most direct trade and flights, depends on Turkish aid, universities and casinos, and on the Turkish lira."
+    },
+    {
+     "title": "People and society",
+     "text": "Greek Cypriots, overwhelmingly Orthodox, form the large majority and live almost entirely in the south, in Nicosia, Limassol, Larnaca and Paphos. Turkish Cypriots live mainly in the north alongside many settlers from Turkey, in north Nicosia, Kyrenia and Famagusta. Smaller Maronite, Armenian and Latin communities are recognised minorities. Since EU entry, large numbers of foreign workers and residents from Europe, Asia and the Middle East have arrived, and British retirees are a long-established presence. Displacement in 1974 still shapes family histories and property disputes, and the abandoned resort district of Varosha in Famagusta remains a symbol of the division."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Republic of Cyprus is a presidential republic and EU member since 2004, using the euro since 2008, but EU law is suspended in the north. The Turkish Republic of Northern Cyprus, declared in 1983, is recognised only by Turkey, which keeps troops there. Reunification talks under the UN, based on a bizonal, bicommunal federation, collapsed in 2017; the north's leadership has more recently pushed a two-state solution, though Turkish Cypriot voters returned a pro-federation leader in 2025. A UN peacekeeping force patrols the buffer zone. Cyprus has close ties with Greece, Israel and Egypt in energy and security, and is not a NATO member."
+    },
+    {
+     "title": "How it got here",
+     "text": "The island was ruled successively by Mycenaean Greeks, Phoenicians, Persians, Romans, Byzantines, Crusader Lusignans, Venetians and, from 1571, Ottomans. Britain took over administration in 1878 and annexed Cyprus in 1914. A Greek Cypriot campaign for union with Greece (enosis) led to independence in 1960 under a constitution balancing both communities, which broke down in intercommunal violence in 1963-64. In 1974 a coup backed by the junta in Athens sought union with Greece; Turkey invaded and occupied the north. About 160,000 Greek Cypriots fled south and some 45,000 Turkish Cypriots moved north, fixing the division that persists today."
+    }
+   ]
+  }
+ },
+ {
+  "id": "048",
+  "name": "Bahrain",
+  "official": "Kingdom of Bahrain",
+  "status": "sovereign",
+  "capital": {
+   "name": "Manama",
+   "lon": 50.59,
+   "lat": 26.23
+  },
+  "government": "Constitutional monarchy with strong royal powers",
+  "languages": [
+   "Arabic",
+   "English",
+   "Persian",
+   "Hindi/Urdu",
+   "Malayalam"
+  ],
+  "religions": "Islam ~74% (citizens majority Shia, ruling family Sunni), Christianity ~10%, Hinduism ~10%",
+  "currency": "Bahraini dinar (BHD), pegged to the US dollar",
+  "line": "A small Gulf island kingdom, the first Arab Gulf state to strike oil, now a banking and aluminium hub closely tied to Saudi Arabia.",
+  "industries": [
+   "Oil refining and crude",
+   "Aluminium smelting",
+   "Banking and Islamic finance",
+   "Tourism (largely Saudi visitors)",
+   "Logistics",
+   "Petrochemicals"
+  ],
+  "exports": [
+   "Refined petroleum",
+   "Aluminium",
+   "Iron ore pellets",
+   "Crude petroleum",
+   "Petrochemicals"
+  ],
+  "notes": [
+   "Bahrain struck the first oil on the Arab side of the Gulf in 1932, six years before Saudi Arabia.",
+   "The King Fahd Causeway, opened in 1986, links the island to Saudi Arabia and carries millions of Saudi visitors a year.",
+   "Bahrain is generally identified with Dilmun, a Bronze Age trading civilisation linking Mesopotamia and the Indus Valley, and its tens of thousands of burial mounds are a UNESCO site.",
+   "Alba in Bahrain operates one of the largest single-site aluminium smelters in the world."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Bahrain's own oil reserves are small, so it relies heavily on the Abu Saafa offshore field shared with Saudi Arabia, whose revenue Riyadh splits with Manama, and on refining at Sitra. Diversification began earlier than elsewhere in the Gulf: Manama became a regional banking centre in the 1970s after Beirut's civil war, and remains a hub for Islamic finance and fintech. Aluminium from Alba is the largest non-oil export. Weekend visitors from Saudi Arabia support hotels, restaurants and malls. Bahrain has the weakest public finances in the Gulf, with high debt that has required bailout packages from Saudi Arabia, Kuwait and the UAE, and it introduced VAT in 2019."
+    },
+    {
+     "title": "People and society",
+     "text": "Roughly half the residents are foreign workers, largely from India, Pakistan, Bangladesh and the Philippines. Among citizens, Shia Muslims, including Arab Baharna and Persian-origin Ajam, are generally thought to be a majority, while the ruling Al Khalifa family and much of the elite are Sunni. Most people live on the main island in Manama, Muharraq, Riffa and nearby villages. Land reclamation has enlarged the country considerably. Bahrain is more socially liberal than Saudi Arabia, allowing alcohol, and has long-established Christian, Jewish and Hindu communities. Sectarian grievances over jobs, housing and citizenship policy remain a source of tension."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The king holds executive authority and appoints the government and the upper house of parliament, while the elected lower house has limited powers. After mass protests in 2011, largely by Shia Bahrainis, the government suppressed the movement with Saudi and Emirati troops, dissolved the main opposition societies and stripped some dissidents of citizenship. Bahrain hosts the US Navy's Fifth Fleet headquarters and is a close ally of Saudi Arabia. It normalised relations with Israel under the 2020 Abraham Accords, and accuses Iran of backing unrest; Bahrain and Iran have taken steps toward restoring diplomatic ties."
+    },
+    {
+     "title": "How it got here",
+     "text": "As Dilmun, Bahrain was a trading hub with fresh springs in the Bronze Age. It later came under Portuguese (1521-1602) and Persian control, before the Al Khalifa, a clan from the Bani Utbah, seized it in 1783. Treaties from 1820 onwards made it a British protectorate, and Britain's main regional naval base moved there. Pearling sustained the economy until the 1930s, when oil was discovered at Jebel Dukhan. Bahrain became independent in 1971 after Iran dropped its historical claim following a UN survey of opinion. A short-lived parliament was suspended in 1975, a 1990s uprising followed, and a 2002 constitution restored a limited legislature and made the emir a king."
+    }
+   ]
+  }
+ },
+ {
+  "id": "031",
+  "name": "Azerbaijan",
+  "official": "Republic of Azerbaijan",
+  "status": "sovereign",
+  "capital": {
+   "name": "Baku",
+   "lon": 49.87,
+   "lat": 40.41
+  },
+  "government": "Presidential republic, authoritarian dominant-party system",
+  "languages": [
+   "Azerbaijani",
+   "Russian",
+   "Lezgian",
+   "Talysh"
+  ],
+  "religions": "Islam ~96% (Shia ~65%, Sunni ~35%), largely secular in practice; small Orthodox and Jewish communities",
+  "currency": "Azerbaijani manat (AZN)",
+  "line": "An oil- and gas-rich Caspian state that retook Nagorno-Karabakh in 2020-23, ending a three-decade conflict with Armenia and now negotiating a peace settlement.",
+  "industries": [
+   "Crude oil",
+   "Natural gas",
+   "Oil refining and petrochemicals",
+   "Construction",
+   "Agriculture (cotton, hazelnuts, fruit)",
+   "Transit and logistics"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Natural gas",
+   "Refined petroleum",
+   "Fruit and nuts",
+   "Plastics"
+  ],
+  "notes": [
+   "Baku was the world's leading oil producer around 1900, when the Nobel brothers and the Rothschilds drew fortunes from its fields.",
+   "The Baku-Tbilisi-Ceyhan pipeline and the Southern Gas Corridor carry Caspian oil and gas to Turkey and Europe while bypassing Russia.",
+   "Yanar Dag, a hillside near Baku, has burned continuously for decades on natural gas seeping from the ground, echoing Azerbaijan's old name 'land of fire'.",
+   "Azerbaijan switched from Cyrillic to a Latin-based alphabet in 1991, having used Arabic script until 1929 and Latin briefly before Stalin imposed Cyrillic."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil and gas dominate exports and state revenue. The offshore Azeri-Chirag-Gunashli oil fields and the Shah Deniz gas field, developed with BP and other foreign partners, feed pipelines across Georgia to Turkey and on to Europe, which has turned to Azerbaijani gas as an alternative to Russian supply. The State Oil Fund saves part of the revenue. Oil output has been declining since its peak around 2010, pushing efforts to grow gas exports, agriculture, tourism and transit along the Middle Corridor linking China and Central Asia to Europe across the Caspian. The non-oil economy is dominated by politically connected firms, and reconstruction of the retaken Karabakh districts is a major state spending priority."
+    },
+    {
+     "title": "People and society",
+     "text": "Azerbaijanis are a Turkic people and form the great majority, with Lezgins, Talysh, Russians and other minorities. More Azerbaijanis live across the border in northwest Iran than in Azerbaijan itself. Baku, a city of Soviet blocks, oil-boom mansions and new glass towers, holds a large share of the population; Ganja and Sumgait follow. The country is Shia-majority but strongly secular, with religion playing a modest role in public life. Hundreds of thousands of Azerbaijanis displaced from Karabakh and surrounding districts in the 1990s are now being resettled, while the ethnic Armenian population of Karabakh left almost entirely in 2023. The Nakhchivan exclave is separated from the mainland by Armenia."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Power has been held by the same family since 1993, passed from father to son in 2003, with elections that international observers judge neither free nor fair, and a crackdown on journalists and civil society that intensified after 2023. Azerbaijan pursues a balancing foreign policy: close alliance with Turkey, arms purchases from Israel, gas deals with the EU and pragmatic relations with Russia, which have soured since 2024. After taking back Karabakh, it initialed a peace agreement with Armenia in Washington in August 2025, including plans for a transit route through southern Armenia to Nakhchivan. It hosted the COP29 climate summit in 2024."
+    },
+    {
+     "title": "How it got here",
+     "text": "The region was shaped by Persian empires and Turkic migrations from the 11th century, and was divided between Russia and Persia by treaties in 1813 and 1828, which drew today's border along the Aras River. A first Azerbaijan Democratic Republic, the first secular republic in the Muslim world, existed from 1918 to 1920 before Soviet takeover. Soviet rulers placed Nagorno-Karabakh, with its Armenian majority, inside Azerbaijan. As the USSR collapsed, war with Armenian forces left Karabakh and seven surrounding districts under Armenian control by 1994. Azerbaijan won much of it back in a 44-day war in 2020 and took the rest in a lightning offensive in September 2023."
+    }
+   ]
+  }
+ },
+ {
+  "id": "051",
+  "name": "Armenia",
+  "official": "Republic of Armenia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Yerevan",
+   "lon": 44.51,
+   "lat": 40.18
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Armenian",
+   "Russian",
+   "Yazidi Kurdish"
+  ],
+  "religions": "Armenian Apostolic Christianity ~93%, other Christian ~2%, Yazidi ~1%",
+  "currency": "Armenian dram (AMD)",
+  "line": "A landlocked South Caucasus republic, the world's first Christian state, now redefining its security after losing Nagorno-Karabakh and drifting away from its alliance with Russia.",
+  "industries": [
+   "Copper and molybdenum mining",
+   "IT and software services",
+   "Gold and diamond processing (re-exports)",
+   "Brandy and wine",
+   "Tourism",
+   "Remittances"
+  ],
+  "exports": [
+   "Gold and precious metals",
+   "Copper ore and concentrates",
+   "Cars and electronics (re-exports to Russia)",
+   "Brandy",
+   "Cigarettes"
+  ],
+  "notes": [
+   "Armenia adopted Christianity as its state religion in 301, making it the first country to do so.",
+   "Its unique alphabet was created around 405 by the monk Mesrop Mashtots and is still used, with relatively few changes.",
+   "Mount Ararat, the national symbol, is visible from Yerevan but lies across the closed border in Turkey.",
+   "The diaspora, concentrated in Russia, the United States, France and the Middle East, is larger than the population of Armenia itself."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Armenia's small, landlocked economy depends on mining, especially copper and molybdenum from the Zangezur range around Kajaran, along with remittances, tourism and a fast-growing IT sector in Yerevan. Its borders with Turkey and Azerbaijan have long been closed, leaving Georgia and Iran as outlets. After Russia's invasion of Ukraine, tens of thousands of Russians relocated to Yerevan, and re-exports of cars, electronics and gold to Russia surged, producing rapid growth. Russia remains the main trading partner and owns much of the energy and rail infrastructure, and Armenia belongs to the Russian-led Eurasian Economic Union. The Metsamor nuclear plant, a Soviet-era reactor, supplies a large share of electricity."
+    },
+    {
+     "title": "People and society",
+     "text": "Armenia is one of the most ethnically homogeneous countries in the former Soviet Union, with Yazidis the largest minority. About a third of the population lives in Yerevan; Gyumri and Vanadzor are the next largest cities. Population fell after independence through emigration driven by war, the 1988 Spitak earthquake and economic collapse. In 2023 more than 100,000 Armenians fled Nagorno-Karabakh into Armenia, straining housing and services. The Armenian Apostolic Church is central to identity, chess is a compulsory school subject, and memory of the 1915 genocide shapes national life and foreign relations."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "A 2015 constitutional change made Armenia a parliamentary republic. The 2018 Velvet Revolution, peaceful mass protests, ended the rule of the old elite, and elections since have been judged competitive. Armenia was a treaty ally of Russia in the Collective Security Treaty Organization, but after Russian peacekeepers did not prevent Azerbaijan's 2023 offensive it froze its participation, deepened ties with the EU, France, India and the United States, and passed a law in 2025 declaring the start of an EU accession process. It initialed a peace agreement with Azerbaijan in August 2025 and is pursuing normalisation with Turkey, while Azerbaijan demands constitutional changes before signing."
+    },
+    {
+     "title": "How it got here",
+     "text": "Ancient Armenia at its height under Tigranes the Great in the 1st century BC stretched from the Caspian to the Mediterranean. Long partitioned among Romans, Persians, Byzantines, Ottomans and Russians, the Armenian heartland lay mostly in eastern Anatolia until the 1915 genocide, in which the Ottoman government killed or deported most of its Armenian population. A short-lived republic (1918-20) was absorbed into the Soviet Union. Independence in 1991 coincided with war over Nagorno-Karabakh, which Armenian forces won by 1994. Defeat in the 2020 war and the loss of Karabakh in 2023 reversed that outcome and forced a reassessment of Armenia's alliances."
+    }
+   ]
+  }
+ }
+]

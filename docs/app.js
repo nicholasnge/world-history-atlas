@@ -54,7 +54,7 @@ function fmt(y) {
   return r < 1000 ? r + ' CE' : String(r);
 }
 const fmtSpan = (a, b) => b >= 2026 ? `${fmt(a)} – today` : `${fmt(a)} – ${fmt(b)}`;
-const fmtPop = n => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + ' million' : n >= 1000 ? Math.round(n / 1000) + ',000' : String(Math.round(n));
+const fmtPop = n => n >= 1e9 ? (n / 1e9).toFixed(n >= 1e10 ? 1 : 2) + ' billion' : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + ' million' : n >= 1000 ? Math.round(n / 1000) + ',000' : String(Math.round(n));
 
 // ---------- colours ----------
 const HUE = {europe: 222, mena: 42, africa: 20, 'south-asia': 328, 'east-asia': 2, 'se-asia': 168, 'central-asia': 272, americas: 194, oceania: 95};
@@ -178,6 +178,7 @@ function buildMap() {
   zg.append('path').attr('class', 'grat').attr('d', path(d3.geoGraticule10()));
   zg.append('path').attr('class', 'land').attr('d', path(land));
   if (borders) zg.append('path').attr('class', 'borders').attr('d', path(borders));
+  gCtry = zg.append('g');
   gPol = zg.append('g').attr('clip-path', 'url(#landclip)');
   gRel = zg.append('g').attr('clip-path', 'url(#landclip)');
   gRoute = zg.append('g');
@@ -238,7 +239,7 @@ const clickable = sel => sel.on('click', (ev, o) => { if (quiz?.mode === 'where'
 let prevIds = new Set();
 function drawPolities() {
   // Essentials still shows any big state of the moment, whatever its tier
-  const act = P.filter(alive).map(p => ({p, s: shapeAt(p)}))
+  const act = isToday() ? [] : P.filter(alive).map(p => ({p, s: shapeAt(p)}))
     .filter(o => o.s.d && (vis(o.p) || o.p === sel || (lvl === 1 && (o.p.tier ?? 1) === 2 && o.p.kind !== 'bloc' && o.s.area > 2200)));
   act.sort((a, b) => (a.p.kind === 'bloc') - (b.p.kind === 'bloc') || b.s.area - a.s.area);
   const ids = new Set(act.map(o => o.p.id));
@@ -259,7 +260,7 @@ function drawPolities() {
 // layers drawn in map space
 let curRoutes = [], curCities = [], curRel = [];
 function drawLayers() {
-  svg.classed('relon', on.has('religion')).classed('modon', on.has('modern'));
+  svg.classed('relon', on.has('religion')).classed('modon', on.has('modern') && !isToday());
   curRel = on.has('religion') ? (L.religion || []).filter(it => alive(it) && (vis(it) || it === sel)).map(it => ({it, s: shapeAt(it)})).filter(o => o.s.d) : [];
   curRel.sort((a, b) => b.s.area - a.s.area);
   gRel.selectAll('path').data(curRel, o => o.it.id).join(en => en.append('path').attr('class', 'rel')
@@ -354,13 +355,13 @@ function placeOverlay() {
   };
   for (const {p, s} of curAct) if (p.kind !== 'bloc') lab(p, s, s.nm, '');
   for (const {it, s} of curRel) lab(it, s, it.name, ' rl');
-  if (on.has('modern')) for (const m of L.modern || []) {
+  if (on.has('modern') || isToday()) for (const m of L.modern || []) {
     const a = m.area * T.k * T.k; if (a < 250) continue;
     const x = X(m.c), y = Yp(m.c), w = m.name.length * 6.2 + 4;
     if (x < 0 || y < 0 || x > st.width || y > st.height) continue;
     const box = [x - w / 2, y - 7, x + w / 2, y + 7];
     if (!fits(box)) continue;
-    placed.push(box); labs.push({id: m.id, name: m.name, x, y, big: false, extra: ' ml'});
+    placed.push(box); labs.push({id: m.id, name: m.name, x, y, big: false, extra: isToday() ? '' : ' ml'});
   }
   gLab.selectAll('text').data(labs, d => d.id).join('text')
     .attr('class', d => 'lab' + (d.big ? ' big' : '') + d.extra).attr('x', d => d.x).attr('y', d => d.y + 4)
@@ -395,8 +396,12 @@ const chapterAt = y => CH.find(c => c.start <= y && y < c.end) || CH[CH.length -
 let lastSig = '';
 const evRow = (e, i, k) => `<li class="${k}"><button data-${k}="${i}"><span class="y">${esc(fmt(e.year))}</span><span><span class="t">${esc(e.title)}</span>${lvl > 1 || k === 'now' ? `<br><span class="c">${PL(e.text)}</span>` : ''}</span></button></li>`;
 function drawPanel() {
-  const c = chapterAt(Y);
-  if (c) {
+  const c = chapterAt(Y), td = isToday(), rk = td ? rankRows() : null;
+  if (td) {
+    $('chap').textContent = 'Today view · the world now';
+    $('chTitle').textContent = 'The world today';
+    $('chSpan').textContent = 'Figures: World Bank, with IMF filling gaps · 2024–25';
+  } else if (c) {
     $('chap').textContent = c.title;
     $('chTitle').textContent = c.title;
     $('chSpan').textContent = fmtSpan(c.start, c.end);
@@ -408,13 +413,21 @@ function drawPanel() {
   const nxt = E.filter(e => vis(e) && e.year > Y).slice(0, lvl === 1 ? 2 : 4);
   const ppl = PP.filter(q => vis(q) && q.born <= Y && Y <= q.died).slice(0, lvl === 1 ? 5 : 16);
   const cities = curCities.slice(0, lvl === 1 ? 5 : 10);
-  const sig = [c?.title, lvl, act.map(p => p.id).join(), evs.map(e => e.id).join(), nxt.map(e => e.id).join(), ppl.map(q => q.id).join(), cities.map(o => o.it.id + Math.round(Math.log(o.pop) * 10)).join()].join('|');
+  const sig = [td ? 'today:' + metric : c?.title, lvl, act.map(p => p.id).join(), evs.map(e => e.id).join(), nxt.map(e => e.id).join(), ppl.map(q => q.id).join(), cities.map(o => o.it.id + Math.round(Math.log(o.pop) * 10)).join()].join('|');
   if (sig === lastSig) return;
   lastSig = sig;
-  $('chDeep').hidden = !c?.deep;
+  $('chDeep').hidden = td || !c?.deep;
+  $('polT').textContent = td ? 'Ranking · ' + rk.m.n : 'On the map';
+  if (td) {
+    $('chText').innerHTML = PL(worldText());
+    $('nPol').textContent = `top ${rk.rows.length} of ${rk.n}`;
+    $('pollist').innerHTML = `<ol class="ev rk" style="width:100%">${rk.rows.map((o, i) => `<li><button data-rk="${i}"><span class="y">${i + 1}</span><span class="t">${esc(o.name)}</span><span class="v">${esc(rk.m.v(o.s[rk.m.k]))}</span></button></li>`).join('')}</ol>`;
+    $('pollist').onclick = ev => { const b = ev.target.closest('[data-rk]'); if (b) open(rk.rows[+b.dataset.rk]); };
+  } else {
   $('nPol').textContent = act.length ? act.length + ' lit' : '';
   $('pollist').innerHTML = act.length ? act.map((p, i) => `<button class="chip" data-p="${i}"><i style="background:${p.col}"></i>${esc(shapeAt(p).nm)}</button>`).join('') : '<div class="empty">Nothing recorded on the map at this moment.</div>';
   $('pollist').onclick = ev => { const b = ev.target.closest('[data-p]'); if (b) open(act[+b.dataset.p]); };
+  }
   $('evlist').innerHTML = evs.length ? evs.map((e, i) => evRow(e, i, 'now')).join('') : '<li class="empty">A quiet stretch. Scroll on to see what comes next.</li>';
   $('nextlist').innerHTML = nxt.map((e, i) => evRow(e, i, 'next')).join('');
   $('evlist').onclick = ev => { const b = ev.target.closest('[data-now]'); if (b) open(evs[+b.dataset.now]); };
@@ -428,10 +441,10 @@ function drawPanel() {
 }
 
 // ---------- selection, detail card, reader ----------
-const kindOf = o => o.t === 'p' ? `${o.kind} · ${RNAME[o.region] || o.region}` : o.t === 'e' ? o.category : o.t === 'q' ? o.role : LAYERS.find(l => l.k === o.layer)?.n.replace(/s$/, '') || '';
-const spanOf = o => o.t === 'e' ? fmt(o.year) : o.t === 'q' ? (o.living ? `born ${fmt(o.born)}` : `${fmt(o.born)} – ${fmt(o.died)}`) : o.kind === 'city' ? `founded c. ${fmt(o.start)}${o.end < 2027 ? ', abandoned ' + fmt(o.end) : ''}` : fmtSpan(o.start, o.end);
+const kindOf = o => o.t === 'c' ? (o.pf?.status === 'territory' ? 'territory today' : 'country today') : o.t === 'p' ? `${o.kind} · ${RNAME[o.region] || o.region}` : o.t === 'e' ? o.category : o.t === 'q' ? o.role : LAYERS.find(l => l.k === o.layer)?.n.replace(/s$/, '') || '';
+const spanOf = o => o.t === 'c' ? RNAME[o.region] || 'Today' : o.t === 'e' ? fmt(o.year) : o.t === 'q' ? (o.living ? `born ${fmt(o.born)}` : `${fmt(o.born)} – ${fmt(o.died)}`) : o.kind === 'city' ? `founded c. ${fmt(o.start)}${o.end < 2027 ? ', abandoned ' + fmt(o.end) : ''}` : fmtSpan(o.start, o.end);
 const nameOf = o => o.title || o.name;
-const blurb = o => o.summary || o.text || '';
+const blurb = o => o.summary || o.text || o.pf?.line || '';
 function related(o) {
   if (o.t === 'p') {   // linked events plus anything that happened on its soil while it existed
     if (!o.rel) o.rel = E.filter(e => e.polity === o.id || (e.year >= o.start && e.year < o.end && (shapeAt(o, e.year).g?.geometries.length) && d3.geoContains(shapeAt(o, e.year).g, [e.lon, e.lat])));
@@ -442,12 +455,24 @@ function related(o) {
   return [];
 }
 function showDetail(o) {
+  if (o.t === 'c') {
+    const d = $('detail');
+    d.innerHTML = countryCard(o); d.hidden = false;
+    d.onclick = ev => {
+      const b = ev.target.closest('[data-hp]'); if (b) open(P[+b.dataset.hp]);
+      if (ev.target.closest('.x')) clearSel();
+      if (ev.target.id === 'readmore') openCountryReader(o);
+    };
+    $('panel').classList.remove('closed'); $('panel').scrollTop = 0;
+    if (innerWidth <= 900) d.scrollIntoView({block: 'start'});
+    return;
+  }
   const d = $('detail'), rel = related(o).filter(vis).sort((a, b) => (a.tier ?? 1) - (b.tier ?? 1) || a.year - b.year).slice(0, 6).sort((a, b) => a.year - b.year);
   const kf = o.shapes?.length > 1 ? `<div class="sub">See its extent in</div><div class="kf">${o.shapes.map(s => `<button data-y="${s.year}">${esc(fmt(s.year))}</button>`).join('')}</div>` : '';
   const pop = o.kind === 'city' && popAt(o) ? `<div class="sub">Population now: about ${esc(fmtPop(popAt(o)))}</div>` : '';
   const pol = o.t === 'e' && o.polity && P.find(p => p.id === o.polity);
   d.innerHTML = `<h2>${esc(nameOf(o))}</h2><div class="meta">${esc(spanOf(o))} · ${esc(kindOf(o))}</div><p>${PL(blurb(o))}</p>${pop}
-    ${o.capital ? `<div class="sub">Capital: ${PL(o.capital.name)}</div>` : ''}${kf}
+    ${o.capital ? `<div class="sub">Capital: ${PL(o.capital.name)}</div>` : ''}${kf}${o.t === 'p' ? todayChips(o) : ''}
     ${rel.length ? `<div class="sub">Key moments</div><ol class="ev">${rel.map((e, i) => `<li><button data-r="${i}"><span class="y">${esc(fmt(e.year))}</span><span class="t">${esc(e.title)}</span></button></li>`).join('')}</ol>` : ''}
     <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">${o.deep ? '<button class="more" id="readmore">Read the full story</button>' : ''}${pol ? `<button id="goPol">${esc(pol.name)}</button>` : ''}</div>
     <button class="x" aria-label="Close">×</button>`;
@@ -458,6 +483,7 @@ function showDetail(o) {
     if (ev.target.closest('.x')) clearSel();
     if (ev.target.id === 'readmore') openReader(o);
     if (ev.target.id === 'goPol') open(pol);
+    const tc = ev.target.closest('[data-tc]'); if (tc) open(CBY.get(tc.dataset.tc));
   };
   $('panel').classList.remove('closed');
   $('panel').scrollTop = 0;
@@ -468,7 +494,11 @@ function open(o) {
   if (!o) return;
   sel = o;
   gQuiz.selectAll('.person').remove();
-  if (o.t === 'p' || o.kind === 'area') {
+  if (o.t === 'c') {
+    if (!isToday()) { histY = Y; togglePlay(false); setY(MAXY); }
+    flyTo(o.b, 5);
+    if (o.area < 15) gQuiz.append('circle').attr('class', 'person csel').attr('r', 10).attr('data-xy', JSON.stringify(o.c));
+  } else if (o.t === 'p' || o.kind === 'area') {
     if (!alive(o)) setY(o.shapes[Math.min(1, o.shapes.length - 1)].year);
     flyTo(shapeAt(o).b);
   } else if (o.t === 'e') { if (Math.abs(Y - o.year) > winYears()) setY(o.year); flyPoint(o.xy); }
@@ -585,7 +615,10 @@ function render() {
   requestAnimationFrame(() => {
     pending = false;
     $('year').textContent = fmt(roundY(Y));
+    $('todaybtn').classList.toggle('on', isToday());
+    $('todaybtn').textContent = isToday() ? (histY != null ? '← Back to ' + fmt(roundY(histY)) : '← Back in time') : 'Today';
     curAct = drawPolities();
+    drawCountries();
     drawLayers();
     drawPins();
     placeOverlay();
@@ -630,6 +663,7 @@ function toggleLayer(k, v = !on.has(k)) { v ? on.add(k) : on.delete(k); drawLaye
 $('laybtn').onclick = () => { const p = $('laypop'); p.hidden = !p.hidden; $('laybtn').setAttribute('aria-expanded', String(!p.hidden)); };
 $('laypop').onchange = ev => { const k = ev.target.id.replace('ly-', ''); toggleLayer(k, ev.target.checked); };
 $('play').onclick = () => togglePlay();
+$('todaybtn').onclick = goToday;
 $('speed').onchange = e => { speed = +e.target.value; };
 const step = dir => setY(f2y(y2f(Y) + dir * .004));
 $('back').onclick = () => step(-1);
@@ -659,7 +693,7 @@ let hits = [], hi = 0;
 $('search').addEventListener('input', ev => {
   const q = ev.target.value.trim().toLowerCase();
   if (q.length < 2) { $('results').classList.remove('on'); return; }
-  const all = [...P, ...PP, ...E, ...Object.entries(L).filter(([k]) => k !== 'modern').flatMap(([, v]) => v)];
+  const all = [...C.filter(c => c.s || c.pf), ...P, ...PP, ...E, ...Object.entries(L).filter(([k]) => k !== 'modern').flatMap(([, v]) => v)];
   hits = all.filter(o => nameOf(o).toLowerCase().includes(q))
     .sort((a, b) => nameOf(b).toLowerCase().startsWith(q) - nameOf(a).toLowerCase().startsWith(q) || (a.tier ?? 1) - (b.tier ?? 1)).slice(0, 14);
   hi = 0; showHits();
@@ -738,16 +772,253 @@ function endQuiz() {
 }
 $('quizbtn').onclick = startQuiz;
 
+// ---------- today view: the end of the timeline shows the present-day world ----------
+// The present is a moment in time, not a layer: from TODAY0 on, hand-drawn polities give way to
+// real country borders, coloured by a chosen measure, with country cards in the panel.
+const TODAY0 = 2020;
+const isToday = () => Y >= TODAY0;
+let C = [], CBY = new Map(), WORLD = null, metric = 'none', histY = null;
+const SEQ = ['#0e3d7e', '#1757ac', '#2370cd', '#338ced', '#6aabf1', '#9dc8f7', '#cce3fd'];   // dark -> light: low values recede into the night map
+const RED2 = '#b8393a', RED1 = '#eb6263', MID = '#6b7475', BL1 = '#1b64be', BL2 = '#338ced', BL3 = '#9dc8f7';
+const fmtMoney = n => n >= 1e12 ? '$' + (n / 1e12).toFixed(n >= 1e13 ? 0 : 1) + ' trillion' : n >= 1e9 ? '$' + (n / 1e9).toFixed(n >= 1e10 ? 0 : 1) + ' billion'
+  : n >= 1e6 ? '$' + Math.round(n / 1e6) + ' million' : '$' + Math.round(n).toLocaleString('en-US');
+const short$ = n => n >= 1e12 ? '$' + n / 1e12 + 'T' : n >= 1e9 ? '$' + n / 1e9 + 'B' : n >= 1e3 ? '$' + n / 1e3 + 'k' : '$' + n;
+const shortN = n => n >= 1e9 ? n / 1e9 + 'B' : n >= 1e6 ? n / 1e6 + 'M' : n >= 1e3 ? n / 1e3 + 'k' : String(n);
+const pct = n => (Math.abs(n) < 10 ? n.toFixed(1) : Math.round(n)) + '%';
+const sgn = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toFixed(1) + '%';
+const METRICS = [
+  {k: 'none', n: 'Region (political map)'},
+  {k: 'pop', n: 'Population', b: [1e6, 5e6, 1e7, 3e7, 1e8, 3e8], v: n => fmtPop(n), s: shortN},
+  {k: 'gdp', n: 'GDP (size of economy)', b: [1e10, 3e10, 1e11, 3e11, 1e12, 5e12], v: fmtMoney, s: short$},
+  {k: 'gdppc', n: 'GDP per person', b: [1000, 2500, 5000, 10000, 25000, 50000], v: fmtMoney, s: short$},
+  {k: 'gdppc_ppp', n: 'GDP per person, price-adjusted (PPP)', b: [2500, 5000, 10000, 20000, 40000, 70000], v: fmtMoney, s: short$},
+  {k: 'growth', n: 'Economic growth (last year)', b: [-2, 0, 2, 4, 6], cols: [RED2, RED1, MID, BL1, BL2, BL3], v: sgn, s: n => n + '%'},
+  {k: 'popgrowth', n: 'Population growth per year', b: [-0.5, 0.5, 1.5, 2.5], cols: [RED1, MID, BL1, BL2, BL3], v: sgn, s: n => n + '%'},
+  {k: 'fertility', n: 'Children per woman', b: [1.3, 1.8, 2.4, 3.5, 5], cols: [RED2, RED1, MID, BL1, BL2, BL3], v: n => n.toFixed(1), s: String, note: '≈2.1 keeps a population stable'},
+  {k: 'life', n: 'Life expectancy', b: [60, 65, 70, 75, 80], v: n => n.toFixed(1) + ' years', s: String},
+  {k: 'urban', n: 'Share living in cities', b: [20, 35, 50, 65, 80], v: pct, s: n => n + '%'},
+  {k: 'agri', n: 'Farming share of the economy', b: [2, 5, 10, 20, 30], v: pct, s: n => n + '%'},
+];
+const MET = k => METRICS.find(m => m.k === k) || METRICS[0];
+const metCols = m => m.cols || SEQ.slice(SEQ.length - m.b.length - 1);
+function metColour(m, v) {
+  if (v == null) return null;
+  let i = 0; while (i < m.b.length && v >= m.b[i]) i++;
+  return metCols(m)[i];
+}
+function ctryFill(c) {
+  if (metric === 'none') return c.s || c.pf ? c.col : null;
+  return metColour(MET(metric), c.s?.[metric]);
+}
+
+function prepCountries(topo, stats, profiles) {
+  WORLD = stats.world || null;
+  const pf = new Map((Array.isArray(profiles) ? profiles : []).map(p => [p.id, p]));
+  const groups = new Map();
+  for (const f of topojson.feature(topo, topo.objects.countries).features) {
+    const nm = f.properties?.name; if (!nm) continue;
+    const key = f.id || 'n:' + nm;
+    if (!groups.has(key)) groups.set(key, {key, nm, polys: []});
+    const g = groups.get(key);   // features sharing an id (Ashmore and Cartier -> Australia) merge into one country
+    g.polys.push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
+  }
+  C = [...groups.values()].map(g => {
+    const f = {type: 'Feature', geometry: {type: 'MultiPolygon', coordinates: g.polys}};
+    let best = null, ba = 0, tot = 0;
+    for (const p of g.polys) { const gg = {type: 'Polygon', coordinates: p}, a = path.area(gg); tot += a; if (a > ba) { ba = a; best = gg; } }
+    const s = stats[g.key], prof = pf.get(g.key);
+    const c = {id: 'm:' + g.key, key: g.key, t: 'c', name: prof?.name || g.nm, f, d: path(f) || '', b: path.bounds(f),
+      c: best ? path.centroid(best) : [0, 0], area: tot, s, pf: prof, region: s?.region || 'oceania'};
+    c.col = colour({id: c.key, region: c.region});
+    if (prof?.capital?.lon != null) c.cap = [prof.capital.lon, prof.capital.lat];
+    return c;
+  }).filter(c => c.d).sort((a, b) => b.area - a.area);
+  CBY = new Map(C.map(c => [c.key, c]));
+}
+
+// sample points inside each country, for linking countries to the polities that held their ground
+function samplesOf(c) {
+  if (c.pts) return c.pts;
+  const [[x0, y0], [x1, y1]] = d3.geoBounds(c.f);
+  const X1 = x1 < x0 ? x1 + 360 : x1, pts = [];
+  for (let div = 6; div <= 24 && pts.length < 6; div *= 2) {
+    pts.length = 0;
+    const sx = (X1 - x0) / div, sy = (y1 - y0) / div;
+    for (let i = 0.5; i < div; i++) for (let j = 0.5; j < div; j++) {
+      let lon = x0 + i * sx; if (lon > 180) lon -= 360;
+      const q = [lon, y0 + j * sy];
+      if (d3.geoContains(c.f, q)) pts.push(q);
+    }
+    if (div === 6 && (X1 - x0) * (y1 - y0) > 400) break;   // big country: 6x6 grid is plenty
+  }
+  if (!pts.length) { const q = proj.invert(c.c); if (q) pts.push(q); if (c.cap) pts.push(c.cap); }
+  return (c.pts = pts.length > 40 ? pts.filter((_, i) => i % Math.ceil(pts.length / 40) === 0) : pts);
+}
+const boxHit = (a, b) => a && b && a[0][0] <= b[1][0] && a[1][0] >= b[0][0] && a[0][1] <= b[1][1] && a[1][1] >= b[0][1];
+// past polities on this country's soil: capital inside it, or covering a good share of it at some keyframe
+function historyOf(c) {
+  if (c.hist) return c.hist;
+  const pts = samplesOf(c), out = [];
+  for (const p of P) {
+    if (p.kind === 'bloc') continue;
+    let share = 0;
+    for (const s of p.shapes) {
+      if (!s.g.geometries.length || !boxHit(s.b, c.b)) continue;
+      let n = 0; for (const q of pts) if (d3.geoContains(s.g, q)) n++;
+      share = Math.max(share, n / pts.length);
+    }
+    const cp = p.capital?.lon != null && proj([p.capital.lon, p.capital.lat]);
+    const capIn = !!cp && boxHit([cp, cp], c.b) && d3.geoContains(c.f, [p.capital.lon, p.capital.lat]);
+    // hand-drawn borders are good to a degree or two, so small countries count any real overlap
+    const thr = c.area < 15 ? 0.01 : c.area < 200 ? 0.12 : 0.25;
+    if (capIn || share >= thr) out.push({p, share, capIn});
+  }
+  out.sort((a, b) => a.p.start - b.p.start);
+  return (c.hist = out);
+}
+// present-day countries covering a polity's territory at the shown keyframe
+function todayOf(p) {
+  const s = shapeAt(p, alive(p) ? Y : p.shapes[Math.min(1, p.shapes.length - 1)].year);
+  if (!s.g.geometries.length) return [];
+  const out = [];
+  for (const c of C) {
+    if (!c.s || !boxHit(s.b, c.b)) continue;
+    const pts = samplesOf(c);
+    let n = 0; for (const q of pts) if (d3.geoContains(s.g, q)) n++;
+    if (n / pts.length >= (c.area < 15 ? 0.01 : c.area < 200 ? 0.2 : 0.3)) out.push(c);
+  }
+  return out.sort((a, b) => b.area - a.area);
+}
+
+let gCtry;
+function drawCountries() {
+  const data = isToday() ? C : [];
+  gCtry.selectAll('path.ctry').data(data, c => c.key).join(
+    en => en.append('path').attr('class', 'ctry').attr('d', c => c.d)
+      .on('pointerenter', ev => ev.currentTarget.classList.add('hov'))
+      .on('pointermove', (ev, c) => tipOn(ev, ctryTip(c)))
+      .on('pointerleave', ev => { tipOff(); ev.currentTarget.classList.remove('hov'); })
+      .on('click', (ev, c) => { if (quiz?.mode === 'where' && quiz.phase === 'ask') return; ev.stopPropagation(); if (c.s || c.pf) open(c); }),
+    up => up, ex => ex.remove()
+  ).attr('fill', c => ctryFill(c) || 'var(--land)').attr('fill-opacity', metric === 'none' ? .6 : .92)
+    .classed('nod', c => !ctryFill(c)).classed('sel', c => c === sel);
+  gCtry.classed('cdim', sel?.t === 'c' && isToday());
+  drawTodayKey();
+}
+function ctryTip(c) {
+  const m = MET(metric), v = c.s?.[m.k];
+  const line = m.k === 'none' ? (c.pf?.line ? '' : RNAME[c.region] || '') : v != null ? `${m.n}: ${m.v(v)}` : `${m.n}: no data`;
+  return `<b>${esc(c.name)}</b>${esc(line || (c.s ? 'Population ' + fmtPop(c.s.pop) : ''))}`;
+}
+function drawTodayKey() {
+  const k = $('todaykey'), show = isToday() && !quiz;
+  k.hidden = !show;
+  $('legend').style.bottom = show ? (k.offsetHeight + 26) + 'px' : '';
+  if (!show || k.dataset.m === metric) return;
+  k.dataset.m = metric;
+  const m = MET(metric);
+  const sw = m.b ? metCols(m).map((c, i) => `<span><i style="background:${c}"></i>${esc(i === 0 ? '<' + m.s(m.b[0]) : m.s(m.b[i - 1]) + '+')}</span>`).join('') + '<span><i style="background:var(--land);outline:1px dashed #5b7070;outline-offset:-1px"></i>no data</span>' : '';
+  k.innerHTML = `<label>Colour by <select id="metsel" aria-label="Colour countries by">${METRICS.map(x => `<option value="${x.k}" ${x.k === metric ? 'selected' : ''}>${esc(x.n)}</option>`).join('')}</select></label>
+    ${sw ? `<div class="sw">${sw}</div>` : ''}${m.note ? `<div class="note">${esc(m.note)}</div>` : ''}`;
+  $('metsel').onchange = ev => setMetric(ev.target.value);
+  $('legend').style.bottom = (k.offsetHeight + 26) + 'px';
+}
+function setMetric(k) { metric = k; lastSig = ''; render(); snap(); }
+function goToday() {
+  if (isToday()) { setY(histY ?? 1900); histY = null; }
+  else { histY = Y; togglePlay(false); setY(MAXY); }
+}
+
+// the panel's "world today" overview, written around live figures
+function worldText() {
+  const w = WORLD; if (!w) return 'Present-day figures did not load.';
+  const top = C.filter(c => c.s?.gdp).sort((a, b) => b.s.gdp - a.s.gdp).slice(0, 5).map(c => c.name);
+  const old = C.filter(c => c.s?.fertility != null && c.s.pop > 5e6).sort((a, b) => a.s.fertility - b.s.fertility).slice(0, 3).map(c => c.name);
+  return `About ${fmtPop(w.pop)} people now share a world economy of roughly ${fmtMoney(w.gdp)} a year, about ${fmtMoney(w.gdppc)} per person, an average that hides a gap of more than a hundredfold between the richest and poorest countries. The five largest economies are ${top.slice(0, 4).join(', ')} and ${top[4]}. ` +
+    `${pct(w.urban)} of humanity lives in cities. Women have ${w.fertility.toFixed(1)} children on average, near the level that keeps a population stable, but the spread is enormous: ${old.join(', ')} are far below it and ageing fast, while much of Africa is still young and growing. Life expectancy worldwide is ${Math.round(w.life)} years. ` +
+    `Pick a measure under "Colour by", or click any country for its numbers, what it makes, and the states that held its ground through history.`;
+}
+function rankRows() {
+  const m = metric === 'none' ? MET('pop') : MET(metric);
+  const rows = C.filter(c => c.s?.[m.k] != null && (c.pf?.status !== 'territory' || c.s.pop > 1e6)).sort((a, b) => b.s[m.k] - a.s[m.k]);
+  return {m, rows: rows.slice(0, lvl === 1 ? 10 : lvl === 2 ? 25 : rows.length), n: rows.length};
+}
+
+// ---------- country card and full profile ----------
+const statYr = (s, k) => s?.[k + '_y'] ? `<small>${s[k + '_y']}</small>` : '';
+function statGrid(s) {
+  if (!s) return '';
+  const cell = (lab, k, f) => s[k] != null ? `<div><dt>${lab}</dt><dd>${esc(f(s[k]))}${statYr(s, k)}</dd></div>` : '';
+  return `<dl class="stats">${cell('Population', 'pop', fmtPop)}${cell('GDP', 'gdp', fmtMoney)}${cell('GDP per person', 'gdppc', fmtMoney)}${cell('Economic growth', 'growth', sgn)}</dl>`;
+}
+function splitBar(s) {
+  if (s?.agri == null || s.industry == null || s.services == null) return '';
+  const t = s.agri + s.industry + s.services, c = ['#f2c14e', '#ff7a59', '#338ced'];
+  return `<div class="sub">Where the economy's output comes from</div><div class="split">${[s.agri, s.industry, s.services].map((v, i) => `<i style="width:${v / t * 100}%;background:${c[i]}"></i>`).join('')}</div>
+    <div class="splitkey"><span><b style="background:${c[0]}"></b>Farming ${pct(s.agri)}</span><span><b style="background:${c[1]}"></b>Industry ${pct(s.industry)}</span><span><b style="background:${c[2]}"></b>Services ${pct(s.services)}</span></div>`;
+}
+function histChips(c, max) {
+  const h = historyOf(c).filter(o => vis(o.p) || o.capIn && (o.p.tier ?? 1) <= lvl + 1);
+  const shown = h.length > max ? h.filter(o => (o.p.tier ?? 1) === 1).concat(h.filter(o => (o.p.tier ?? 1) > 1)).slice(0, max).sort((a, b) => a.p.start - b.p.start) : h;
+  return {h, html: shown.map(o => `<button class="chip btn" data-hp="${P.indexOf(o.p)}"><i style="background:${o.p.col}"></i>${esc(o.p.name)} <small>${esc(fmt(o.p.start))}</small></button>`).join('')};
+}
+function countryCard(c) {
+  const pf = c.pf || {}, s = c.s;
+  const {h, html} = histChips(c, lvl === 1 ? 8 : lvl === 2 ? 16 : 60);
+  const notes = (pf.notes || []).slice(0, lvl === 1 ? 1 : 9);
+  const facts = [['Capital', pf.capital?.name], ['Languages', pf.languages?.join(', ')], ['Religion', pf.religions], ['Government', pf.government], ['Currency', pf.currency]].filter(f => f[1]);
+  const more = lvl > 1 ? `
+    ${pf.industries?.length ? `<div class="sub">Major industries</div><div class="chips">${pf.industries.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>` : ''}
+    ${pf.exports?.length ? `<div class="sub">Top exports</div><p style="font-size:13.5px">${esc(pf.exports.join(' · '))}</p>` : ''}
+    ${s ? `<dl class="stats">${[['Life expectancy', 'life', v => v.toFixed(0) + ' years'], ['Children per woman', 'fertility', v => v.toFixed(1)], ['Living in cities', 'urban', pct], ['GDP per person (PPP)', 'gdppc_ppp', fmtMoney]].filter(x => s[x[1]] != null).map(([l, k, f]) => `<div><dt>${l}</dt><dd>${esc(f(s[k]))}${statYr(s, k)}</dd></div>`).join('')}</dl>` : ''}
+    ${splitBar(s)}
+    ${facts.length ? `<dl class="facts">${facts.map(f => `<dt>${f[0]}</dt><dd>${PL(f[1])}</dd>`).join('')}</dl>` : ''}` : '';
+  return `<h2>${esc(c.name)}</h2><div class="meta">Today · ${esc(pf.status === 'territory' ? 'territory' : pf.status === 'disputed' ? 'disputed status' : 'country')} · ${esc(RNAME[c.region] || '')}</div>
+    ${pf.line ? `<p>${PL(pf.line)}</p>` : ''}
+    ${statGrid(s)}${s ? `<div class="src">Source: ${esc(s.src)}. Growth is real GDP change over the year.</div>` : ''}
+    ${more}
+    ${notes.length ? `<div class="sub">${lvl === 1 ? 'Worth knowing' : 'Worth knowing'}</div><ul class="notes">${notes.map(n => `<li>${PL(n)}</li>`).join('')}</ul>` : ''}
+    ${html ? `<div class="sub">History of this land <span style="color:var(--mute)">· click to travel back</span></div><div class="chips">${html}</div>${h.length > 8 && lvl === 1 ? `<div class="src" style="margin-top:4px">${h.length} states in all: see the full profile.</div>` : ''}` : ''}
+    <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="more" id="readmore">Read the full profile</button></div>
+    <button class="x" aria-label="Close">×</button>`;
+}
+function openCountryReader(c) {
+  const pf = c.pf || {}, s = c.s || {}, dp = pf.deep || {}, r = $('reader'), h = historyOf(c);
+  const rows = [['Population', 'pop', fmtPop], ['Population growth', 'popgrowth', sgn], ['GDP', 'gdp', fmtMoney], ['GDP per person', 'gdppc', fmtMoney], ['GDP per person, price-adjusted (PPP)', 'gdppc_ppp', fmtMoney],
+    ['Economic growth', 'growth', sgn], ['Farming / industry / services', 'agri', () => [s.agri, s.industry, s.services].map(v => v == null ? '–' : pct(v)).join(' / ')],
+    ['Life expectancy', 'life', v => v.toFixed(1) + ' years'], ['Children per woman', 'fertility', v => v.toFixed(2)], ['Living in cities', 'urban', pct], ['Land area', 'area', v => Math.round(v).toLocaleString('en-US') + ' km²']].filter(x => s[x[1]] != null);
+  const facts = [['Official name', pf.official], ['Capital', pf.capital?.name], ['Government', pf.government], ['Languages', pf.languages?.join(', ')], ['Religion', pf.religions], ['Currency', pf.currency]].filter(f => f[1]);
+  r.innerHTML = `<div class="in"><div class="bar"><span class="crumb">Today · ${esc(RNAME[c.region] || '')}</span><button id="rclose">Back to the map</button></div>
+    <h1>${esc(c.name)}</h1><div class="meta">${esc(pf.official || '')}</div>${pf.line ? `<p class="lede">${PL(pf.line)}</p>` : ''}
+    ${facts.length ? `<dl>${facts.map(f => `<div><dt>${esc(f[0])}</dt><dd>${PL(f[1])}</dd></div>`).join('')}</dl>` : ''}
+    ${rows.length ? `<h2>In numbers</h2><table>${rows.map(([l, k, f]) => `<tr><td>${esc(l)}</td><td>${esc(f(s[k]))}</td><td class="yr">${s[k + '_y'] || ''}</td></tr>`).join('')}</table><p class="src">Source: ${esc(s.src)} (most recent year available).</p>` : ''}
+    ${pf.industries?.length ? `<h2>What it makes</h2><p><b>Industries:</b> ${PL(pf.industries.join(', '))}.</p>${pf.exports?.length ? `<p><b>Top exports:</b> ${PL(pf.exports.join(', '))}.</p>` : ''}` : ''}
+    ${(dp.sections || []).map(x => `<h2>${esc(x.title)}</h2>${x.text.split(/\n+/).map(t => `<p>${PL(t)}</p>`).join('')}`).join('')}
+    ${pf.notes?.length ? `<div class="legacy"><h2 style="margin-top:0">Worth knowing</h2><ul>${pf.notes.map(n => `<li>${PL(n)}</li>`).join('')}</ul></div>` : ''}
+    ${h.length ? `<h2>History of this land</h2><p class="src">States in this atlas that ruled from, or covered much of, today's ${esc(c.name)}. Click one to travel back to it.</p><ol class="ev">${h.map(o => `<li><button data-hp="${P.indexOf(o.p)}"><span class="y">${esc(fmt(o.p.start))}</span><span><span class="t">${esc(o.p.name)}</span> <span class="c">· ${esc(o.p.kind)} · ${esc(fmtSpan(o.p.start, o.p.end))}${o.capIn ? ' · ruled from here' : ''}</span></span></button></li>`).join('')}</ol>` : ''}
+    <p style="margin-top:28px"><button id="rclose2">Back to the map</button></p></div>`;
+  r.hidden = false; r.scrollTop = 0;
+  setTimeout(() => flyTo(c.b, 5), 30);
+  r.onclick = ev => {
+    if (ev.target.closest('#rclose,#rclose2')) { r.hidden = true; return; }
+    const b = ev.target.closest('[data-hp]'); if (b) { r.hidden = true; open(P[+b.dataset.hp]); }
+  };
+}
+function todayChips(p) {
+  const all = todayOf(p), t = all.slice(0, lvl === 1 ? 12 : 60);
+  return t.length ? `<div class="sub">Today this land is</div><div class="chips">${t.map(c => `<button class="chip btn" data-tc="${esc(c.key)}"><i style="background:${c.col}"></i>${esc(c.name)}</button>`).join('')}${all.length > t.length ? `<span class="chip"><small>+${all.length - t.length} more in More / Everything</small></span>` : ''}</div>` : '';
+}
+
 // ---------- persistence across reloads ----------
-function snap() { window.claude?.hot?.snapshot?.(() => ({Y, lvl, on: [...on]})); }
+function snap() { window.claude?.hot?.snapshot?.(() => ({Y, lvl, on: [...on], metric})); }
 addEventListener('claude:export', e => e.detail.setRows('#evlist', E.map(x => ({Year: fmt(x.year), Event: x.title, Category: x.category, Description: x.text}))));
 
 // ---------- boot ----------
 async function boot(saved) {
   try {
     const soft = u => load(u).catch(err => { console.warn(err.message); return {}; });
-    const [topo, ctry, ...rest] = await Promise.all([
-      load('data/land-50m.json'), soft('data/countries-110m.json'),
+    const [topo, ctry, tstats, tprof, ...rest] = await Promise.all([
+      load('data/land-50m.json'), soft('data/countries-50m.json'), soft('data/today-stats.json'), soft('data/today.json'),
       ...ERAS.map(k => soft(`data/era-${k}.json`)),
       ...ERAS.map(k => soft(`data/deep-${k}.json`)),
       ...LAYERS.filter(l => l.k !== 'modern').map(l => soft(`data/layer-${l.k}.json`)),
@@ -757,12 +1028,8 @@ async function boot(saved) {
     land = topojson.feature(topo, topo.objects.land);
     if (ctry.objects) {
       borders = topojson.mesh(ctry, ctry.objects.countries, (a, b) => a !== b);
-      L.modern = topojson.feature(ctry, ctry.objects.countries).features.filter(f => f.properties?.name).map(f => {
-        const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
-        let best = null, ba = 0;
-        for (const c of polys) { const g = {type: 'Polygon', coordinates: c}, a = path.area(g); if (a > ba) { ba = a; best = g; } }
-        return {id: 'm:' + f.id, name: f.properties.name, c: best ? path.centroid(best) : [0, 0], area: ba};
-      }).sort((a, b) => b.area - a.area);
+      prepCountries(ctry, tstats, tprof);
+      L.modern = C;
     }
     const n = ERAS.length;
     prep(rest.slice(0, n), rest.slice(n, 2 * n), rest.slice(2 * n));
@@ -777,11 +1044,21 @@ async function boot(saved) {
     const sro = new ResizeObserver(() => svg.call(zoom.transform, fit()));
     sro.observe($('stage'));
     if (typeof saved?.Y === 'number') Y = saved.Y;
+    if (saved?.metric) metric = saved.metric;
+    // deep links: #y=2026&m=gdppc&c=702 (year, colour-by measure, country)
+    const hp = new URLSearchParams(location.hash.slice(1));
+    if (hp.has('y')) Y = clamp(+hp.get('y') || Y, MINY, MAXY);
+    if (hp.has('m') && METRICS.some(m => m.k === hp.get('m'))) metric = hp.get('m');
     if (saved?.on) for (const k of saved.on) if (L[k]?.length) on.add(k);
     drawLayerUI();
     if (innerWidth <= 900) $('panel').classList.add('closed');
     setLvl(saved?.lvl || 1);
     $('loading').remove();
+    if (hp.has('c') && CBY.get(hp.get('c'))) setTimeout(() => open(CBY.get(hp.get('c'))), 600);
+    if (hp.has('p') && P.find(p => p.id === hp.get('p'))) setTimeout(() => open(P.find(p => p.id === hp.get('p'))), 600);
+    if (hp.has('lvl')) setLvl(+hp.get('lvl') || 1);
+    // warm the country sample points in idle time so the first history link is instant
+    let ci = 0; const warm = () => { const t0 = performance.now(); while (ci < C.length && performance.now() - t0 < 12) samplesOf(C[ci++]); if (ci < C.length) setTimeout(warm, 30); }; setTimeout(warm, 1500);
   } catch (err) {
     msg.textContent = 'Could not load the atlas data: ' + err.message;
   }

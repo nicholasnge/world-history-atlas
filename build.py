@@ -1,5 +1,6 @@
 """Build the website into docs/ (served by GitHub Pages): page + compact data.
 - merges data/gazetteer-part-*.json into gazetteer.json (first entry per name wins)
+- merges data/today-part-*.json (present-day country profiles) into today.json
 - rounds coordinates to 0.01 deg (~1 km) and minifies JSON
 """
 import glob, json, os, shutil
@@ -20,7 +21,7 @@ def dump(d, name):
     with open(out, "w", encoding="utf-8") as f: json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
     return os.path.getsize(out)
 
-tot, gaz, seen = 0, [], set()
+tot, gaz, seen, today = 0, [], set(), {}
 for p in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
     n = os.path.basename(p)
     if ".part-" in n: continue
@@ -29,8 +30,13 @@ for p in sorted(glob.glob(os.path.join(ROOT, "data", "*.json"))):
             if g.get("name") and g["name"] not in seen:
                 seen.add(g["name"]); gaz.append({k: v for k, v in g.items() if k in ("name", "aliases", "lon", "lat", "kind", "r")})
         continue
-    if n == "gazetteer.json": continue
+    if n.startswith("today-part-"):
+        for c in json.load(open(p, encoding="utf-8")):
+            if c.get("id") and c["id"] not in today: today[c["id"]] = c
+        continue
+    if n in ("gazetteer.json", "today.json", "countries-110m.json"): continue
     with open(p, encoding="utf-8") as f: d = json.load(f)
     tot += dump(d if n.startswith(("land-", "countries-")) else rnd(d), n)
 if gaz: tot += dump(rnd(gaz), "gazetteer.json")
-print(f"docs/ built: data {tot/1e6:.1f} MB, gazetteer {len(gaz)} places")
+if today: tot += dump(rnd(list(today.values())), "today.json")
+print(f"docs/ built: data {tot/1e6:.1f} MB, gazetteer {len(gaz)} places, {len(today)} country profiles")

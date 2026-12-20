@@ -1,0 +1,1540 @@
+[
+ {
+  "id": "804",
+  "name": "Ukraine",
+  "official": "Ukraine",
+  "status": "sovereign",
+  "capital": {
+   "name": "Kyiv",
+   "lon": 30.52,
+   "lat": 50.45
+  },
+  "government": "Semi-presidential republic, under martial law since 2022",
+  "languages": [
+   "Ukrainian",
+   "Russian",
+   "Crimean Tatar",
+   "Hungarian",
+   "Romanian"
+  ],
+  "religions": "Orthodox Christianity ~70% (split between rival churches), Greek Catholic ~8%, other Christian ~5%, no religion ~10%",
+  "currency": "Ukrainian hryvnia (UAH)",
+  "line": "Europe's largest country wholly within the continent, fighting a full-scale Russian invasion since February 2022 while holding onto its role as a major grain exporter.",
+  "industries": [
+   "Grain and oilseed farming",
+   "Sunflower oil crushing",
+   "Iron ore mining and steelmaking",
+   "Drone and defence manufacturing",
+   "IT and software outsourcing",
+   "Electricity and nuclear power"
+  ],
+  "exports": [
+   "Sunflower oil",
+   "Maize",
+   "Wheat",
+   "Iron ore",
+   "Rapeseed and soybeans"
+  ],
+  "notes": [
+   "Ukraine is the world's leading exporter of sunflower oil; when Russia blockaded its Black Sea ports in 2022, shipments first moved via a UN-brokered corridor and then, from 2023, through a Ukrainian-defended sea lane out of Odesa.",
+   "With almost no warship fleet of its own, Ukraine used naval drones and missiles to push much of Russia's Black Sea Fleet out of Sevastopol and the western Black Sea.",
+   "The state app Diia lets citizens carry digital passports and driving licences and register a business from a phone, and it kept working through wartime.",
+   "The Chornobyl exclusion zone north of Kyiv, abandoned after the 1986 reactor disaster, has become an accidental wildlife refuge with wolves, elk and Przewalski's horses."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Ukraine's black-earth soils make it one of the world's great breadbaskets, and grain, oilseeds and vegetable oil dominate its exports. Heavy industry built in Soviet times, steel mills, coal mines and machine works, was concentrated in the east, around Donetsk, Kharkiv, Zaporizhzhia and Mariupol, much of which has been occupied or wrecked by the war. Russian strikes on power plants and grids have forced rolling blackouts and a scramble for decentralised generation. The economy shrank sharply in 2022 and has since partly recovered, propped up by Western budget support and loans. Defence production, especially drones, has grown into a major industry, and the IT sector kept exporting services remotely. Reconstruction needs are enormous, and the country remains highly dependent on foreign financing."
+    },
+    {
+     "title": "People and society",
+     "text": "Ukrainians are the large majority, with a sizeable Russian minority historically concentrated in the east and south, and smaller Crimean Tatar, Hungarian, Romanian and Bulgarian communities. Most people are bilingual, but since 2014, and much more since 2022, many Russian speakers have switched to Ukrainian in public life. The war has driven millions abroad, mainly to Poland, Germany and the Czech Republic, and displaced millions more inside the country, many moving west to Lviv and Kyiv. Birth rates were already among the lowest in Europe before the invasion, and casualties and emigration have deepened a demographic crisis. Religious life is divided between the independent Orthodox Church of Ukraine and the church historically tied to Moscow, which has faced legal restrictions."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Ukraine is a semi-presidential republic with a single-chamber parliament, the Verkhovna Rada; elections have been suspended under martial law. Russia annexed Crimea in 2014, backed separatists in Donbas, and launched a full-scale invasion in February 2022; it now occupies roughly a fifth of Ukraine's territory and claims to have annexed four more regions, claims almost no other states recognise. Ukraine is backed militarily and financially by the United States, the European Union, Britain and others. It became an EU candidate in 2022 and opened accession talks in 2024, and seeks NATO membership. The war's outcome and any ceasefire terms remain unresolved and fluid."
+    },
+    {
+     "title": "How it got here",
+     "text": "Kyivan Rus, a medieval state centred on Kyiv, is claimed as a forebear by Ukraine, Russia and Belarus. After the Mongol conquest the lands were divided between Poland-Lithuania and later Muscovy, with Cossack hosts on the Dnipro steppe in between. By the late 1700s most of Ukraine lay in the Russian Empire, with Galicia under Austria. A brief independence in 1917 to 1921 ended in Soviet rule; Stalin's man-made famine of 1932 to 1933, the Holodomor, killed millions. Ukraine became independent when the Soviet Union dissolved in 1991. Struggles between westward and Moscow-leaning paths produced the Orange Revolution of 2004 and the Maidan protests of 2013 to 2014, which Russia answered with annexation and war."
+    }
+   ]
+  }
+ },
+ {
+  "id": "724",
+  "name": "Spain",
+  "official": "Kingdom of Spain",
+  "status": "sovereign",
+  "capital": {
+   "name": "Madrid",
+   "lon": -3.7,
+   "lat": 40.42
+  },
+  "government": "Parliamentary constitutional monarchy with autonomous communities",
+  "languages": [
+   "Spanish",
+   "Catalan",
+   "Galician",
+   "Basque"
+  ],
+  "religions": "Catholicism ~55%, no religion ~40%, Islam ~3%, other ~2%",
+  "currency": "Euro (EUR)",
+  "line": "A major EU economy built on tourism, cars and farm exports, with strong regional identities, above all in Catalonia and the Basque Country, shaping its politics.",
+  "industries": [
+   "Tourism and hospitality",
+   "Car and auto-parts manufacturing",
+   "Agrifood (olive oil, fruit, vegetables, pork)",
+   "Renewable energy (solar and wind)",
+   "Banking",
+   "Fashion retail"
+  ],
+  "exports": [
+   "Cars and auto parts",
+   "Pharmaceuticals",
+   "Fruit, vegetables and olive oil",
+   "Pork",
+   "Refined petroleum"
+  ],
+  "notes": [
+   "Spain produces roughly 40 to 50 percent of the world's olive oil, most of it from the olive groves of Andalusia, especially the province of Jaén.",
+   "Spain's famously late meal times are partly blamed on its clock: it sits in the same longitudes as Britain but has used Central European Time since Franco aligned it with Germany in 1940.",
+   "The cities of Ceuta and Melilla on the Moroccan coast give the European Union its only land borders in mainland Africa.",
+   "The greenhouses around Almería cover so much ground that the area is called the sea of plastic, and they supply a large share of Europe's winter vegetables."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Spain is one of the most visited countries on Earth, and tourism along the Mediterranean coast, the Balearic and Canary Islands and in cities like Barcelona and Seville is a pillar of the economy. It is Europe's second-largest car producer after Germany, with foreign-owned plants in Valencia, Zaragoza, Barcelona and Vigo. Agriculture is intensely export-oriented: olive oil, citrus, greenhouse vegetables, wine and pork. Abundant sun and wind have made Spain a leader in renewables. Big banks and firms such as Inditex, owner of Zara, have global reach. The 2008 property crash caused a deep slump and very high unemployment; growth has since been among the strongest in the eurozone, but unemployment, housing costs and water scarcity in the south remain chronic problems."
+    },
+    {
+     "title": "People and society",
+     "text": "Spain is a country of strong regional identities. Catalan is spoken in Catalonia, Valencia and the Balearics, Galician in the north-west and Basque in the Basque Country and Navarre. Madrid and Barcelona are the dominant cities, while large parts of the interior, sometimes called empty Spain, have been losing people for decades. Spain has one of the world's lowest birth rates and one of its highest life expectancies, so population growth comes almost entirely from immigration, especially from Latin America and Morocco. Society has secularised quickly: Spain legalised same-sex marriage in 2005, among the first countries to do so. Family ties, late-evening social life and the Mediterranean diet remain central to everyday life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Spain is a parliamentary monarchy; the king is head of state and the prime minister leads a government answerable to the Cortes Generales. Power is heavily devolved to 17 autonomous communities. The old two-party system has fragmented, making coalitions and minority governments common. Catalonia's unauthorised 2017 independence referendum provoked the country's sharpest constitutional crisis since the 1970s, followed by prosecutions and later a contested amnesty law. Spain is a member of the EU since 1986, NATO and the eurozone, and has close ties to Latin America and the Maghreb. It disputes British sovereignty over Gibraltar."
+    },
+    {
+     "title": "How it got here",
+     "text": "Muslim al-Andalus ruled much of Iberia for centuries until the Christian Reconquista ended with the fall of Granada in 1492, the same year Columbus reached the Americas. Spain then built a global empire funded by American silver, but declined over the following centuries and lost most American colonies by the 1820s and the rest in 1898. Political instability culminated in the Civil War of 1936 to 1939 and Franco's dictatorship, which lasted until his death in 1975. A negotiated transition produced the 1978 constitution, survived a coup attempt in 1981, and led to EU membership in 1986 and decades of modernisation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "703",
+  "name": "Slovakia",
+  "official": "Slovak Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bratislava",
+   "lon": 17.11,
+   "lat": 48.15
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Slovak",
+   "Hungarian",
+   "Romani",
+   "Rusyn"
+  ],
+  "religions": "Catholicism ~56%, no religion ~24%, Lutheran ~5%, Greek Catholic ~4%, other ~11%",
+  "currency": "Euro (EUR)",
+  "line": "A small Central European eurozone member that makes more cars per head than any other country, heavily tied to German supply chains.",
+  "industries": [
+   "Car manufacturing",
+   "Auto parts",
+   "Steel",
+   "Consumer electronics assembly",
+   "Machinery",
+   "Nuclear power generation"
+  ],
+  "exports": [
+   "Cars",
+   "Auto parts",
+   "Televisions and electronics",
+   "Iron and steel",
+   "Tyres and rubber products"
+  ],
+  "notes": [
+   "Slovakia produces more cars per inhabitant than any other country, at plants run by Volkswagen in Bratislava, Kia near Zilina, Stellantis in Trnava and Jaguar Land Rover in Nitra.",
+   "Bratislava is the only national capital that borders two other countries, Austria and Hungary, and lies about an hour from Vienna.",
+   "Slovakia split from the Czech Republic peacefully in 1993 without a referendum, an event known as the Velvet Divorce.",
+   "The wooden churches of the Carpathian foothills in the north-east, built without nails, are a UNESCO World Heritage site."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "After a slow start in the 1990s, Slovakia reinvented itself in the 2000s with tax reforms and foreign investment, becoming one of the most industrialised economies in the EU. The car industry dominates exports, backed by hundreds of parts suppliers; a Volvo plant near Kosice is the latest addition. U.S. Steel's mill in Kosice, Samsung's electronics plant in Galanta and the Mochovce and Bohunice nuclear stations are other anchors. Joining the euro in 2009 tied the country firmly to the German economy. The heavy reliance on a single industry makes Slovakia vulnerable to slowdowns in European car demand and the shift to electric vehicles, and regional gaps between prosperous Bratislava and the poorer east are wide."
+    },
+    {
+     "title": "People and society",
+     "text": "Slovaks make up most of the population, with a Hungarian minority of around 8 percent living mainly along the southern border, and a large Roma population, many in segregated settlements in the east facing deep poverty. Rusyns and Ukrainians live in the north-east. The country is mountainous, with the High Tatras forming a dramatic northern skyline, and has many small towns rather than big cities; Kosice is the only large city besides Bratislava. Catholicism is stronger than in neighbouring Czechia. The population is ageing, and many young people study or work abroad, especially in the Czech Republic, Austria and Britain."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Slovakia is a parliamentary republic with a directly elected president and a single-chamber National Council. It joined NATO and the EU in 2004 and the Schengen area in 2007. Politics is polarised between liberal pro-Western parties and nationalist-populist ones; in recent years the government has been more sceptical of military aid to Ukraine and of EU policy, while large street protests have defended media and judicial independence. Relations with Hungary over the Hungarian minority are sensitive but stable. An assassination attempt on the prime minister in 2024 underscored the country's polarisation."
+    },
+    {
+     "title": "How it got here",
+     "text": "For about a thousand years the Slovak lands were part of the Kingdom of Hungary; Bratislava, then Pressburg or Pozsony, served as Hungary's capital while the Ottomans held Buda. In 1918 Slovaks joined Czechs to form Czechoslovakia. During the Second World War a Nazi-aligned Slovak state existed until the Slovak National Uprising of 1944 and Soviet liberation. Communist rule followed; the 1968 Prague Spring was led by a Slovak, Alexander Dubcek. After the Velvet Revolution of 1989, tensions over power-sharing led to independence in 1993. Early isolation under a nationalist government gave way to reforms and EU and NATO entry in 2004."
+    }
+   ]
+  }
+ },
+ {
+  "id": "705",
+  "name": "Slovenia",
+  "official": "Republic of Slovenia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Ljubljana",
+   "lon": 14.51,
+   "lat": 46.06
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Slovene",
+   "Hungarian",
+   "Italian"
+  ],
+  "religions": "Catholicism ~55%, no religion ~25%, Islam ~3%, Orthodox ~2%, other or undeclared ~15%",
+  "currency": "Euro (EUR)",
+  "line": "The richest and most stable of the former Yugoslav republics, a small Alpine-Adriatic country with a strong export industry and low inequality.",
+  "industries": [
+   "Pharmaceuticals",
+   "Car and auto-parts manufacturing",
+   "Household appliances",
+   "Electrical equipment",
+   "Port logistics",
+   "Tourism"
+  ],
+  "exports": [
+   "Pharmaceuticals",
+   "Cars",
+   "Auto parts",
+   "Electrical machinery",
+   "Household appliances"
+  ],
+  "notes": [
+   "Slovenia was the first former communist country to adopt the euro, in 2007, and the first former Yugoslav republic to join the EU.",
+   "The Port of Koper, on a coastline of under 50 km, is Slovenia's only seaport but a major gateway for Austria, Hungary and other landlocked Central European states.",
+   "Slovene keeps the dual grammatical number, with separate word forms for exactly two of something, a feature lost in most other Indo-European languages.",
+   "The Lipizzaner horse breed, famous from Vienna's Spanish Riding School, takes its name from the stud at Lipica in the Slovenian Karst."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Slovenia was Yugoslavia's most industrialised and Western-oriented republic, and it made the transition to a market economy gradually, keeping many firms in domestic hands. Pharmaceuticals are the leading export, from Krka in Novo Mesto and Lek, part of Sandoz, in Ljubljana. Renault's Revoz plant, appliance maker Gorenje and many auto-parts suppliers tie the economy into German and Italian supply chains. Koper handles cargo for much of Central Europe. The country was hit hard by a banking crisis in 2012 to 2013 that required a state rescue, but has since recovered steadily. Tourism draws visitors to Lake Bled, the Julian Alps, the Postojna caves and the Adriatic coast. Ageing and labour shortages are the main long-term constraints."
+    },
+    {
+     "title": "People and society",
+     "text": "Most inhabitants are Slovenes, with small autochthonous Italian and Hungarian communities that have guaranteed seats in parliament, and larger communities of Bosniaks, Serbs and Croats who arrived in Yugoslav times. Around half the land is forested, and settlement is spread across many small towns; Ljubljana and Maribor are the only sizeable cities. Slovenia has some of the lowest income inequality and poverty rates in Europe, and outdoor activities such as hiking and skiing are central to national life; climbing Triglav, the highest peak, is something of a patriotic rite. The population is ageing and relies increasingly on workers from the Western Balkans."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Slovenia is a parliamentary republic with a directly elected, largely ceremonial president and a National Assembly elected by proportional representation, producing coalition governments. Politics swings between liberal and conservative camps. Slovenia joined NATO and the EU in 2004 and the euro and Schengen area in 2007. A long-running maritime border dispute with Croatia over the Bay of Piran was settled by an arbitration tribunal in 2017, but Croatia rejects the ruling. The two countries jointly own the Krsko nuclear power plant."
+    },
+    {
+     "title": "How it got here",
+     "text": "Slavic ancestors of the Slovenes settled the eastern Alps in the 6th century, and for most of the following millennium the region was ruled by Bavarian, Frankish and then Habsburg lords as provinces such as Carniola and Styria. A Slovene literary language took shape during the Reformation and national awakening of the 1800s. In 1918 Slovenia joined the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia. Under Tito it became the federation's most prosperous republic. Rising tensions with Belgrade led to a declaration of independence in June 1991, defended in a short Ten-Day War, after which Slovenia moved quickly towards the EU and NATO."
+    }
+   ]
+  }
+ },
+ {
+  "id": "688",
+  "name": "Serbia",
+  "official": "Republic of Serbia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Belgrade",
+   "lon": 20.46,
+   "lat": 44.82
+  },
+  "government": "Parliamentary republic with a powerful presidency",
+  "languages": [
+   "Serbian",
+   "Hungarian",
+   "Bosnian",
+   "Romani",
+   "Slovak"
+  ],
+  "religions": "Serbian Orthodox ~81%, Catholicism ~4%, Islam ~4%, other or undeclared ~11%",
+  "currency": "Serbian dinar (RSD)",
+  "line": "The largest successor of Yugoslavia, an EU candidate that balances ties with Europe, Russia and China and refuses to recognise Kosovo's independence.",
+  "industries": [
+   "Automotive parts and assembly",
+   "Copper mining and smelting",
+   "Agriculture and food processing",
+   "Steel",
+   "IT services",
+   "Electricity from lignite"
+  ],
+  "exports": [
+   "Insulated wire and cable",
+   "Copper and copper ore",
+   "Tyres",
+   "Maize",
+   "Frozen raspberries and fruit"
+  ],
+  "notes": [
+   "Serbia is one of the world's largest exporters of raspberries, most of them frozen and grown on small family plots around Arilje in the west.",
+   "Serbian is written in both Cyrillic and Latin scripts; Cyrillic is official, but Latin is common on shop signs, in newspapers and online.",
+   "Large protests have repeatedly flared over a planned Rio Tinto lithium mine in the Jadar valley, one of Europe's largest lithium deposits.",
+   "The collapse of a newly renovated railway station canopy in Novi Sad in November 2024, killing 16 people, set off months of student-led mass protests against corruption."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Serbia has a diversified middle-income economy. Foreign investors have been drawn by low wages and subsidies: Stellantis builds cars in Kragujevac, Chinese companies run the copper mines and smelter at Bor and the steelworks at Smederevo, and many firms make wiring harnesses and tyres for European carmakers. The fertile plains of Vojvodina produce maize, wheat, sunflower and sugar beet, and fruit growing is important in the south and west. Belgrade and Novi Sad have growing IT sectors. Energy still leans heavily on lignite power plants, and Russian-controlled ownership of the main oil company has drawn sanctions pressure. Large infrastructure projects, including the Expo 2027 site in Belgrade, are reshaping the capital."
+    },
+    {
+     "title": "People and society",
+     "text": "Serbs make up more than four-fifths of the population. Vojvodina in the north is home to a Hungarian minority and smaller Slovak, Romanian and Rusyn communities, while Bosniaks live in the Sandzak region in the south-west and Albanians in the Presevo valley. Belgrade, at the confluence of the Sava and Danube, is by far the largest city. Serbia has one of Europe's fastest-shrinking populations, driven by low birth rates and emigration to Germany, Austria and beyond. The Serbian Orthodox Church is central to national identity, and family celebrations such as the slava, a feast for a household's patron saint, are widespread."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Serbia is formally a parliamentary republic, but a single dominant party has controlled national politics for more than a decade, and critics point to pressure on media and the judiciary. It became an EU candidate in 2012 yet has not joined EU sanctions on Russia, buys Chinese arms and investment, and keeps a policy of military neutrality. Serbia does not recognise Kosovo, which declared independence in 2008, and EU-facilitated talks on normalising relations have produced agreements that remain largely unimplemented. It hosts no NATO bases, and memories of NATO's 1999 bombing still shape public opinion."
+    },
+    {
+     "title": "How it got here",
+     "text": "A medieval Serbian kingdom peaked under Stefan Dusan in the 14th century before falling to the Ottomans after battles including Kosovo Polje in 1389. Uprisings from 1804 won autonomy and, in 1878, full independence. Serbia expanded in the Balkan Wars, and the 1914 assassination in Sarajevo by a Bosnian Serb nationalist triggered the First World War. Afterwards it became the core of Yugoslavia. As Yugoslavia broke apart in the 1990s, Serbia under Slobodan Milosevic backed Serb forces in wars in Croatia and Bosnia, then fought in Kosovo, ending with NATO bombing in 1999. Milosevic fell in 2000; Montenegro left in 2006 and Kosovo declared independence in 2008."
+    }
+   ]
+  }
+ },
+ {
+  "id": "674",
+  "name": "San Marino",
+  "official": "Republic of San Marino",
+  "status": "sovereign",
+  "capital": {
+   "name": "San Marino",
+   "lon": 12.45,
+   "lat": 43.94
+  },
+  "government": "Parliamentary republic with two Captains Regent as joint heads of state",
+  "languages": [
+   "Italian",
+   "Romagnol"
+  ],
+  "religions": "Catholicism ~90%, other or no religion ~10%",
+  "currency": "Euro (EUR), by agreement with the EU",
+  "line": "A tiny hilltop enclave inside Italy that claims to be the world's oldest surviving republic, living off tourism, finance and light manufacturing.",
+  "industries": [
+   "Tourism",
+   "Banking and financial services",
+   "Light manufacturing and machinery",
+   "Ceramics",
+   "Retail",
+   "Collector stamps and coins"
+  ],
+  "exports": [
+   "Machinery and mechanical parts",
+   "Ceramics",
+   "Furniture",
+   "Collector stamps and coins"
+  ],
+  "notes": [
+   "Tradition dates San Marino's founding to 301 AD, when a Christian stonemason, Saint Marinus, took refuge on Monte Titano; its 1600 statutes are among the oldest written constitutions still in force.",
+   "Two Captains Regent are elected every six months to serve jointly as heads of state, a system unchanged for centuries.",
+   "During the Second World War the neutral republic sheltered tens of thousands of refugees, several times its own population.",
+   "San Marino is not in the EU but uses the euro and mints its own euro coins, which are prized by collectors."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "San Marino's economy is small but prosperous. Day-trippers from the Adriatic resorts around Rimini come for the medieval towers of Monte Titano, duty-free shopping and the views, making tourism a major source of income. Light manufacturing, including machinery, ceramics, furniture and textiles, is carried out by small firms closely integrated with northern Italy. Banking grew on secrecy and low taxes until international pressure and a run of scandals in the 2010s forced reforms and bank rescues. Sales of stamps and coins to collectors were once a notable revenue source. The republic depends on Italy for energy, transport and many public services, and is negotiating an association agreement with the European Union."
+    },
+    {
+     "title": "People and society",
+     "text": "Citizens and residents speak Italian, and the local Romagnol dialect survives among older people. Many residents are Italian nationals, and a large Sammarinese diaspora lives in Italy, the United States, France and Argentina, keeping voting rights at home. Settlement is spread across nine municipalities called castelli; the largest town is Serravalle, while the historic capital sits on the ridge of Monte Titano. Catholicism shapes the calendar, with the feast of Saint Marinus on 3 September a national holiday. The population is old and long-lived, and high living standards and a generous welfare state are taken for granted."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "San Marino is a parliamentary republic. The 60-member Great and General Council is elected by proportional representation and chooses the two Captains Regent, who serve six-month terms, and a Congress of State acting as the cabinet. It is a member of the United Nations and the Council of Europe and maintains close treaty relations with Italy, which handles much of its defence and foreign representation in practice. Its main foreign-policy goal is closer economic integration with the EU through an association agreement, without full membership."
+    },
+    {
+     "title": "How it got here",
+     "text": "San Marino grew from a monastic community on Monte Titano into a self-governing commune in the Middle Ages and survived by being small, defensible and diplomatically careful. It resisted absorption by the Papal States, aside from brief occupations, and Napoleon offered to enlarge it, which it declined. During Italian unification it sheltered Garibaldi and other refugees, and in return the new Kingdom of Italy let it remain independent. A friendship treaty with Italy in 1862 settled its status. It joined the Council of Europe in 1988 and the United Nations in 1992."
+    }
+   ]
+  }
+ },
+ {
+  "id": "643",
+  "name": "Russia",
+  "official": "Russian Federation",
+  "status": "sovereign",
+  "capital": {
+   "name": "Moscow",
+   "lon": 37.62,
+   "lat": 55.76
+  },
+  "government": "Federal semi-presidential republic, authoritarian in practice",
+  "languages": [
+   "Russian",
+   "Tatar",
+   "Chechen",
+   "Bashkir",
+   "Chuvash"
+  ],
+  "religions": "Russian Orthodox ~40-60%, Islam ~10-15%, no religion or non-practising ~25%, Buddhism and others ~1-2%",
+  "currency": "Russian ruble (RUB)",
+  "line": "The world's largest country, a resource superpower in oil, gas, metals and grain, under heavy Western sanctions since its 2022 full-scale invasion of Ukraine.",
+  "industries": [
+   "Oil and natural gas",
+   "Metals (aluminium, nickel, palladium, steel)",
+   "Defence and arms manufacturing",
+   "Grain farming",
+   "Fertilisers",
+   "Nuclear power and fuel"
+  ],
+  "exports": [
+   "Crude oil",
+   "Refined petroleum products",
+   "Natural gas and LNG",
+   "Coal",
+   "Wheat"
+  ],
+  "notes": [
+   "Russia spans eleven time zones, from the Kaliningrad exclave on the Baltic to the Chukotka peninsula across the Bering Strait from Alaska.",
+   "Russia is the world's largest wheat exporter, with much of the crop shipped from Black Sea ports such as Novorossiysk.",
+   "Lake Baikal in Siberia is the world's deepest and oldest lake and holds about a fifth of the world's unfrozen surface fresh water.",
+   "Norilsk, an Arctic city built on Gulag labour and unreachable by road from the rest of Russia, produces much of the world's palladium and high-grade nickel."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Russia's economy rests on natural resources: oil and gas from western Siberia and the Arctic, coal from the Kuzbass, metals from the Urals and Norilsk, timber, fertilisers and grain from the fertile south. Energy revenues fund much of the state budget. After the full-scale invasion of Ukraine in 2022, Western sanctions froze central bank reserves, cut access to Western technology and pushed European buyers away from Russian gas. Exports were redirected towards China, India and Turkey, often through a shadow fleet of tankers. Heavy military spending has driven industrial output and wages but also inflation and very high interest rates, and the civilian economy faces labour shortages and ageing infrastructure."
+    },
+    {
+     "title": "People and society",
+     "text": "Russians are the large majority, but the federation includes more than 190 ethnic groups, from Tatars and Bashkirs on the Volga to Chechens and Dagestanis in the North Caucasus and Yakuts and Buryats in Siberia. Most people live in the European west; Moscow and Saint Petersburg dominate economically and culturally, while vast Siberian and Far Eastern regions are thinly populated and losing people. Fertility is low and the population is shrinking, worsened by war casualties and the emigration of hundreds of thousands of mostly young, educated people since 2022. Labour migrants from Central Asia fill many jobs. Life expectancy, especially for men, is low for a country of its income."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Russia is formally a federal semi-presidential republic, but power is highly centralised in the presidency, elections are tightly managed, independent media have been closed and opposition figures jailed, exiled or killed. Constitutional changes in 2020 allowed long continuation in office. Russia is a permanent member of the UN Security Council and holds the world's largest nuclear arsenal. Since 2022 its relations with the West have been the worst since the Cold War, and it has drawn closer to China, Iran and North Korea. It leads regional blocs such as the Eurasian Economic Union and the CSTO, and seeks influence in Africa and the Middle East."
+    },
+    {
+     "title": "How it got here",
+     "text": "Russia traces its origins to Kyivan Rus and to Muscovy, which threw off Mongol overlordship and expanded across Siberia to the Pacific by the 1600s. Peter the Great and Catherine the Great made it a European great power. Defeat and upheaval in the First World War led to the 1917 revolutions and the Soviet Union, which industrialised brutally under Stalin, bore enormous losses defeating Nazi Germany and became a Cold War superpower. The Soviet collapse in 1991 brought chaotic market reforms and a 1998 default. From 2000 rising oil prices and recentralisation restored state power, accompanied by wars in Chechnya and Georgia, the annexation of Crimea in 2014 and the invasion of Ukraine in 2022."
+    }
+   ]
+  }
+ },
+ {
+  "id": "642",
+  "name": "Romania",
+  "official": "Romania",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bucharest",
+   "lon": 26.1,
+   "lat": 44.43
+  },
+  "government": "Semi-presidential republic",
+  "languages": [
+   "Romanian",
+   "Hungarian",
+   "Romani"
+  ],
+  "religions": "Romanian Orthodox ~74%, Catholicism ~4%, Reformed ~3%, Pentecostal ~2%, other or undeclared ~17%",
+  "currency": "Romanian leu (RON)",
+  "line": "The EU's second-most-populous eastern member, a fast-growing economy on NATO's Black Sea flank, with a large diaspora abroad.",
+  "industries": [
+   "Car and auto-parts manufacturing",
+   "IT and software services",
+   "Oil and gas",
+   "Cereal and oilseed farming",
+   "Machinery and electrical equipment",
+   "Steel and metals"
+  ],
+  "exports": [
+   "Cars",
+   "Auto parts and wiring",
+   "Electrical machinery",
+   "Cereals and oilseeds",
+   "Refined petroleum"
+  ],
+  "notes": [
+   "Dacia, the Renault-owned brand built in Mioveni, turned a Soviet-era car maker into one of Europe's best-selling budget car brands.",
+   "The Palace of the Parliament in Bucharest, built for Ceausescu, is among the largest and heaviest buildings in the world.",
+   "In December 2024 Romania's Constitutional Court annulled the first round of a presidential election over alleged foreign interference through social media, an unprecedented step in the EU; the vote was rerun in 2025.",
+   "The Danube Delta, where the river meets the Black Sea, is one of Europe's largest wetlands and a key stop for migrating birds."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Since joining the EU in 2007 Romania has been one of the bloc's faster-growing economies. Car making is the industrial backbone, with Dacia in Mioveni and Ford in Craiova supported by many parts suppliers in western Transylvania. Cluj-Napoca, Bucharest, Iasi and Timisoara have large IT and outsourcing sectors. The plains of Wallachia and Moldavia produce maize, wheat and sunflower, and Romania has oil and gas, including the Neptun Deep offshore gas field in the Black Sea. Wages have risen fast, but the country runs some of the EU's largest budget deficits, and infrastructure, especially motorways and rail, has long lagged."
+    },
+    {
+     "title": "People and society",
+     "text": "Romanian is a Romance language, a legacy of Roman Dacia, which sets the country apart from its Slavic neighbours. A Hungarian minority lives mainly in Transylvania, especially in the Szekely Land, and the Roma community is among Europe's largest. Several million Romanians have emigrated since 1990, mainly to Italy, Spain, Germany and Britain, and their remittances matter to many families. Rural poverty remains marked even as Bucharest has living standards close to the EU average. The population is shrinking and ageing. The Orthodox Church is highly trusted, and village traditions survive strongly in regions such as Maramures."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Romania is a semi-presidential republic: a directly elected president shares power with a prime minister answerable to a two-chamber parliament. Coalition governments are the norm, and anti-corruption efforts have been a recurring political battleground. A strongly pro-Western foreign policy is anchored in NATO, which Romania joined in 2004, and the EU; it hosts allied troops and a US missile defence site at Deveselu, and its Black Sea port of Constanta became a key outlet for Ukrainian grain. Romania became a full Schengen member in 2025. Relations with Moldova, which shares its language, are especially close."
+    },
+    {
+     "title": "How it got here",
+     "text": "The principalities of Wallachia and Moldavia, long under Ottoman suzerainty, united in 1859 and won full independence in 1878. After the First World War Romania gained Transylvania, Bessarabia and Bukovina, roughly doubling its size. It fought on the Axis side in the Second World War before switching sides in 1944, then fell under communist rule. Nicolae Ceausescu's regime combined independence from Moscow with harsh austerity and a personality cult, and ended in the violent revolution of December 1989, the only one in the Eastern Bloc to execute its leader. Difficult reforms in the 1990s led to NATO entry in 2004 and EU entry in 2007."
+    }
+   ]
+  }
+ },
+ {
+  "id": "620",
+  "name": "Portugal",
+  "official": "Portuguese Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Lisbon",
+   "lon": -9.14,
+   "lat": 38.72
+  },
+  "government": "Semi-presidential republic",
+  "languages": [
+   "Portuguese",
+   "Mirandese"
+  ],
+  "religions": "Catholicism ~80%, no religion ~14%, other Christian ~4%, other ~2%",
+  "currency": "Euro (EUR)",
+  "line": "Europe's south-western edge, a former maritime empire that recovered from a debt crisis on tourism, exports and renewable energy.",
+  "industries": [
+   "Tourism",
+   "Car and auto-parts manufacturing",
+   "Cork and forestry products",
+   "Textiles and footwear",
+   "Wine (including port)",
+   "Renewable energy"
+  ],
+  "exports": [
+   "Cars and auto parts",
+   "Refined petroleum",
+   "Pulp and paper",
+   "Footwear and clothing",
+   "Cork products"
+  ],
+  "notes": [
+   "Portugal produces around half of the world's cork, harvested by hand from cork oaks in the Alentejo every nine years or so without felling the trees.",
+   "The Anglo-Portuguese alliance, sealed by treaty in 1373, is the oldest alliance in the world still in force.",
+   "In 2001 Portugal decriminalised possession of small amounts of all drugs, treating use as a health issue rather than a crime.",
+   "The Azores and Madeira archipelagos in the Atlantic are autonomous regions with their own parliaments."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Portugal's economy has shifted from low-wage textiles towards tourism, services and higher-value manufacturing. Tourism in Lisbon, Porto, the Algarve and Madeira has boomed since the 2010s. Volkswagen's Autoeuropa plant at Palmela is the largest single exporter, and Portugal is a leading producer of cork, pulp and paper, footwear and wine, especially port from the Douro valley. Wind, hydro and solar provide most of its electricity. After a 2011 bailout during the eurozone crisis, the country stabilised its finances and brought public debt down. Low productivity, low wages compared with western Europe and sharply rising housing costs in the cities remain the main weaknesses."
+    },
+    {
+     "title": "People and society",
+     "text": "Portugal is ethnically and linguistically homogeneous by European standards, with Portuguese spoken everywhere and Mirandese recognised in a small north-eastern area. Population is concentrated along the coast between Lisbon and Porto, while the interior has emptied. Emigration has been a defining experience for generations, to France, Switzerland, Brazil and Luxembourg, and many young graduates still leave. At the same time immigration has grown fast, especially from Brazil, Portugal's former African colonies and South Asia, along with wealthy foreigners drawn by past tax and residency schemes. The population is one of the oldest in Europe. Fado music and coffee culture are everyday touchstones."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Portugal is a semi-presidential republic with a directly elected president who can dissolve parliament and a government led by a prime minister. For decades the centre-left Socialists and centre-right Social Democrats alternated in power, but snap elections and the rise of a right-wing populist party have fragmented politics. Portugal is a founding member of NATO, joined the EU in 1986 and uses the euro. It keeps close ties with the Portuguese-speaking world through the Community of Portuguese Language Countries, linking it to Brazil, Angola, Mozambique and others."
+    },
+    {
+     "title": "How it got here",
+     "text": "Portugal emerged as an independent kingdom in the 12th century and reached its modern borders by 1249, among the oldest in Europe. In the 15th and 16th centuries its navigators pioneered the sea route around Africa to India and built an empire stretching from Brazil to Macau. The Lisbon earthquake of 1755, Napoleonic invasion and the loss of Brazil in 1822 marked decline. A republic replaced the monarchy in 1910, followed by Salazar's Estado Novo dictatorship from 1933. Costly colonial wars in Africa led to the bloodless Carnation Revolution of 1974, rapid decolonisation, democracy and entry into the European Community in 1986."
+    }
+   ]
+  }
+ },
+ {
+  "id": "616",
+  "name": "Poland",
+  "official": "Republic of Poland",
+  "status": "sovereign",
+  "capital": {
+   "name": "Warsaw",
+   "lon": 21.01,
+   "lat": 52.23
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Polish",
+   "Silesian",
+   "Kashubian",
+   "German",
+   "Ukrainian"
+  ],
+  "religions": "Catholicism ~71%, no religion ~7%, Orthodox ~1%, undeclared ~20%",
+  "currency": "Polish zloty (PLN)",
+  "line": "The biggest economic success story of post-communist Europe, now a manufacturing hub and a frontline NATO state rapidly building up its military.",
+  "industries": [
+   "Automotive parts and vehicles",
+   "Food processing (poultry, dairy, confectionery)",
+   "Furniture",
+   "Batteries and electrical appliances",
+   "Business services and IT",
+   "Coal mining and power"
+  ],
+  "exports": [
+   "Vehicles and auto parts",
+   "Electrical machinery and batteries",
+   "Furniture",
+   "Meat and poultry",
+   "Computers and electronics"
+  ],
+  "notes": [
+   "Poland was the only EU economy to avoid recession during the 2008 to 2009 financial crisis.",
+   "Poland is the EU's largest poultry producer and one of the world's biggest furniture exporters.",
+   "Poland spends a larger share of its economy on defence than any other NATO member, and is building one of Europe's largest land armies.",
+   "Bialowieza Forest on the Belarusian border is one of the last remnants of the primeval lowland forest that once covered Europe, and home to wild European bison."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Poland has grown almost continuously since the early 1990s, roughly tripling its income per person. EU membership opened markets and brought large development funds, and foreign manufacturers built plants for cars, appliances and electronics, especially in the west and south. Wroclaw hosts one of Europe's largest electric-vehicle battery factories, and Warsaw, Krakow and Wroclaw are major centres for business services and IT. Agriculture and food processing are big exporters. Coal from Silesia still generates a large, though falling, share of electricity, and the country is building its first nuclear plant and major offshore wind farms in the Baltic. Labour shortages are eased by large numbers of Ukrainian workers."
+    },
+    {
+     "title": "People and society",
+     "text": "Post-war border changes and the Holocaust made Poland one of Europe's most ethnically homogeneous countries, though since 2014, and especially 2022, it has taken in millions of Ukrainians. Regional identities are strong, as with Silesians and Kashubians. Warsaw and Krakow are the leading cities, with Lodz, Wroclaw, Poznan and Gdansk close behind. The Catholic Church remains influential, but religious practice is falling fast among young people, and debates over abortion and LGBT rights are heated. Birth rates are very low, and the population is ageing and shrinking. Millions of Poles live abroad, notably in Germany, Britain, the United States and Ireland."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Poland is a parliamentary republic with a directly elected president who holds a legislative veto, and a two-chamber parliament. Politics is polarised between a national-conservative camp and a liberal centrist one; disputes over judicial independence in the late 2010s led to clashes with the EU and frozen funds, partly resolved after a change of government in 2023. Poland is a staunch member of NATO and the EU, hosts US troops, and is the main logistics hub for Western aid to Ukraine. Relations with Russia and Belarus are hostile, with border fortifications built along the Belarusian frontier."
+    },
+    {
+     "title": "How it got here",
+     "text": "Poland's statehood dates to the baptism of Mieszko I in 966. In union with Lithuania it formed the Polish-Lithuanian Commonwealth, one of Europe's largest states. Weakened by internal disputes, it was partitioned by Russia, Prussia and Austria between 1772 and 1795 and disappeared from the map for 123 years. Restored in 1918, it was invaded by Germany and the Soviet Union in 1939 and lost about a sixth of its population in the war, including most of its Jews. Shifted westwards in 1945 and placed under communist rule, Poland gave rise to the Solidarity movement in 1980, which negotiated the end of communism in 1989. NATO entry followed in 1999 and EU entry in 2004."
+    }
+   ]
+  }
+ },
+ {
+  "id": "499",
+  "name": "Montenegro",
+  "official": "Montenegro",
+  "status": "sovereign",
+  "capital": {
+   "name": "Podgorica",
+   "lon": 19.26,
+   "lat": 42.44
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Montenegrin",
+   "Serbian",
+   "Bosnian",
+   "Albanian",
+   "Croatian"
+  ],
+  "religions": "Orthodox Christianity ~71%, Islam ~20%, Catholicism ~3%, other or undeclared ~6%",
+  "currency": "Euro (EUR), adopted unilaterally",
+  "line": "A small mountainous Adriatic state that uses the euro without being in the EU, lives largely off coastal tourism, and is the front-runner among EU candidates.",
+  "industries": [
+   "Coastal tourism",
+   "Electricity generation (hydro and coal)",
+   "Construction and real estate",
+   "Aluminium and bauxite",
+   "Agriculture and wine",
+   "Port and shipping services"
+  ],
+  "exports": [
+   "Electricity",
+   "Bauxite and base metals",
+   "Wine",
+   "Timber",
+   "Tourism services"
+  ],
+  "notes": [
+   "Montenegro adopted the Deutsche Mark in 1999 and switched to the euro in 2002 without any agreement with the EU, so it uses the currency but cannot issue it.",
+   "Its 2006 independence referendum passed with 55.5 percent of the vote, barely clearing the 55 percent threshold the EU had set.",
+   "The first section of the Bar-Boljare motorway, financed by a Chinese loan, became one of Europe's most expensive roads per kilometre and a major burden on public debt.",
+   "The Tara River canyon in Durmitor National Park is one of the deepest gorges in Europe."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism dominates Montenegro's economy, centred on the Bay of Kotor, Budva, Sveti Stefan and the beaches near Ulcinj, along with mountain resorts in Durmitor and Bjelasica. Foreign money, much of it from Russia, Turkey, Serbia and the Gulf, has poured into coastal real estate and luxury marinas such as Porto Montenegro in Tivat. Hydropower and the Pljevlja coal plant generate electricity, some for export. The once-dominant aluminium smelter in Podgorica has largely shut down. Because the country uses the euro, it has no independent monetary policy, and large infrastructure loans have pushed public debt high. Unemployment and the grey economy are persistent problems."
+    },
+    {
+     "title": "People and society",
+     "text": "Montenegro has no single ethnic majority. In the 2023 census roughly two-fifths identified as Montenegrins and a third as Serbs, with Bosniaks, Albanians and Muslims by nationality making up much of the rest. Whether Montenegrins and Serbs are separate peoples, and whether the language is Montenegrin or Serbian, are live political questions. Most people live in Podgorica, the coastal towns and Niksic, while the mountainous north has lost population. The Serbian Orthodox Church is the largest religious body, rivalled by a smaller Montenegrin Orthodox Church. Clan and family loyalties remain strong, especially in rural areas."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Montenegro is a parliamentary republic with a single-chamber parliament and a directly elected president. For three decades one party dominated politics, until a coalition including pro-Serbian parties won power in 2020; governments since have been fragile coalitions. Montenegro joined NATO in 2017, despite opposition from Russia and part of its population. It opened EU accession talks in 2012 and has closed several negotiating chapters, making it the most advanced candidate. Relations with Serbia swing with domestic politics, and it recognised Kosovo in 2008."
+    },
+    {
+     "title": "How it got here",
+     "text": "Montenegro's rugged interior resisted full Ottoman control for centuries, governed from Cetinje by prince-bishops of the Petrovic-Njegos dynasty. The Congress of Berlin recognised its independence in 1878, and it became a kingdom in 1910. After the First World War it was absorbed into Serbia and then Yugoslavia, becoming a separate republic after 1945. In the 1990s it stayed in a rump Yugoslavia with Serbia, but its leadership gradually distanced itself from Belgrade, adopting its own currency. A loose union with Serbia from 2003 ended with the 2006 independence referendum."
+    }
+   ]
+  }
+ },
+ {
+  "id": "498",
+  "name": "Moldova",
+  "official": "Republic of Moldova",
+  "status": "sovereign",
+  "capital": {
+   "name": "Chisinau",
+   "lon": 28.86,
+   "lat": 47.01
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Romanian",
+   "Russian",
+   "Gagauz",
+   "Ukrainian",
+   "Bulgarian"
+  ],
+  "religions": "Orthodox Christianity ~95%, other Christian ~3%, other or none ~2%",
+  "currency": "Moldovan leu (MDL)",
+  "line": "One of Europe's poorest countries, a Romanian-speaking EU candidate with a Russian-backed breakaway region, Transnistria, on its eastern bank.",
+  "industries": [
+   "Grape growing and wine",
+   "Grain, sunflower and fruit farming",
+   "Food processing",
+   "Automotive wiring harnesses",
+   "IT services",
+   "Textiles and clothing"
+  ],
+  "exports": [
+   "Sunflower seeds and oil",
+   "Insulated wire for cars",
+   "Wine and spirits",
+   "Wheat and maize",
+   "Walnuts and fruit"
+  ],
+  "notes": [
+   "The Milestii Mici cellars near Chisinau, in former limestone mines, hold the world's largest wine collection by number of bottles according to Guinness, along roughly 200 km of tunnels.",
+   "Transnistria, a strip east of the Dniester, has run itself since a short war in 1992, with its own currency and Russian troops, but is recognised by no UN member.",
+   "Gagauzia in the south is an autonomous region of Gagauz, a Turkic-speaking Orthodox Christian people.",
+   "Many Moldovans hold Romanian passports, which give them the right to live and work anywhere in the EU."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Moldova's fertile soils and mild climate make agriculture central: grapes, sunflower, cereals, walnuts and fruit, with wine a national emblem. Free economic zones host factories making wiring harnesses and car parts for European carmakers, and IT services have grown in Chisinau. Remittances from emigrants have long been a large part of household income. The country depended almost entirely on Russian gas until 2022, when Moscow cut supplies; Moldova then switched to European suppliers and power links through Romania. Transnistria, which holds the main power station, was hit by an energy crisis when Russian gas transit through Ukraine ended in January 2025. A 2014 bank fraud that stole a large share of GDP still shapes politics."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people are Romanian-speaking Moldovans; whether to call themselves Moldovan or Romanian, and the language Moldovan or Romanian, has long been a political question, and the constitution has used the name Romanian since 2023. Russian remains widely spoken, especially in Chisinau, Transnistria and Gagauzia, alongside Ukrainian and Bulgarian minorities. Emigration to Russia, Italy, Romania and other EU countries has removed a large share of the working-age population, leaving many villages of older people and children raised by grandparents. The population is shrinking. Orthodox Christianity is near universal, split between churches under Moscow and Bucharest."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Moldova is a parliamentary republic with a directly elected president. Politics has long been a contest between pro-European and pro-Russian parties, complicated by oligarch influence and vote-buying schemes. After Russia's invasion of Ukraine, Moldova applied to join the EU and became a candidate in 2022, opening accession talks in 2024; a 2024 referendum enshrining the EU goal in the constitution passed very narrowly. The constitution declares neutrality. Russia keeps troops in Transnistria and is accused of interference in Moldovan elections. Ties with Romania are close."
+    },
+    {
+     "title": "How it got here",
+     "text": "The lands between the Prut and Dniester were the eastern half of the medieval Principality of Moldavia, which fell under Ottoman suzerainty. In 1812 Russia annexed this region, called Bessarabia. It united with Romania in 1918, was seized by the Soviet Union in 1940 and again in 1944, and became the Moldavian SSR, with the industrialised strip east of the Dniester attached to it. Soviet rule brought deportations and Russification. A national movement in the late 1980s restored the Latin script, and Moldova declared independence in 1991. Fears of union with Romania helped spark the 1992 Transnistria war, leaving a frozen conflict ever since."
+    }
+   ]
+  }
+ },
+ {
+  "id": "470",
+  "name": "Malta",
+  "official": "Republic of Malta",
+  "status": "sovereign",
+  "capital": {
+   "name": "Valletta",
+   "lon": 14.51,
+   "lat": 35.9
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Maltese",
+   "English"
+  ],
+  "religions": "Catholicism ~82%, no religion ~5%, Islam ~3%, other ~10%",
+  "currency": "Euro (EUR)",
+  "line": "The EU's smallest member state, a densely populated island trio that turned from a British naval base into a hub for online gaming, finance and shipping.",
+  "industries": [
+   "Tourism",
+   "Online gaming",
+   "Financial services and fund administration",
+   "Pharmaceuticals",
+   "Ship registration and bunkering",
+   "Semiconductor assembly"
+  ],
+  "exports": [
+   "Integrated circuits",
+   "Pharmaceuticals",
+   "Refuelling and bunker fuels",
+   "Printed matter",
+   "Gaming and financial services"
+  ],
+  "notes": [
+   "Maltese is the only Semitic language that is an official language of the EU, and the only one written in the Latin alphabet; it descends from Siculo-Arabic with heavy Italian and English borrowing.",
+   "Malta's megalithic temples, such as Ggantija on Gozo, predate both Stonehenge and the Egyptian pyramids.",
+   "Malta runs one of the world's largest ship registries, the largest in the EU.",
+   "The George Cross on Malta's flag was awarded by Britain to the entire island in 1942 for enduring heavy Axis bombing."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "With almost no natural resources, Malta has built a service economy. Tourism brings visitors to Valletta, Mdina, the beaches and diving spots of Gozo and Comino, and English-language schools. Since the 2000s Malta has become a European base for licensed online gambling companies, along with fund administration, insurance and other financial services, attracted by English law traditions and favourable tax rules. Manufacturing includes semiconductor assembly by STMicroelectronics and generic pharmaceuticals. The ship register and Malta Freeport serve global shipping. Growth has been among the fastest in the EU, but it has been accompanied by construction booms, congestion and concerns over money laundering and the sale of citizenship, which the EU court ruled illegal in 2025."
+    },
+    {
+     "title": "People and society",
+     "text": "Malta is one of the most densely populated countries in the world. Maltese and English are both official, and most people switch easily between them, often mixing them mid-sentence. The Catholic Church remains culturally central, with village festas honouring patron saints every summer, though society has liberalised: divorce was legalised only in 2011 and same-sex marriage in 2017. A rapidly growing share of residents are foreign workers, from other EU states and from countries such as the Philippines, India and Serbia, filling jobs in tourism, construction and gaming. Most drinking water comes from desalination."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Malta is a parliamentary republic with a president chosen by parliament and a government led by a prime minister. Politics is a tight contest between two parties, Labour and the Nationalists, with very high voter turnout. The constitution enshrines neutrality, so Malta stays out of NATO while belonging to the EU, eurozone and Schengen area. Its position between Sicily and Libya makes Mediterranean migration a constant issue. The 2017 car-bomb murder of investigative journalist Daphne Caruana Galizia exposed links between business and politics and led to inquiries into rule-of-law failings."
+    },
+    {
+     "title": "How it got here",
+     "text": "Malta's strategic location drew a long series of rulers: Phoenicians, Romans, Arabs, Normans and the Crown of Aragon. In 1530 the islands were granted to the Knights of St John, who withstood the Ottoman Great Siege of 1565 and built Valletta. Napoleon seized Malta in 1798, and Britain took it in 1800, making it a key naval base for over 160 years. Malta became independent in 1964, a republic in 1974, and the last British forces left in 1979. It joined the EU in 2004 and adopted the euro in 2008."
+    }
+   ]
+  }
+ },
+ {
+  "id": "807",
+  "name": "North Macedonia",
+  "official": "Republic of North Macedonia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Skopje",
+   "lon": 21.43,
+   "lat": 42.0
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Macedonian",
+   "Albanian",
+   "Turkish",
+   "Romani",
+   "Serbian"
+  ],
+  "religions": "Orthodox Christianity ~60%, Islam ~32%, other or undeclared ~8%",
+  "currency": "Macedonian denar (MKD)",
+  "line": "A landlocked Balkan republic that renamed itself in 2019 to end a dispute with Greece, joined NATO, and remains stuck in the EU queue.",
+  "industries": [
+   "Automotive components (catalysts, wiring, seats)",
+   "Metals (ferronickel, steel)",
+   "Textiles and clothing",
+   "Agriculture (tobacco, grapes, peppers)",
+   "Construction",
+   "Electricity from lignite"
+  ],
+  "exports": [
+   "Catalytic converter components and chemicals",
+   "Insulated wiring and auto parts",
+   "Iron, steel and ferronickel",
+   "Clothing",
+   "Tobacco"
+  ],
+  "notes": [
+   "The 2018 Prespa Agreement with Greece added North to the country's name, ending a 27-year dispute that had blocked its entry into NATO, which it joined in 2020.",
+   "Lake Ohrid, shared with Albania, is one of the oldest lakes in Europe, and the town of Ohrid on its shore is a UNESCO site known for its medieval churches.",
+   "After an earthquake destroyed much of Skopje in 1963, the city was rebuilt partly to a plan by Japanese architect Kenzo Tange; decades later the Skopje 2014 project added dozens of neoclassical buildings and statues.",
+   "Mother Teresa was born in Skopje in 1910, when it was part of the Ottoman Empire."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "North Macedonia is a small, open economy. Free industrial zones around Skopje have attracted foreign manufacturers, and the leading exports are high-value parts for the car industry, especially catalytic converter components, along with wiring and seat covers. Traditional sectors include ferronickel and steel production, textiles in the east, and agriculture: tobacco, grapes for wine, and peppers and tomatoes grown in the Vardar valley. Electricity relies heavily on lignite plants near Bitola, though solar is expanding. Wages are low by European standards, unemployment has fallen but remains significant, and emigration has drained the workforce."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethnic Macedonians, who speak a South Slavic language close to Bulgarian, make up about three-fifths of the population, and Albanians about a quarter, concentrated in the north-west around Tetovo and Gostivar and in parts of Skopje. Turks, Roma, Serbs and Aromanians form smaller communities; Skopje's Suto Orizari is one of the few municipalities in the world with a Roma majority. Religion largely follows ethnicity, with Orthodox Macedonians and Muslim Albanians and Turks. Skopje is by far the largest city. The population has fallen since independence because of emigration, especially of young people to Germany and elsewhere in the EU."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "North Macedonia is a parliamentary republic with a directly elected president. The 2001 Ohrid Framework Agreement introduced power-sharing, official use of Albanian and minority rights, and governing coalitions usually include an ethnic Albanian party. After the name deal with Greece the country joined NATO in 2020 and opened EU accession talks in 2022, but Bulgaria has insisted on recognition of a Bulgarian minority in the constitution and on disputed questions of language and history, and the required constitutional change has stalled."
+    },
+    {
+     "title": "How it got here",
+     "text": "The region was the heartland of medieval Slavic literacy, with Ohrid an early centre of Slavic Christianity, before five centuries of Ottoman rule. The geographic region of Macedonia was contested by Bulgaria, Greece and Serbia, and after the Balkan Wars of 1912 to 1913 it was divided among them. The northern part, under Serbia and then Yugoslavia, became a Yugoslav republic with its own language standard in 1944. It declared independence peacefully in 1991. Greece objected to the name Macedonia, and a 2001 armed conflict with Albanian insurgents ended with the Ohrid Agreement. The Prespa Agreement settled the name in 2019."
+    }
+   ]
+  }
+ },
+ {
+  "id": "n:Kosovo",
+  "name": "Kosovo",
+  "official": "Republic of Kosovo",
+  "status": "disputed",
+  "capital": {
+   "name": "Pristina",
+   "lon": 21.17,
+   "lat": 42.66
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Albanian",
+   "Serbian",
+   "Bosnian",
+   "Turkish",
+   "Romani"
+  ],
+  "religions": "Islam ~95%, Catholicism ~2%, Serbian Orthodox ~2% (Serb-majority north underrepresented in census data)",
+  "currency": "Euro (EUR), adopted unilaterally",
+  "line": "An Albanian-majority territory that declared independence from Serbia in 2008; recognised by around half of UN members, but not by Serbia, Russia, China or five EU states.",
+  "industries": [
+   "Construction",
+   "Retail and remittance-driven services",
+   "Lignite mining and coal power",
+   "Base metals (ferronickel, lead and zinc)",
+   "Agriculture and food processing",
+   "IT and call-centre outsourcing"
+  ],
+  "exports": [
+   "Ferronickel and base metals",
+   "Plastic and rubber products",
+   "Building materials and furniture",
+   "Food products",
+   "IT and business services"
+  ],
+  "notes": [
+   "Kosovo has the youngest population in Europe, and a very large diaspora, especially in Germany and Switzerland, whose summer return visits and remittances shape the economy.",
+   "Kosovo uses the euro without being in the EU or eurozone; it switched from the Deutsche Mark in 2002.",
+   "Several medieval Serbian Orthodox monasteries, including Visoki Decani and the Patriarchate of Pec, are UNESCO World Heritage sites guarded for years by NATO troops.",
+   "A large statue of Bill Clinton stands on Bill Clinton Boulevard in Pristina, reflecting gratitude for NATO's 1999 intervention."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Kosovo is one of the poorest economies in Europe. Remittances and spending by the diaspora fuel construction, retail and services, and the trade deficit is wide because most consumer goods are imported. Large lignite reserves supply aging power plants near Obiliq, which cause severe air pollution around Pristina. The Trepca mining complex, contested between Pristina and Belgrade, and the Ferronikeli plant produce metals. A young, often multilingual workforce has fostered IT outsourcing and call centres serving German- and English-speaking markets. Unemployment, especially among young people and women, is high, and emigration remains a common route to better wages. Visa-free travel to the Schengen area began in 2024."
+    },
+    {
+     "title": "People and society",
+     "text": "Albanians form more than nine-tenths of the population. Serbs are the largest minority, concentrated in four northern municipalities around North Mitrovica and in enclaves such as Gracanica in the south; Bosniaks, Turks, Gorani, Roma, Ashkali and Egyptians are smaller groups. Most Albanians are Muslim by heritage, though society is largely secular, and there is a Catholic minority. Pristina, Prizren and Peja are the main cities, and Prizren's Ottoman-era centre is the cultural jewel. Many families have relatives abroad, and the population fluctuates noticeably with summer returns. Albanian and Serbian communities live largely separate lives, with parallel schools and media; the Serbian dinar was widely used in Serb areas until Pristina restricted cash payments in it in 2024."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Kosovo governs itself as a parliamentary republic and declared independence in 2008. Around half of UN member states, including the United States and most EU members, recognise it, while Serbia regards it as its southern province under UN Security Council Resolution 1244, a position backed by Russia, China, and EU members Spain, Slovakia, Romania, Greece and Cyprus. A 2010 International Court of Justice advisory opinion found the declaration did not violate international law. Kosovo is not a UN member. NATO-led KFOR troops remain, and EU-facilitated talks with Serbia continue amid recurring tensions in the Serb-majority north."
+    },
+    {
+     "title": "How it got here",
+     "text": "Kosovo was the heart of the medieval Serbian state and its church, and the 1389 Battle of Kosovo became central to Serbian national memory. Under five centuries of Ottoman rule its population became predominantly Albanian. Serbia took it in 1912, and in Tito's Yugoslavia it became an autonomous province, gaining wide powers in 1974. Serbia revoked that autonomy in 1989, and Albanians built parallel institutions before an armed insurgency led to war in 1998 to 1999. NATO bombed Yugoslavia in 1999, Serbian forces withdrew, and the UN administered Kosovo until its 2008 declaration of independence."
+    }
+   ]
+  }
+ },
+ {
+  "id": "380",
+  "name": "Italy",
+  "official": "Italian Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Rome",
+   "lon": 12.5,
+   "lat": 41.9
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Italian",
+   "German",
+   "French",
+   "Slovene",
+   "Sardinian"
+  ],
+  "religions": "Catholicism ~75%, no religion ~18%, Islam ~3%, Orthodox and other Christian ~3%",
+  "currency": "Euro (EUR)",
+  "line": "The EU's second manufacturing power and a cultural giant, held back by slow growth, high public debt and one of the world's oldest populations.",
+  "industries": [
+   "Industrial machinery and equipment",
+   "Fashion, leather and luxury goods",
+   "Food and wine",
+   "Automotive and motor vehicles",
+   "Pharmaceuticals",
+   "Tourism"
+  ],
+  "exports": [
+   "Machinery",
+   "Pharmaceuticals",
+   "Vehicles and parts",
+   "Clothing, footwear and leather goods",
+   "Food and wine"
+  ],
+  "notes": [
+   "Italy surrounds two independent states, Vatican City and San Marino, entirely within its territory.",
+   "Much of Italy's industry is organised in specialised districts of small family firms, such as ceramic tiles in Sassuolo, textiles in Prato, eyewear around Belluno and chairs in Friuli.",
+   "Italy has more UNESCO World Heritage sites than almost any other country, rivalled only by China.",
+   "Since 2020 the MOSE system of mobile barriers has been raised to protect Venice from the highest acqua alta tides."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Italy is a major industrial economy, second in the EU to Germany in manufacturing. Its strength lies in machinery, automation equipment and specialised components made by mid-sized firms in Lombardy, Veneto and Emilia-Romagna, as well as globally known brands in fashion, cars such as Ferrari and Lamborghini, food and wine. Tourism to Rome, Florence, Venice and the coasts is a huge earner. The economy has grown little since the late 1990s; productivity is stagnant, bureaucracy and slow courts deter investment, and public debt is among the highest in the world relative to output. The north is far richer than the south, the Mezzogiorno, where unemployment and informal work are much higher."
+    },
+    {
+     "title": "People and society",
+     "text": "Italy has one of the oldest populations in the world and one of the lowest birth rates, and its population has begun to shrink. Young Italians often live with their parents into their thirties, and many graduates emigrate. Immigration from Romania, Albania, Morocco, China, Ukraine and South Asia has partly offset decline, while Mediterranean migration by sea is a constant political issue. Regional identities and dialects remain strong, and there are recognised minorities: German speakers in South Tyrol, French speakers in the Aosta Valley, Slovenes near Trieste and Sardinian speakers. Milan, Rome, Naples and Turin are the main urban centres. Food culture, family and the local piazza remain central to daily life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Italy is a parliamentary republic with a president elected by parliament and a government needing the confidence of both chambers. Governments have historically been short-lived, with dozens since 1946, and technocratic cabinets have sometimes been called in during crises; recent years have seen more stable right-of-centre coalitions. Italy is a founding member of the European Union and NATO, a G7 member, and a key player in Mediterranean affairs, including Libya and migration. It hosts major US military bases and the headquarters of UN food agencies in Rome."
+    },
+    {
+     "title": "How it got here",
+     "text": "Rome built an empire that unified the Mediterranean; after its fall, the peninsula fragmented into kingdoms, papal lands and city-states such as Venice, Florence and Genoa, which drove the Renaissance. Unification, the Risorgimento, came between 1859 and 1871, with Rome as capital. Mussolini's Fascists took power in 1922 and allied Italy with Nazi Germany. After defeat, a 1946 referendum abolished the monarchy. The post-war economic miracle turned Italy into an industrial power, but terrorism in the Years of Lead and the corruption scandals of the early 1990s, which wiped out the old parties, shaped the political system that followed."
+    }
+   ]
+  }
+ },
+ {
+  "id": "348",
+  "name": "Hungary",
+  "official": "Hungary",
+  "status": "sovereign",
+  "capital": {
+   "name": "Budapest",
+   "lon": 19.04,
+   "lat": 47.5
+  },
+  "government": "Parliamentary republic, dominant-party system",
+  "languages": [
+   "Hungarian",
+   "German",
+   "Romani"
+  ],
+  "religions": "Catholicism ~28%, Reformed (Calvinist) ~10%, Lutheran ~2%, no religion ~16%, undeclared ~40%",
+  "currency": "Hungarian forint (HUF)",
+  "line": "A Central European EU member with a Uralic language, an export industry built on German carmakers and Asian battery plants, and frequent clashes with Brussels.",
+  "industries": [
+   "Car manufacturing",
+   "Electric-vehicle batteries",
+   "Electronics assembly",
+   "Pharmaceuticals",
+   "Food processing and agriculture",
+   "Tourism"
+  ],
+  "exports": [
+   "Cars",
+   "Engines and auto parts",
+   "Electrical batteries",
+   "Telecom and electronic equipment",
+   "Pharmaceuticals"
+  ],
+  "notes": [
+   "Hungarian belongs to the Uralic family and is distantly related to Finnish and Estonian, not to the Slavic and Germanic languages of its neighbours.",
+   "Budapest sits on more than a hundred thermal springs and has some of Europe's grandest bathhouses, such as the Szechenyi and Gellert baths.",
+   "The 1920 Treaty of Trianon stripped Hungary of about two-thirds of its territory, which is why large Hungarian minorities live in Romania, Slovakia, Serbia and Ukraine.",
+   "Hungarian inventions include the Rubik's Cube and the modern ballpoint pen, patented by Laszlo Biro."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Hungary's export economy is built around foreign-owned manufacturing: Audi in Gyor, Mercedes in Kecskemet, BMW in Debrecen and a BYD plant in Szeged. The government has courted East Asian battery makers, including Samsung SDI at God and CATL near Debrecen, aiming to make the country a hub for electric-vehicle supply chains. Pharmaceuticals, led by Gedeon Richter, and electronics are also important, and the Great Plain grows grain, sunflower and paprika. Budapest dominates economically. Inflation spiked to the EU's highest level in 2023, and EU funds have been partly frozen over rule-of-law concerns. Dependence on Russian gas and oil remains significant, and the Paks nuclear plant is being expanded by Russia's Rosatom."
+    },
+    {
+     "title": "People and society",
+     "text": "Hungary is ethnically fairly homogeneous, with Roma as the largest minority, plus smaller German, Slovak, Croatian and other communities. Budapest, divided by the Danube into hilly Buda and flat Pest, holds a large share of the population; Debrecen, Szeged, Miskolc and Pecs are far smaller. The population has been shrinking for four decades, and the government has introduced generous tax breaks and loans for families to raise birth rates, while restricting immigration. Hungarians abroad in neighbouring countries can claim citizenship and vote. Society is largely secular in practice, but Christian heritage is promoted by the state."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Hungary is a parliamentary republic. Since 2010 a single conservative-nationalist party has governed with a two-thirds majority, rewriting the constitution, reshaping the electoral system and gaining influence over much of the media; its leadership describes the system as illiberal democracy, while critics and EU institutions cite democratic backsliding. Hungary is in NATO and the EU but has often vetoed or delayed EU decisions on Ukraine and sanctions, and keeps closer ties with Russia and China than most EU members. A new opposition movement has gained ground in recent years."
+    },
+    {
+     "title": "How it got here",
+     "text": "Magyar tribes settled the Carpathian Basin in 895, and King Stephen founded a Christian kingdom in 1000. After defeat by the Ottomans at Mohacs in 1526, the country was split and later absorbed into the Habsburg realm. A failed revolution in 1848 was followed by the 1867 Compromise creating Austria-Hungary. Defeat in the First World War brought the Trianon losses. Hungary joined the Axis in the Second World War and fell under Soviet control. The 1956 uprising was crushed by Soviet tanks; later goulash communism allowed limited markets. In 1989 Hungary opened its border with Austria, hastening the fall of the Iron Curtain, and it joined NATO in 1999 and the EU in 2004."
+    }
+   ]
+  }
+ },
+ {
+  "id": "300",
+  "name": "Greece",
+  "official": "Hellenic Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Athens",
+   "lon": 23.73,
+   "lat": 37.98
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Greek"
+  ],
+  "religions": "Greek Orthodox ~90%, Islam ~2%, no religion ~5%, other ~3%",
+  "currency": "Euro (EUR)",
+  "line": "The cradle of classical civilisation, now an EU and NATO member recovering from a decade-long debt crisis on tourism and the world's largest merchant fleet.",
+  "industries": [
+   "Tourism",
+   "Shipping",
+   "Agriculture and food (olive oil, feta, fruit)",
+   "Oil refining",
+   "Pharmaceuticals",
+   "Aluminium and metals"
+  ],
+  "exports": [
+   "Refined petroleum products",
+   "Pharmaceuticals",
+   "Aluminium",
+   "Olive oil, fruit and dairy",
+   "Shipping and tourism services"
+  ],
+  "notes": [
+   "Greek shipowners control the largest merchant fleet in the world by carrying capacity, though many ships fly foreign flags.",
+   "Mount Athos is a self-governing community of Orthodox monasteries where women have been barred from entering for over a thousand years.",
+   "Greece has around 6,000 islands and islets, of which roughly 200 are inhabited.",
+   "The port of Piraeus, majority-owned by China's COSCO since 2016, has become one of the busiest container ports in the Mediterranean."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism and shipping are Greece's twin pillars. Visitors flock to Athens, Santorini, Mykonos, Crete, Rhodes and countless other islands, and Greek-owned fleets carry a large share of world trade. Agriculture produces olive oil, feta, yoghurt, citrus and cotton, and refineries near Athens and Thessaloniki make petroleum products a top export. The debt crisis of 2010 to 2018 brought three international bailouts, severe austerity and a loss of about a quarter of economic output, with mass unemployment and emigration. Since then the economy has grown, unemployment has fallen and bond markets have regained confidence, but public debt remains very high, wages lag the EU average and investment is still recovering."
+    },
+    {
+     "title": "People and society",
+     "text": "Greeks form the overwhelming majority; a Muslim minority, Turkish- and Pomak-speaking, lives in Thrace in the north-east, protected by the 1923 Treaty of Lausanne. Albanians are the largest immigrant group, and Greece has been a main entry point for migrants and refugees from the Middle East and Asia. Around a third of the population lives in greater Athens, and Thessaloniki is the second city. The Greek Orthodox Church is closely tied to national identity and, constitutionally, the prevailing religion. Birth rates are very low, the population is ageing, and the crisis-era brain drain sent hundreds of thousands of young professionals abroad."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Greece is a parliamentary republic with a ceremonial president elected by parliament and a prime minister who holds executive power. The crisis upended the old two-party system, but a centre-right party has governed with majorities in recent years. Greece is a member of NATO, the EU and the eurozone. Relations with Turkey are shaped by disputes over the Aegean continental shelf, airspace and maritime zones, and by the division of Cyprus. The 2018 Prespa Agreement resolved the name dispute with North Macedonia. Greece has deepened defence ties with France, Israel, Egypt and the United States."
+    },
+    {
+     "title": "How it got here",
+     "text": "Ancient Greek city-states such as Athens and Sparta laid foundations for Western philosophy, drama and democracy, and Greek culture endured through the Hellenistic and Byzantine eras until Constantinople fell to the Ottomans in 1453. A war of independence from 1821 produced a small Greek kingdom by 1830, which expanded over the next century. Defeat in Asia Minor in 1922 led to a population exchange with Turkey. Nazi occupation was followed by civil war from 1946 to 1949 and a military junta from 1967 to 1974. Democracy was restored in 1974, and Greece joined the European Community in 1981 and the euro in 2001."
+    }
+   ]
+  }
+ },
+ {
+  "id": "203",
+  "name": "Czechia",
+  "official": "Czech Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Prague",
+   "lon": 14.42,
+   "lat": 50.08
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Czech",
+   "Slovak"
+  ],
+  "religions": "No religion ~48%, undeclared ~30%, Catholicism ~7%, other Christian or believers without denomination ~15%",
+  "currency": "Czech koruna (CZK)",
+  "line": "One of the most industrialised and least religious countries in Europe, a prosperous car-making economy that has kept its own currency.",
+  "industries": [
+   "Car and auto-parts manufacturing",
+   "Machinery and engineering",
+   "Electronics and computers",
+   "Arms and ammunition",
+   "Brewing",
+   "Glass and crystal"
+  ],
+  "exports": [
+   "Cars",
+   "Auto parts",
+   "Computers and electronics",
+   "Machinery",
+   "Electrical equipment"
+  ],
+  "notes": [
+   "Czechs drink more beer per person than any other nation; Pilsner lager was first brewed in Plzen in 1842.",
+   "The word robot comes from Karel Capek's 1920 Czech play R.U.R., from robota, meaning forced labour.",
+   "Czechia is one of the most irreligious countries in the world, a contrast with largely Catholic neighbours such as Poland and Slovakia.",
+   "Since 2024 Czech diplomats have led an initiative buying artillery shells worldwide for Ukraine, drawing on the country's long arms-trading tradition."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Czechia has one of the most industrial economies in the EU. Car making is central, led by Skoda in Mlada Boleslav, now part of Volkswagen, along with Hyundai in Nosovice and Toyota in Kolin, and hundreds of suppliers. Engineering, machinery, electronics and arms makers such as Colt CZ are strong, and Prague and Brno host growing IT and service sectors. The economy is closely tied to Germany, its main trading partner. Unemployment is among the lowest in the EU. The country has kept the koruna rather than adopting the euro. Weaknesses include dependence on the car industry, slow permitting for infrastructure, and an energy mix still reliant on coal and nuclear power."
+    },
+    {
+     "title": "People and society",
+     "text": "Czechia is ethnically homogeneous, with Slovaks the largest established minority, and since 2022 several hundred thousand Ukrainian refugees. Bohemia in the west and Moravia in the east have distinct identities, with Moravia known for wine and folk traditions. Prague is a major tourist magnet; Brno and Ostrava are the next largest cities. Czechs are famously secular, a legacy of the Hussite wars, Habsburg-imposed Catholicism and communist atheism. Cottage culture is strong, with many families retreating to a weekend chata. Living standards are high by Central European standards, and the population is ageing."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Czechia is a parliamentary republic with a directly elected president and a two-chamber parliament. Governments are coalitions, and politics has been reshaped by populist and anti-establishment parties alongside traditional centre-right and liberal forces. The country joined NATO in 1999 and the EU in 2004 and has generally been a firm supporter of Ukraine, though public opinion is divided. It belongs to the Visegrad Group with Poland, Slovakia and Hungary, a grouping strained by differing views on Russia."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Kingdom of Bohemia was a leading power of the Holy Roman Empire, and Prague was briefly its imperial capital. The Hussite reformation of the 1400s anticipated the Protestant Reformation. Defeat at White Mountain in 1620 led to three centuries of Habsburg rule. Czechoslovakia was founded in 1918 as a democracy, but was dismembered after the 1938 Munich Agreement and occupied by Nazi Germany. Communists seized power in 1948; the 1968 Prague Spring reforms were crushed by Warsaw Pact troops. The Velvet Revolution of 1989 restored democracy, and the federation split peacefully into Czechia and Slovakia in 1993."
+    }
+   ]
+  }
+ },
+ {
+  "id": "191",
+  "name": "Croatia",
+  "official": "Republic of Croatia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Zagreb",
+   "lon": 15.98,
+   "lat": 45.81
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Croatian",
+   "Serbian",
+   "Italian",
+   "Hungarian"
+  ],
+  "religions": "Catholicism ~79%, Orthodox ~3%, Islam ~1%, no religion ~5%, other or undeclared ~12%",
+  "currency": "Euro (EUR)",
+  "line": "A crescent-shaped Adriatic country whose coast and islands make tourism the core of its economy; the EU's most recent member, it joined the eurozone and Schengen in 2023.",
+  "industries": [
+   "Tourism",
+   "Food processing",
+   "Pharmaceuticals",
+   "Oil refining and natural gas",
+   "Shipbuilding",
+   "Electric-vehicle technology and IT"
+  ],
+  "exports": [
+   "Refined petroleum",
+   "Pharmaceuticals",
+   "Electrical machinery",
+   "Wood and timber",
+   "Tourism services"
+  ],
+  "notes": [
+   "Croatia adopted the euro and joined the Schengen area on the same day, 1 January 2023.",
+   "The necktie descends from the cravat, a scarf worn by Croatian mercenaries in 17th-century France; the word cravat comes from Hrvat, Croatian for Croat.",
+   "The Peljesac Bridge, opened in 2022, links Dubrovnik to the rest of Croatia by road without crossing Bosnia and Herzegovina's short coastline at Neum.",
+   "The Dalmatian dog takes its name from Croatia's coastal region of Dalmatia."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Tourism is Croatia's economic engine, drawing visitors to Dubrovnik, Split, the Istrian peninsula, the Plitvice Lakes and more than a thousand islands; it is one of the most tourism-dependent economies in Europe. Industry includes pharmaceuticals, food processing, the oil refinery at Rijeka and an LNG terminal on the island of Krk that supplies gas to Central Europe. Traditional shipyards in Pula, Rijeka and Split have shrunk. Newer firms such as electric hypercar maker Rimac and communications platform Infobip show a growing tech sector. EU membership in 2013 brought funds and market access, but heavy dependence on summer tourism, an ageing workforce and emigration are long-term challenges."
+    },
+    {
+     "title": "People and society",
+     "text": "Croats form about nine-tenths of the population, and the Serb minority, much reduced since the 1990s war, is the largest other group, followed by Bosniaks, Italians in Istria and Hungarians. The country's crescent shape links the Pannonian plain of Slavonia, centred on Osijek, with the Adriatic coast and the capital Zagreb in between. Catholicism is closely tied to national identity. Since EU entry a large wave of emigration, especially to Germany and Ireland, has reduced the population, and employers increasingly recruit workers from Asia and neighbouring countries. Coffee culture and football, with strong World Cup runs, are national passions."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Croatia is a parliamentary republic with a directly elected president and a single-chamber parliament, the Sabor. A centre-right party has governed for most years since independence, alternating with the centre-left. Croatia joined NATO in 2009 and the EU in 2013, and is now in both the eurozone and Schengen area. Relations with Serbia and Bosnia and Herzegovina are shaped by wartime memories and the position of Croats in Bosnia. Croatia rejects a 2017 arbitration ruling on its maritime border with Slovenia."
+    },
+    {
+     "title": "How it got here",
+     "text": "A medieval Croatian kingdom entered a union with Hungary in 1102, and the region later came under the Habsburgs, while Venice held much of Dalmatia and Dubrovnik thrived as the independent Republic of Ragusa. After 1918 Croatia joined the Kingdom of Serbs, Croats and Slovenes. During the Second World War the fascist Ustasha ran a Nazi puppet state that committed mass atrocities, while partisans fought it. Croatia then became a Yugoslav republic. It declared independence in 1991, triggering war with rebel Serbs backed by Belgrade. Croatian offensives in 1995 retook most territory, causing a mass exodus of Serbs, and eastern Slavonia was peacefully reintegrated in 1998."
+    }
+   ]
+  }
+ },
+ {
+  "id": "100",
+  "name": "Bulgaria",
+  "official": "Republic of Bulgaria",
+  "status": "sovereign",
+  "capital": {
+   "name": "Sofia",
+   "lon": 23.32,
+   "lat": 42.7
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Bulgarian",
+   "Turkish",
+   "Romani"
+  ],
+  "religions": "Bulgarian Orthodox ~63%, Islam ~10%, no religion ~5%, other or undeclared ~22%",
+  "currency": "Euro (EUR), adopted in 2026, replacing the lev",
+  "line": "The EU's poorest member by income per head but a steadily converging one, on the Black Sea and Balkan crossroads, with one of the world's fastest-shrinking populations.",
+  "industries": [
+   "Copper mining and refining",
+   "Oil refining",
+   "IT and business-process outsourcing",
+   "Grain and sunflower farming",
+   "Nuclear and coal power",
+   "Defence and ammunition manufacturing"
+  ],
+  "exports": [
+   "Refined copper",
+   "Refined petroleum",
+   "Wheat and sunflower seeds",
+   "Medicines",
+   "Electricity"
+  ],
+  "notes": [
+   "The Cyrillic alphabet was developed in the First Bulgarian Empire in the 9th and 10th centuries, building on the work of Saints Cyril and Methodius, and Bulgaria brought Cyrillic script into the EU in 2007.",
+   "The Rose Valley around Kazanlak produces a large share of the world's rose oil, a key ingredient in perfumes.",
+   "In Bulgaria a nod traditionally means no and a shake of the head means yes.",
+   "Bulgaria held seven parliamentary elections between 2021 and 2024 as parties repeatedly failed to form stable governments."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Bulgaria's economy has grown steadily since EU entry in 2007 while remaining the bloc's poorest by income per head. Low taxes and wages, including a flat income tax, attract investment; Sofia and Plovdiv have growing IT and outsourcing sectors and auto-parts plants. The Aurubis smelter at Pirdop makes refined copper a top export, and the Lukoil refinery at Burgas processes crude oil. The Danube plain grows wheat, maize and sunflower. The Kozloduy nuclear plant and Maritsa coal plants make Bulgaria a regional electricity exporter. Arms factories in towns such as Kazanlak have expanded production since 2022. Bulgaria adopted the euro in January 2026. Corruption, a weak judiciary and a shrinking workforce hold growth back."
+    },
+    {
+     "title": "People and society",
+     "text": "Bulgarians are the large majority; ethnic Turks, concentrated in the north-east and the eastern Rhodopes, form the biggest minority, and Roma are a sizeable, often marginalised community. Pomaks, Bulgarian-speaking Muslims, live in the Rhodope mountains. Sofia is the dominant city, with Plovdiv, one of Europe's oldest continuously inhabited cities, and Varna on the Black Sea next. The population has fallen sharply since the late 1980s due to emigration, mainly to Germany, Spain, Britain and Turkey, and very low birth rates, leaving many villages nearly empty. Orthodox traditions and folk customs, such as the March martenitsa bracelets, remain widely observed."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Bulgaria is a parliamentary republic with a directly elected, mostly ceremonial president. Since 2021 politics has been unstable, with repeated snap elections and short-lived governments amid protests over corruption. Bulgaria joined NATO in 2004 and the EU in 2007, entered the Schengen area fully in 2025 and the eurozone in 2026. Historic and cultural ties with Russia are strong among part of the public, but the country has supplied Ukraine with ammunition and fuel, often indirectly. It has blocked North Macedonia's EU path over language and history disputes."
+    },
+    {
+     "title": "How it got here",
+     "text": "The First Bulgarian Empire, founded in 681, adopted Christianity in 864 and became a centre of Slavic literacy; a Second Empire flourished from the late 12th century. Ottoman conquest in 1396 began nearly five centuries of rule. After the April Uprising of 1876 and the Russo-Turkish War of 1877 to 1878, Bulgaria regained statehood, declaring full independence in 1908. It fought on the losing side in both world wars, although it refused to deport its own Jews in 1943. Under communism it was among Moscow's closest allies; a 1980s campaign forcing Turks to adopt Slavic names drove hundreds of thousands to Turkey in 1989. Democracy followed that year."
+    }
+   ]
+  }
+ },
+ {
+  "id": "070",
+  "name": "Bosnia and Herzegovina",
+  "official": "Bosnia and Herzegovina",
+  "status": "sovereign",
+  "capital": {
+   "name": "Sarajevo",
+   "lon": 18.41,
+   "lat": 43.86
+  },
+  "government": "Federal parliamentary republic with a three-member presidency and international oversight",
+  "languages": [
+   "Bosnian",
+   "Serbian",
+   "Croatian"
+  ],
+  "religions": "Islam ~51%, Serbian Orthodox ~31%, Catholicism ~15%, other or none ~3%",
+  "currency": "Convertible mark (BAM), pegged to the euro",
+  "line": "A country divided by the 1995 Dayton peace deal into two largely autonomous entities, with power shared among Bosniaks, Serbs and Croats, and still under international supervision.",
+  "industries": [
+   "Metals (steel, aluminium)",
+   "Wood and furniture",
+   "Electricity (coal and hydro)",
+   "Automotive parts and seats",
+   "Food processing",
+   "Tourism"
+  ],
+  "exports": [
+   "Electricity",
+   "Furniture and wood",
+   "Iron and steel",
+   "Car seats and auto parts",
+   "Aluminium"
+  ],
+  "notes": [
+   "Bosnia and Herzegovina has about 20 km of coastline at Neum, which splits Croatia's Dalmatian coast in two.",
+   "The siege of Sarajevo, from 1992 to 1996, was the longest siege of a capital city in modern warfare.",
+   "The Stari Most in Mostar, a 16th-century Ottoman bridge destroyed in 1993, was rebuilt from recovered and newly quarried stone and reopened in 2004.",
+   "The country has three rotating presidents, one Bosniak, one Croat and one Serb, plus an international High Representative who can impose laws and dismiss officials."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Bosnia and Herzegovina has a lower-middle-income economy still recovering from wartime destruction and a complicated transition. Exports include electricity from coal and hydro plants, furniture and wood from extensive forests, steel from Zenica, aluminium from Mostar, and car seats and parts made for German and Italian manufacturers. Remittances from a large diaspora matter for many households, and tourism to Sarajevo, Mostar and Medjugorje has grown. The divided state structure, with separate governments in each entity and canton, creates high public-sector costs and red tape. Corruption, a large grey economy and the emigration of young workers to Germany, Austria and Slovenia are major problems."
+    },
+    {
+     "title": "People and society",
+     "text": "Three constituent peoples share the country: Bosniaks, mostly Muslim, are about half the population; Serbs, mostly Orthodox, about a third; and Croats, mostly Catholic, about a sixth. The war left most areas far more ethnically homogeneous than before, and schooling is often segregated, with separate curricula in some places. All three languages are mutually intelligible standards of the same tongue, written in Latin and, for Serbian, also Cyrillic. Sarajevo, Banja Luka, Tuzla and Mostar are the main cities. The population has fallen considerably through wartime losses and emigration. Coffee rituals and Ottoman-influenced food such as cevapi are shared across groups."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Under the Dayton Agreement the country consists of the Federation of Bosnia and Herzegovina, mainly Bosniak and Croat, and Republika Srpska, mainly Serb, plus the self-governing Brcko District. A weak central state has a three-member presidency and an elaborate system of ethnic vetoes. An international High Representative oversees civilian implementation, and an EU peacekeeping force remains. Republika Srpska's leadership has repeatedly pushed for greater autonomy or secession, causing recurring crises. Bosnia became an EU candidate in 2022 and the EU agreed to open accession talks in 2024. It is not in NATO, but has a membership action plan."
+    },
+    {
+     "title": "How it got here",
+     "text": "A medieval Bosnian kingdom fell to the Ottomans in 1463, and Ottoman rule brought widespread conversion to Islam. Austria-Hungary occupied Bosnia in 1878 and annexed it in 1908; the assassination of Archduke Franz Ferdinand in Sarajevo in 1914 triggered the First World War. Bosnia was then part of Yugoslavia, becoming a republic after 1945 and hosting the 1984 Winter Olympics. Its 1992 declaration of independence led to a war among Bosniaks, Serbs and Croats that killed about 100,000 people, including the 1995 Srebrenica genocide. The 1995 Dayton Agreement ended the fighting and created today's structure."
+    }
+   ]
+  }
+ },
+ {
+  "id": "112",
+  "name": "Belarus",
+  "official": "Republic of Belarus",
+  "status": "sovereign",
+  "capital": {
+   "name": "Minsk",
+   "lon": 27.56,
+   "lat": 53.9
+  },
+  "government": "Presidential republic, authoritarian",
+  "languages": [
+   "Russian",
+   "Belarusian"
+  ],
+  "religions": "Orthodox Christianity ~80%, Catholicism ~7%, other ~3%, no religion ~10%",
+  "currency": "Belarusian ruble (BYN)",
+  "line": "A landlocked post-Soviet state under authoritarian rule since 1994, closely tied to Russia economically and militarily and under heavy Western sanctions.",
+  "industries": [
+   "Potash fertiliser mining",
+   "Oil refining",
+   "Trucks, tractors and heavy vehicles",
+   "Dairy and meat processing",
+   "Timber and woodworking",
+   "Chemicals"
+  ],
+  "exports": [
+   "Potash fertilisers",
+   "Refined petroleum products",
+   "Dairy products",
+   "Trucks and tractors",
+   "Wood and timber products"
+  ],
+  "notes": [
+   "The potash mines around Salihorsk make Belarus one of the world's largest producers of potassium fertiliser.",
+   "BelAZ, based in Zhodzina, builds some of the world's largest mining dump trucks.",
+   "Belarus received a large share of the radioactive fallout from the 1986 Chernobyl disaster, and parts of the Homel region remain a closed exclusion zone.",
+   "Belarus lost roughly a quarter of its population in the Second World War, and hundreds of villages were burned with their inhabitants, as remembered at the Khatyn memorial."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Belarus kept much of its Soviet-era economic model, with large state-owned enterprises in heavy industry and agriculture. Potash from Belaruskali, refined oil products from the Mozyr and Navapolatsk refineries using cheap Russian crude, MAZ trucks, Belarus tractors and BelAZ mining trucks, and dairy products are the main exports. Russian energy subsidies and loans have long kept the economy afloat. Since 2020 and especially 2022, EU and US sanctions have cut off potash shipments through Lithuania and most Western trade, so trade now runs overwhelmingly through Russia and to China. The once-thriving IT sector lost many specialists to emigration. The Astravets nuclear plant, built by Rosatom, opened in 2020."
+    },
+    {
+     "title": "People and society",
+     "text": "Belarusians make up most of the population, with Russian, Polish and Ukrainian minorities. Although Belarusian is an official language and a symbol of national identity, Russian dominates daily life, government and media. Minsk, rebuilt after wartime destruction as a showpiece Soviet city, holds a large share of the population; Homel, Mahilyou, Vitsebsk, Hrodna and Brest are the regional centres. The countryside is flat and heavily forested, with extensive marshes in Polesia. The population is shrinking and ageing. After the 2020 protests, hundreds of thousands left, many to Poland, Lithuania and Georgia."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Belarus has been ruled by the same leader since 1994, with power concentrated in the presidency and elections not considered free or fair by international observers. A disputed 2020 election led to the largest protests in the country's history, which were crushed; independent media were shut down and political prisoners number in the hundreds or more. Belarus forms a Union State with Russia, allowed Russian forces to attack Ukraine from its territory in 2022, and hosts Russian tactical nuclear weapons. It belongs to the Eurasian Economic Union and CSTO and has joined the Shanghai Cooperation Organisation."
+    },
+    {
+     "title": "How it got here",
+     "text": "Belarusian lands formed the core of the Grand Duchy of Lithuania, whose chancery language was an early form of Belarusian, and later of the Polish-Lithuanian Commonwealth. The partitions of the late 1700s brought them into the Russian Empire. After a short-lived Belarusian People's Republic in 1918, the Byelorussian Soviet Socialist Republic was formed, and western Belarus was taken from Poland in 1939. Devastated in the Second World War, it was rebuilt as an industrial hub. Belarus declared independence in 1991, and after 1994 reversed many reforms, built close ties with Moscow and suppressed opposition."
+    }
+   ]
+  }
+ },
+ {
+  "id": "020",
+  "name": "Andorra",
+  "official": "Principality of Andorra",
+  "status": "sovereign",
+  "capital": {
+   "name": "Andorra la Vella",
+   "lon": 1.52,
+   "lat": 42.51
+  },
+  "government": "Parliamentary co-principality",
+  "languages": [
+   "Catalan",
+   "Spanish",
+   "Portuguese",
+   "French"
+  ],
+  "religions": "Catholicism ~85%, other or no religion ~15%",
+  "currency": "Euro (EUR), by agreement with the EU",
+  "line": "A Pyrenean microstate between France and Spain, jointly headed by a French president and a Catalan bishop, living off skiing, shopping and low taxes.",
+  "industries": [
+   "Tourism and skiing",
+   "Retail and duty-free shopping",
+   "Banking",
+   "Real estate and construction",
+   "Tobacco"
+  ],
+  "exports": [
+   "Tobacco products",
+   "Perfumes and cosmetics",
+   "Electrical machinery",
+   "Vehicles and parts"
+  ],
+  "notes": [
+   "Andorra has two heads of state: the Bishop of Urgell in Catalonia and the President of France, an arrangement dating back to agreements of 1278.",
+   "It is the only country where Catalan is the sole official language.",
+   "Andorra has no airport and no railway; visitors arrive by road from France or Spain.",
+   "Andorra introduced a personal income tax only in 2015, and its low taxes draw wealthy residents, including well-known online video creators."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Andorra's economy is built on tourism and its traditional role as a low-tax shopping destination. Millions of visitors a year come for duty-free goods such as tobacco, alcohol and electronics and for ski resorts like Grandvalira and Vallnord. Banking, once known for secrecy, was reformed after a 2015 scandal and new transparency agreements. Andorra introduced corporate and income taxes only in the 2010s, at low rates. Construction and property have boomed as foreigners move in, pushing up housing costs. With little farmland, almost all food and energy are imported, and the economy depends heavily on conditions in neighbouring Spain and France."
+    },
+    {
+     "title": "People and society",
+     "text": "Andorran citizens are a minority of the population; most residents are Spanish, Portuguese and French nationals, many of whom came to work in tourism and construction. Catalan is the official language and the language of schooling, but Spanish is widely heard, and Portuguese and French are common. Andorra la Vella, at over 1,000 m, is the highest capital in Europe, and most people live in the narrow valleys of the Valira river. Life expectancy is among the world's highest. Citizenship is hard to obtain, generally requiring two decades of residence."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Andorra has been a parliamentary co-principality since its 1993 constitution. The two co-princes have largely symbolic roles, while a General Council elected partly by parish and partly nationally chooses the head of government. Andorra has no army; France and Spain are responsible for its defence. It joined the UN in 1993 and the Council of Europe in 1994. It is not in the EU, but uses the euro and has negotiated an association agreement to gain wider access to the EU single market."
+    },
+    {
+     "title": "How it got here",
+     "text": "Tradition credits Charlemagne with granting Andorra a charter, but its distinctive status comes from the pareatges of 1278 and 1288, which settled a feud by making the Bishop of Urgell and the Count of Foix joint lords. The count's rights passed to the French kings and then to the French head of state. Isolated in the mountains, Andorra remained a poor pastoral society for centuries. Roads, ski resorts and cross-border shopping transformed it after the Second World War, and the 1993 constitution created a modern parliamentary state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "008",
+  "name": "Albania",
+  "official": "Republic of Albania",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tirana",
+   "lon": 19.82,
+   "lat": 41.33
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Albanian",
+   "Greek",
+   "Macedonian",
+   "Aromanian"
+  ],
+  "religions": "Islam ~51% (Sunni and Bektashi), Catholicism ~8%, Orthodox ~7%, no religion or undeclared ~34%",
+  "currency": "Albanian lek (ALL)",
+  "line": "Once Europe's most isolated communist state, now a fast-growing EU candidate on the Adriatic and Ionian seas, with tourism booming and a large diaspora abroad.",
+  "industries": [
+   "Tourism",
+   "Agriculture (olives, vegetables, medicinal herbs)",
+   "Footwear and clothing assembly",
+   "Chromium mining",
+   "Oil extraction",
+   "Hydropower"
+  ],
+  "exports": [
+   "Footwear and parts",
+   "Clothing",
+   "Chromium ore and ferrochrome",
+   "Crude oil",
+   "Electricity"
+  ],
+  "notes": [
+   "The communist regime built over 170,000 concrete bunkers across the country against invasions that never came; some now serve as cafes and museums, such as Bunk'Art in Tirana.",
+   "In 1967 Albania declared itself the world's first atheist state and banned all religion, a ban lifted only in 1990.",
+   "During the Second World War Albanians sheltered Jews, guided by the code of besa, or keeping one's word, and the Jewish population was larger at the war's end than at its start.",
+   "Almost all of Albania's electricity comes from hydropower, mostly from dams on the Drin river."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Albania has transformed from the poorest and most closed economy in Europe into a fast-growing one, though it remains among the continent's poorer countries. Tourism has boomed along the Albanian Riviera, in Saranda, Ksamil and Durres, and in historic towns such as Berat and Gjirokaster. Factories assemble footwear and clothing for Italian brands, and Albania is a significant producer of chromium. The Patos-Marinza field produces heavy crude. Remittances from emigrants remain important. Agriculture employs many people on small plots. Challenges include a large informal economy, corruption, organised crime linked to drug trafficking, and the emigration of young people."
+    },
+    {
+     "title": "People and society",
+     "text": "Albanians are the overwhelming majority, with Greek, Macedonian, Aromanian and Roma minorities. The Albanian language is a branch of its own within the Indo-European family, divided into Gheg dialects in the north and Tosk in the south, on which the standard language is based. Albanians are often described as relaxed about religion, and Sunni Muslims, Bektashis, Catholics and Orthodox coexist with little friction. Tirana has grown rapidly as people moved from the mountains, while the overall population has fallen because of emigration. Around as many ethnic Albanians live abroad, in Italy, Greece and beyond, or in Kosovo and North Macedonia, as in Albania itself."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Albania is a parliamentary republic with a president elected by parliament and a government led by a prime minister. Politics has been a bitter rivalry between the Socialist and Democratic parties, with frequent opposition boycotts. Albania joined NATO in 2009, became an EU candidate in 2014 and opened accession talks in 2022. It is a close US ally, and in 2023 agreed to host Italian-run migrant processing centres. It supports Kosovo, with which it shares language and ties."
+    },
+    {
+     "title": "How it got here",
+     "text": "Illyrian tribes inhabited the region in antiquity, followed by Greek colonies, Roman and Byzantine rule. In the 15th century Skanderbeg led a famous resistance against the Ottomans, but Albania fell under Ottoman rule until independence was declared in Vlora in 1912. Interwar Albania became a kingdom under Zog, then was occupied by Italy in 1939. Enver Hoxha's communists took power in 1944 and broke with Yugoslavia, the Soviet Union and China in turn, leaving Albania almost totally isolated. Communism collapsed in 1990 to 1991, and the 1997 collapse of pyramid investment schemes caused near anarchy before stability gradually returned."
+    }
+   ]
+  }
+ }
+]

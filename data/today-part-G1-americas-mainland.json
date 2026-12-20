@@ -1,0 +1,973 @@
+[
+ {
+  "id": "862",
+  "name": "Venezuela",
+  "official": "Bolivarian Republic of Venezuela",
+  "status": "sovereign",
+  "capital": {
+   "name": "Caracas",
+   "lon": -66.9,
+   "lat": 10.49
+  },
+  "government": "Federal presidential republic; authoritarian, in a contested transition",
+  "languages": [
+   "Spanish",
+   "Wayuu",
+   "Warao"
+  ],
+  "religions": "Catholicism ~70%, Protestantism ~17%, no religion ~8%",
+  "currency": "Venezuelan bolívar (VES); US dollar widely used",
+  "line": "Sitting on the world's largest proven oil reserves, Venezuela went through one of modern history's deepest peacetime economic collapses and an exodus of millions.",
+  "industries": [
+   "Crude oil extraction and refining",
+   "Natural gas",
+   "Petrochemicals",
+   "Gold mining (Orinoco Mining Arc)",
+   "Iron ore and steel",
+   "Food processing"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Refined petroleum products",
+   "Gold",
+   "Iron and steel",
+   "Methanol"
+  ],
+  "notes": [
+   "Most of Venezuela's oil is extra-heavy crude from the Orinoco Belt, so thick it must be blended with lighter diluents before it can flow through a pipeline.",
+   "Angel Falls in the Canaima tablelands is the world's highest uninterrupted waterfall, dropping off the edge of a flat-topped tepui mountain.",
+   "For years petrol was so heavily subsidised that filling a car's tank cost less than a bottle of water.",
+   "Venezuela claims roughly two-thirds of neighbouring Guyana, the Essequibo region west of the Essequibo River, and held a referendum in 2023 backing annexation."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil has dominated Venezuela since the 1920s and long supplied almost all export earnings. The state oil company PDVSA was politicised and starved of investment after a 2002-03 strike, and production fell steeply through the 2010s; the 2014 oil-price crash, price controls, expropriations and money printing then triggered hyperinflation, shortages and a GDP collapse of roughly three-quarters. US financial and oil sanctions from 2017-19 tightened the squeeze. Since about 2019 the economy has partly dollarised informally and some controls were relaxed, allowing modest recovery and shops full of imported goods for those with dollars. Chevron and a few foreign partners pump under licence. The main vulnerabilities are decayed oil infrastructure, chronic power cuts, sanctions exposure and the near-total dependence on a single commodity."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Venezuelans are of mixed European, Indigenous and African descent, with Indigenous peoples such as the Wayuu in the Guajira and the Warao in the Orinoco Delta. The population is overwhelmingly urban, concentrated along the northern coast and Andean valleys: Caracas, Maracaibo, Valencia and Barquisimeto. Since about 2015 nearly eight million people have emigrated, one of the largest displacements in the world, mostly to Colombia, Peru, Brazil, Chile, Spain and the United States. Many families depend on remittances. Salaries in bolívars are tiny, so daily life often runs on dollars, informal work and state food boxes. Baseball is the national passion, and the country is known for beauty pageants and the El Sistema youth orchestra programme."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Under the Chavista governments power was concentrated in the presidency, the military and the ruling United Socialist Party, with courts and the electoral body under government control. The 2018 and 2024 presidential elections were widely rejected abroad as fraudulent; opposition tallies of the 2024 vote showed a clear opposition win. Venezuela aligned with Cuba, Russia, China and Iran while relations with the United States collapsed. In January 2026 a US military operation seized the sitting president and took him to stand trial in New York; how power is being reorganised in Caracas remains fluid. The Essequibo claim against Guyana is before the International Court of Justice."
+    },
+    {
+     "title": "How it got here",
+     "text": "Venezuela was a Spanish colonial backwater until Simón Bolívar, born in Caracas, led the wars that freed much of South America; it left Gran Colombia in 1830. A century of caudillo rule followed until oil was found around Lake Maracaibo, making the country rich. From 1958 a two-party democracy shared oil rents, and Venezuela co-founded OPEC in 1960. Falling oil prices in the 1980s, the deadly 1989 Caracazo riots and two 1992 coup attempts discredited the old order. Hugo Chávez won the 1998 election, rewrote the constitution and used the oil boom for social programmes. After his death in 2013 his successor presided over economic collapse, mass emigration and increasingly authoritarian rule."
+    }
+   ]
+  }
+ },
+ {
+  "id": "858",
+  "name": "Uruguay",
+  "official": "Oriental Republic of Uruguay",
+  "status": "sovereign",
+  "capital": {
+   "name": "Montevideo",
+   "lon": -56.16,
+   "lat": -34.9
+  },
+  "government": "Presidential republic",
+  "languages": [
+   "Spanish"
+  ],
+  "religions": "Catholicism ~35%, no religion or unaffiliated ~45%, Protestantism ~10%",
+  "currency": "Uruguayan peso (UYU)",
+  "line": "A small, stable, secular democracy squeezed between Brazil and Argentina, Uruguay is South America's model for clean politics, social liberalism and renewable electricity.",
+  "industries": [
+   "Beef and livestock",
+   "Pulp and paper (eucalyptus)",
+   "Soybeans and rice",
+   "Dairy",
+   "Software and IT services",
+   "Tourism"
+  ],
+  "exports": [
+   "Wood pulp",
+   "Beef",
+   "Soybeans",
+   "Dairy products",
+   "Software services"
+  ],
+  "notes": [
+   "Uruguay was the first country to fully legalise the production and sale of recreational cannabis, in 2013, with pharmacies selling state-regulated product to registered residents.",
+   "In most years nearly all of its electricity comes from renewables, chiefly hydropower, wind and biomass, after a rapid wind build-out in the 2010s.",
+   "There are roughly four cows for every person, and every head of cattle is electronically tagged and traceable from birth.",
+   "Uruguay hosted and won the first FIFA World Cup in 1930, and won again in 1950 by beating Brazil at the Maracanã."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Uruguay's open pastures made it a cattle and wool economy from colonial times, and beef remains a signature export, sold largely to China and the United States. Since the 2000s eucalyptus plantations have fed giant pulp mills built by Finnish and Chilean firms at Fray Bentos, Conchillas and Paso de los Toros, and pulp is now the top export. Soy, rice and dairy round out agriculture. A notable software and IT-services sector grew from the One Laptop per Child programme and tax incentives, and Montevideo hosts regional offices for tech firms. Tourism draws Argentines and Brazilians to Punta del Este. Uruguay is relatively expensive by regional standards, and its main vulnerabilities are commodity prices, drought (a severe one hit Montevideo's water supply in 2023) and spillover from Argentina's crises."
+    },
+    {
+     "title": "People and society",
+     "text": "Uruguayans are mostly of Spanish and Italian descent, with an Afro-Uruguayan minority whose candombe drumming fills Montevideo streets during Carnival. Nearly half the population lives in the capital's metropolitan area; the interior is thinly peopled ranch country. The population is ageing and growing very slowly, with emigration to Spain and Argentina historically significant. Uruguay is one of the most secular countries in the Americas: church and state were separated in 1918 and Christmas is officially called Family Day. It was early to legalise divorce, women's suffrage, same-sex marriage and abortion. Drinking mate from a gourd, often carried with a thermos under the arm, is a near-universal daily ritual."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Uruguay is a presidential republic with a bicameral General Assembly and consistently ranks among the cleanest and most democratic countries in Latin America. Power alternates peacefully between the left-wing Broad Front and a coalition built around the traditional National (Blanco) and Colorado parties. It is a founding member of Mercosur, headquartered in Montevideo, but has pushed for freedom to sign its own trade deals, including with China and the Trans-Pacific partnership. Uruguay contributes heavily to UN peacekeeping for its size. Relations with Argentina were strained for years by a pulp-mill dispute over the shared Uruguay River."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Banda Oriental, the east bank of the Uruguay River, was contested between Spain and Portugal for two centuries. After independence wars against Spain, Buenos Aires and Brazil, Britain brokered its creation as a buffer state in 1828. The nineteenth century was dominated by civil war between Blancos and Colorados. In the early twentieth century President José Batlle y Ordóñez built a pioneering welfare state, earning the label 'Switzerland of America'. Economic decline in the 1960s, the Tupamaro guerrillas and a 1973 coup brought a military dictatorship that jailed more people per capita than any in the region. Democracy returned in 1985 and has been stable since."
+    }
+   ]
+  }
+ },
+ {
+  "id": "840",
+  "name": "United States",
+  "official": "United States of America",
+  "status": "sovereign",
+  "capital": {
+   "name": "Washington, D.C.",
+   "lon": -77.04,
+   "lat": 38.91
+  },
+  "government": "Federal presidential constitutional republic",
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "religions": "Protestantism ~40%, no religion ~28%, Catholicism ~20%, Judaism ~2%, Islam ~1%",
+  "currency": "US dollar (USD)",
+  "line": "The world's largest economy and military power, whose dollar, universities, technology firms and alliances underpin the global order it is now partly reshaping.",
+  "industries": [
+   "Software, cloud and AI",
+   "Finance and insurance",
+   "Healthcare and pharmaceuticals",
+   "Oil and gas (shale)",
+   "Aerospace and defence",
+   "Agriculture (corn, soybeans, beef)"
+  ],
+  "exports": [
+   "Refined petroleum and crude oil",
+   "Liquefied natural gas",
+   "Aircraft and parts",
+   "Pharmaceuticals",
+   "Financial and business services"
+  ],
+  "notes": [
+   "Thanks to shale drilling in places like the Permian Basin of Texas and New Mexico, the US became the world's largest producer of both oil and natural gas in the 2010s.",
+   "The country has no official language at federal level, though English is dominant and more than 40 million people speak Spanish at home.",
+   "Roughly 90% of international currency trades involve the US dollar on one side, which lets Washington impose sanctions with global reach.",
+   "Alaska, bought from Russia in 1867, comes within about 4 km of Russian territory at the Diomede Islands in the Bering Strait."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The American economy is huge, diversified and dominated by services. Its strengths are deep capital markets centred on New York, a technology cluster in Silicon Valley and Seattle that leads in software, cloud computing, semiconductor design and artificial intelligence, world-leading universities and a large domestic market. Shale extraction turned the country into a net energy exporter, and its farms make it a leading exporter of corn and soybeans. Manufacturing employment has shrunk, which fuels politics of tariffs and reshoring; recent policy has used subsidies for chips and clean energy and, since 2025, sweeping tariffs on imports. Vulnerabilities include large federal deficits and debt, high healthcare costs, housing shortages and regional inequality between booming metros and declining industrial towns."
+    },
+    {
+     "title": "People and society",
+     "text": "The United States is a country of immigrants: about one in seven residents was born abroad, most recently from Mexico, India, China, the Philippines and Central America. Hispanic Americans are the largest minority, followed by Black Americans, whose history runs from slavery through the civil rights movement. Population growth has shifted to the Sun Belt, with Texas, Florida and the Carolinas gaining at the expense of the Northeast and Midwest. Metropolitan areas such as New York, Los Angeles, Chicago, Dallas-Fort Worth and Houston dominate. Americans are more religious than Europeans, though fast secularising. Daily life is car-dependent, and gun ownership, college costs and healthcare access are persistent social debates."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The constitution of 1787 divides power between a president, a two-chamber Congress and a Supreme Court, and between the federal government and fifty states that run elections, schools, policing and much law. Two parties, Democrats and Republicans, dominate, and polarisation between them has deepened. The US leads NATO, has treaty alliances with Japan, South Korea, Australia and the Philippines, and spends more on its military than the next several countries combined. Its defining rivalry is with China over technology, trade and Taiwan. Recent policy has questioned long-standing commitments to allies, free trade and multilateral bodies, unsettling partners."
+    },
+    {
+     "title": "How it got here",
+     "text": "Thirteen British colonies on the Atlantic coast declared independence in 1776 and wrote a federal constitution. The new republic expanded westward across Indigenous lands, bought Louisiana from France and took the Southwest from Mexico in 1848. Disputes over slavery led to the Civil War of 1861-65, which ended slavery and confirmed the union. Industrialisation and mass immigration made it the largest economy by 1900. Victory in two world wars left it a superpower, building the postwar order of the UN, NATO and the dollar-based financial system. It won the Cold War against the Soviet Union, then faced terrorism after 2001, long wars in Afghanistan and Iraq, and a rising China."
+    }
+   ]
+  }
+ },
+ {
+  "id": "740",
+  "name": "Suriname",
+  "official": "Republic of Suriname",
+  "status": "sovereign",
+  "capital": {
+   "name": "Paramaribo",
+   "lon": -55.2,
+   "lat": 5.85
+  },
+  "government": "Parliamentary-elected presidential republic",
+  "languages": [
+   "Dutch",
+   "Sranan Tongo",
+   "Sarnami Hindustani",
+   "Javanese",
+   "English"
+  ],
+  "religions": "Christianity ~52%, Hinduism ~18%, Islam ~14%, Winti and other ~5%",
+  "currency": "Surinamese dollar (SRD)",
+  "line": "South America's smallest country and only Dutch-speaking one, a mosaic of Asian, African and Indigenous peoples now betting on offshore oil.",
+  "industries": [
+   "Gold mining",
+   "Oil production (onshore and offshore)",
+   "Rice and bananas",
+   "Timber",
+   "Shrimp and fishing"
+  ],
+  "exports": [
+   "Gold",
+   "Crude petroleum",
+   "Wood",
+   "Rice",
+   "Bananas"
+  ],
+  "notes": [
+   "Over 90% of Suriname is covered by rainforest, and it is one of only a handful of countries that absorb more carbon than they emit.",
+   "Under the 1667 Treaty of Breda the Dutch kept Suriname and the English kept New Amsterdam, which became New York.",
+   "In Paramaribo a mosque and a synagogue stand side by side on Keizerstraat, symbolising the country's religious mix.",
+   "Large Maroon communities in the interior descend from Africans who escaped plantations in the 1600s-1700s and won autonomy by treaty with the Dutch."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "For most of the twentieth century bauxite and alumina, mined and refined by Alcoa, were Suriname's mainstay, but the Paranam refinery closed in 2017. Gold is now the main export, from large Canadian- and US-run mines such as Rosebel and Merian plus tens of thousands of small-scale miners, many of them Brazilian garimpeiros, who use mercury in the forest. State oil company Staatsolie pumps modest onshore crude. The big hope is offshore: TotalEnergies approved the GranMorgu project in Block 58 in 2024, with first oil expected around 2028. The country went through a debt default and currency collapse in 2020-21, followed by an IMF programme. Corruption, a small tax base and reliance on commodities are the key risks."
+    },
+    {
+     "title": "People and society",
+     "text": "Suriname has no ethnic majority. The largest groups are Hindustanis, descendants of indentured labourers from British India, followed by Maroons, Creoles of African descent, Javanese brought from the Dutch East Indies, mixed-heritage people, Chinese, Indigenous peoples and Lebanese and Jewish minorities. Dutch is the official language and of schooling, but Sranan Tongo, an English-based creole, is the everyday common tongue. Around half the population lives in and around Paramaribo, whose wooden colonial centre is a UNESCO World Heritage Site; the interior along the Marowijne and Suriname rivers is sparsely settled. A large diaspora, roughly as many people again, lives in the Netherlands."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The National Assembly elects the president, who is both head of state and government. Politics has historically split along ethnic lines, with parties rooted in the Hindustani, Creole, Javanese and Maroon communities forming coalitions. Ties with the Netherlands remain close but sometimes tense. Suriname is a member of CARICOM, whose headquarters it nearly hosted, and has growing links with China, India and Brazil. It has dormant border disputes with Guyana over the Tigri area and with French Guiana in the southeast. Offshore oil revenue is expected to raise its regional profile."
+    },
+    {
+     "title": "How it got here",
+     "text": "Dutch planters, after taking the colony from the English in 1667, built a brutal sugar plantation economy worked by enslaved Africans, many of whom escaped to form Maroon societies. After slavery was abolished in 1863, the Dutch brought indentured workers from India and Java. Suriname gained autonomy in 1954 and full independence in 1975, prompting about a third of the population to move to the Netherlands. A 1980 military coup led by Dési Bouterse was followed by the 1982 December Murders of fifteen critics and a civil war with Maroon rebels in the late 1980s. Democracy returned in 1991; Bouterse was later elected president and eventually convicted for the 1982 killings."
+    }
+   ]
+  }
+ },
+ {
+  "id": "604",
+  "name": "Peru",
+  "official": "Republic of Peru",
+  "status": "sovereign",
+  "capital": {
+   "name": "Lima",
+   "lon": -77.04,
+   "lat": -12.05
+  },
+  "government": "Unitary presidential republic",
+  "languages": [
+   "Spanish",
+   "Quechua",
+   "Aymara"
+  ],
+  "religions": "Catholicism ~66%, Protestantism/Evangelical ~14%, no religion ~5%",
+  "currency": "Peruvian sol (PEN)",
+  "line": "A mining powerhouse with one of Latin America's steadiest central banks, Peru pairs a resilient economy with chronically unstable politics and frequent presidential turnover.",
+  "industries": [
+   "Copper mining",
+   "Gold and silver mining",
+   "Zinc and molybdenum",
+   "Fishmeal (anchoveta)",
+   "Fresh fruit agriculture (blueberries, avocados, grapes)",
+   "Tourism"
+  ],
+  "exports": [
+   "Copper ore and concentrates",
+   "Gold",
+   "Fishmeal",
+   "Blueberries and avocados",
+   "Zinc"
+  ],
+  "notes": [
+   "Peru is the world's largest exporter of blueberries, a crop barely grown there before the 2010s, made possible by irrigated desert farms on the north coast.",
+   "The Chancay megaport north of Lima, majority-owned by China's COSCO, opened in 2024 and cuts shipping times to Asia.",
+   "The cold Humboldt Current makes Peru's coastal waters among the most productive fisheries on Earth and its coast a fog-bound desert.",
+   "Peru went through seven presidents between 2016 and 2025, several of them removed by Congress, and several former presidents have been held in the same small police prison in Lima, Barbadillo."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Mining is the backbone of Peru's exports: it is one of the top producers of copper, silver and zinc, with giant open pits such as Antamina, Las Bambas and Cerro Verde in the Andes, and China is the main buyer. Fishmeal from the anchoveta catch and a booming agro-export sector on irrigated coastal desert (asparagus, grapes, avocados and blueberries) diversify earnings. An independent central bank has kept inflation low and the sol stable for decades, and public debt is modest. The weaknesses are a vast informal sector employing most workers, low tax collection, frequent social conflicts around mines, illegal gold mining in Madre de Dios and climate shocks from El Niño, which floods the north coast."
+    },
+    {
+     "title": "People and society",
+     "text": "Peruvians are mostly mestizo, with large Quechua-speaking populations in the southern Andes around Cusco, Puno and Ayacucho, and Aymara speakers near Lake Titicaca. Amazonian peoples live in the vast eastern lowlands around Iquitos and Pucallpa. There are Afro-Peruvian communities on the coast and influential Japanese and Chinese descendant communities, whose influence shows in chifa and Nikkei cuisine. Lima holds about a third of the population after decades of migration from the highlands into its sprawling hillside settlements. Peru also absorbed over a million Venezuelan migrants. Its food scene is world-famous, from ceviche to Lima's high-end restaurants, and gastronomy is a strong source of national pride."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Peru is a unitary presidential republic with a single-chamber Congress, although a return to a Senate was approved for the 2026 elections. Parties are weak and fragmented, Congress has repeatedly used a vaguely defined 'moral incapacity' clause to remove presidents, and public trust in institutions is very low. A failed self-coup attempt in 2022 led to deadly protests, mainly in the south. Peru is a Pacific Alliance member, part of APEC (it hosted the 2024 summit) and courts both China, its main trade partner, and the United States. A long maritime dispute with Chile was settled by the International Court of Justice in 2014."
+    },
+    {
+     "title": "How it got here",
+     "text": "Peru was the cradle of Andean civilisations, from Caral and Chavín to the Nazca, Moche and Wari, culminating in the Inca Empire ruled from Cusco. Francisco Pizarro's conquest from 1532 made Lima the capital of a viceroyalty that shipped Potosí silver to Spain. Independence came in 1821-24 with help from San Martín and Bolívar. A guano boom, defeat by Chile in the War of the Pacific (1879-84), and oligarchic rule followed. A reformist military regime in 1968-80 carried out land reform. The 1980s brought hyperinflation and the Shining Path insurgency; the 1990s Fujimori government crushed the rebels and liberalised the economy but turned authoritarian, setting up today's divides."
+    }
+   ]
+  }
+ },
+ {
+  "id": "600",
+  "name": "Paraguay",
+  "official": "Republic of Paraguay",
+  "status": "sovereign",
+  "capital": {
+   "name": "Asunción",
+   "lon": -57.58,
+   "lat": -25.28
+  },
+  "government": "Unitary presidential republic, dominant-party system",
+  "languages": [
+   "Spanish",
+   "Guaraní"
+  ],
+  "religions": "Catholicism ~88%, Protestantism ~7%",
+  "currency": "Paraguayan guaraní (PYG)",
+  "line": "A landlocked, bilingual country where an Indigenous language is spoken by most people, Paraguay runs on soybeans, cattle and the giant hydroelectric dams it shares with neighbours.",
+  "industries": [
+   "Soybeans and oilseed processing",
+   "Beef cattle",
+   "Hydroelectric power",
+   "Maize and wheat",
+   "Re-export trade and maquila assembly"
+  ],
+  "exports": [
+   "Soybeans and soy meal",
+   "Electricity",
+   "Beef",
+   "Maize",
+   "Soybean oil"
+  ],
+  "notes": [
+   "Guaraní, an Indigenous language, is spoken by most Paraguayans, including many with no Indigenous ancestry, making Paraguay unusual in the Americas.",
+   "The Itaipú Dam on the Paraná River, shared with Brazil, is one of the world's largest hydroelectric plants; Paraguay uses only part of its half and sells the rest to Brazil.",
+   "Paraguay is one of the few countries that recognise Taiwan rather than the People's Republic of China.",
+   "Mennonite colonies in the Chaco, founded in the 1920s-30s, run much of the country's dairy industry and still speak Plautdietsch."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Paraguay's economy is built on agriculture and cheap clean power. It is among the world's largest soybean exporters and a major beef producer, with farmland in the east and ranches pushing into the dry Chaco, where deforestation is heavy. Grain moves by barge down the Paraná-Paraguay waterway, and Paraguay has one of the largest river barge fleets in the world. The Itaipú and Yacyretá dams generate far more electricity than the country uses, so exports of power to Brazil and Argentina are a key revenue source. Low taxes and a maquila regime attract assembly plants, and Ciudad del Este is a major re-export hub. Weaknesses include drought sensitivity, informality, contraband and money laundering in the Triple Frontier area."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Paraguayans are mestizo and bilingual in Spanish and Guaraní, often mixing the two in a blend called jopará. Indigenous groups such as the Nivaclé and Ayoreo live mainly in the Chaco, which covers about 60% of the land but holds only a few percent of the people. There are notable Brazilian ('Brasiguayo'), German, Mennonite, Japanese, Korean and Lebanese communities. The population is young by regional standards and concentrated around Asunción, Ciudad del Este and Encarnación. Inequality in landownership is among the highest in the world. Sharing tereré, cold-water yerba mate, is a daily social ritual, and Catholic devotion to the Virgin of Caacupé draws huge annual pilgrimages."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Paraguay is a presidential republic in which presidents serve a single five-year term. The conservative Colorado Party has governed for all but a few years since 1947, with only one interruption from 2008 to 2013, during which the left-leaning president was removed by impeachment in a one-day trial in 2012. Patronage and organised crime influence politics. Paraguay is a founding member of Mercosur and depends on Brazil and Argentina for trade routes and energy deals; renegotiating the Itaipú treaty's financial terms is a perennial issue. It maintains close ties with Taiwan and the United States."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spanish settlers founded Asunción in 1537, and Jesuit missions among the Guaraní, now ruins near Encarnación, shaped the colonial era. After independence in 1811, Dr José Gaspar Rodríguez de Francia isolated the country for decades. The catastrophic War of the Triple Alliance (1864-70) against Brazil, Argentina and Uruguay killed a large share of the population, perhaps most adult men, and cost territory. Paraguay won the Chaco War against Bolivia (1932-35), gaining most of the Chaco. Alfredo Stroessner's dictatorship (1954-89) built Itaipú and entrenched the Colorado Party. Since his overthrow in 1989 the country has been a democracy, though with institutional crises."
+    }
+   ]
+  }
+ },
+ {
+  "id": "484",
+  "name": "Mexico",
+  "official": "United Mexican States",
+  "status": "sovereign",
+  "capital": {
+   "name": "Mexico City",
+   "lon": -99.13,
+   "lat": 19.43
+  },
+  "government": "Federal presidential republic, dominant-party system",
+  "languages": [
+   "Spanish",
+   "Nahuatl",
+   "Yucatec Maya",
+   "Mixtec",
+   "Zapotec"
+  ],
+  "religions": "Catholicism ~78%, Protestantism/Evangelical ~11%, no religion ~8%",
+  "currency": "Mexican peso (MXN)",
+  "line": "The United States' largest trading partner and a manufacturing hub for North America, Mexico combines deep integration with its northern neighbour with serious cartel violence.",
+  "industries": [
+   "Automotive manufacturing",
+   "Electronics and computer assembly",
+   "Oil and gas (Pemex)",
+   "Aerospace components",
+   "Tourism",
+   "Agriculture (avocados, tomatoes, berries)"
+  ],
+  "exports": [
+   "Cars and auto parts",
+   "Computers and electronics",
+   "Crude petroleum",
+   "Medical instruments",
+   "Fresh produce and beer"
+  ],
+  "notes": [
+   "Mexico City is built on the drained bed of Lake Texcoco, where the Aztec capital Tenochtitlan stood, and parts of it sink by tens of centimetres a year.",
+   "Mexico supplies most of the avocados eaten in the United States, chiefly from the state of Michoacán.",
+   "The government recognises 68 Indigenous languages as national languages alongside Spanish.",
+   "Remittances from Mexicans abroad, mostly in the US, are one of the country's biggest sources of foreign currency."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Since NAFTA in 1994, now replaced by the USMCA, Mexico has become a manufacturing platform tied into US supply chains. Car plants in the Bajío and northern states such as Coahuila and Nuevo León, electronics assembly in Guadalajara and maquiladoras along the border at Tijuana and Ciudad Juárez export mainly to the United States, which buys around four-fifths of Mexican exports. US-China rivalry has driven 'nearshoring' investment. Tourism in Cancún, the Riviera Maya and Los Cabos is a major earner. The state oil company Pemex, once the fiscal bedrock, is heavily indebted with falling output. Weaknesses include low productivity in a large informal sector, the north-south development gap, water stress, insecurity and exposure to US tariff policy."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Mexicans are mestizo, and Mexico has the largest Indigenous population in the Americas, concentrated in southern states such as Oaxaca, Chiapas and Yucatán. Greater Mexico City is among the largest urban areas in the world, followed by Guadalajara, Monterrey and Puebla. Fertility has fallen sharply and the population is ageing. Mexico is both an emigration country and now a transit and destination country for Central American, Venezuelan and Haitian migrants heading north. Cartel violence, disappearances and extortion affect many regions. Culture is a global export, from cuisine (on UNESCO's intangible heritage list) to the Day of the Dead, mariachi, lucha libre and a large film and television industry."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Mexico is a federation of 31 states and Mexico City with a president limited to one six-year term. The left-wing Morena party has dominated since 2018, winning large legislative majorities and passing constitutional changes including the 2024 judicial reform that made judges elected, which critics see as weakening checks and balances. Security policy relies heavily on the military-run National Guard. Foreign policy is dominated by the United States: trade, migration, fentanyl, cartels and water treaties. Mexico traditionally follows a doctrine of non-intervention and is a member of the G20 and OECD."
+    },
+    {
+     "title": "How it got here",
+     "text": "Mesoamerica produced the Olmec, Teotihuacan, Maya and Aztec civilisations. Hernán Cortés's conquest of Tenochtitlan in 1521 created New Spain, whose silver from Zacatecas and Guanajuato enriched the Spanish crown. Independence came in 1821 after a decade of war. Mexico lost half its territory to the United States in 1846-48, endured a French-imposed emperor in the 1860s, then Porfirio Díaz's modernising dictatorship. The 1910-20 Revolution led to land reform, oil nationalisation in 1938 and seven decades of one-party PRI rule. The 1982 debt crisis, NAFTA, the 1994 Zapatista uprising and the peso crisis paved the way to multiparty democracy in 2000 and the drug war from 2006."
+    }
+   ]
+  }
+ },
+ {
+  "id": "328",
+  "name": "Guyana",
+  "official": "Co-operative Republic of Guyana",
+  "status": "sovereign",
+  "capital": {
+   "name": "Georgetown",
+   "lon": -58.16,
+   "lat": 6.8
+  },
+  "government": "Unitary parliamentary republic with executive presidency",
+  "languages": [
+   "English",
+   "Guyanese Creole",
+   "Hindustani",
+   "Arawak and other Indigenous languages"
+  ],
+  "religions": "Christianity ~63%, Hinduism ~25%, Islam ~7%",
+  "currency": "Guyanese dollar (GYD)",
+  "line": "Since offshore oil began flowing in 2019, this small English-speaking South American country has had the fastest-growing economy in the world.",
+  "industries": [
+   "Offshore oil production",
+   "Gold mining",
+   "Sugar and rice",
+   "Bauxite",
+   "Timber",
+   "Shrimp and fishing"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Gold",
+   "Rice",
+   "Bauxite",
+   "Sugar"
+  ],
+  "notes": [
+   "ExxonMobil's Stabroek Block off Guyana is one of the largest oil discoveries of the past decade, found in 2015.",
+   "Guyana is the only South American country with English as its official language, and it plays cricket in the West Indies team.",
+   "Much of the coastal strip where most people live lies below sea level at high tide, protected by a seawall and canals built by Dutch colonists.",
+   "Kaieteur Falls on the Potaro River drops a single sheer 226 m, several times higher than Niagara."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Until recently Guyana was one of the poorest countries in the Americas, living from sugar, rice, bauxite, gold and timber. ExxonMobil-led discoveries in the Stabroek Block transformed it: production began in 2019 and has risen rapidly with successive floating production vessels, putting Guyana among the top oil exporters per person. A sovereign wealth fund, the Natural Resource Fund, collects revenue, which is financing roads, a new Demerara River bridge, a gas-to-power plant and housing. Critics say the production-sharing contract was too generous to the oil companies. The challenges are classic 'resource curse' risks: inflation, corruption, an overvalued currency squeezing agriculture, a shortage of skilled workers and environmental liability from offshore spills."
+    },
+    {
+     "title": "People and society",
+     "text": "Indo-Guyanese, descendants of indentured labourers from India, are the largest group, followed by Afro-Guyanese descendants of enslaved Africans, people of mixed heritage, and Amerindian nations such as the Makushi, Wapishana and Arawak, who live mainly in the interior savannahs of the Rupununi. Almost everyone lives on the narrow Atlantic coastal plain around Georgetown, New Amsterdam and Linden; the forested interior is nearly empty. Emigration has been very heavy for decades, with large diasporas in New York, Toronto and London, though oil jobs are starting to draw some back. Culture is Caribbean in feel: cricket, calypso, Diwali, Phagwah and Mashramani all are national celebrations."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Guyana's president is elected through the party list that wins the parliamentary vote and holds broad executive powers. Politics is polarised along ethnic lines between the largely Indo-Guyanese People's Progressive Party and the largely Afro-Guyanese People's National Congress coalition, and disputed elections are common, as in 2020. Venezuela claims the Essequibo region, about two-thirds of Guyana's territory, and the case is before the International Court of Justice; Brazil and the United States have backed Guyana. Guyana is a member of CARICOM, whose secretariat sits in Georgetown, and of the Commonwealth."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Dutch established plantation colonies along the Essequibo, Demerara and Berbice rivers in the seventeenth century, building the dykes that still protect the coast. Britain took the territory during the Napoleonic Wars and united it as British Guiana in 1831. After slavery ended in 1834-38, planters imported indentured workers from India, plus Portuguese and Chinese labourers, shaping the ethnic mix. Independence came in 1966 amid Cold War meddling. Forbes Burnham's 'co-operative republic' nationalised sugar and bauxite and rigged elections, driving the economy into decline and people abroad. Free elections returned in 1992, and the 2015 oil discovery opened a new era."
+    }
+   ]
+  }
+ },
+ {
+  "id": "218",
+  "name": "Ecuador",
+  "official": "Republic of Ecuador",
+  "status": "sovereign",
+  "capital": {
+   "name": "Quito",
+   "lon": -78.47,
+   "lat": -0.18
+  },
+  "government": "Unitary presidential republic",
+  "languages": [
+   "Spanish",
+   "Kichwa",
+   "Shuar"
+  ],
+  "religions": "Catholicism ~70%, Protestantism/Evangelical ~15%, no religion ~8%",
+  "currency": "US dollar (USD)",
+  "line": "A dollarised Andean country of bananas, shrimp and oil that went from one of South America's safest places to a frontline of cocaine-trafficking violence within a few years.",
+  "industries": [
+   "Crude oil",
+   "Shrimp farming",
+   "Bananas",
+   "Cut flowers (roses)",
+   "Cocoa",
+   "Tuna canning"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Shrimp",
+   "Bananas",
+   "Cocoa beans",
+   "Cut flowers"
+  ],
+  "notes": [
+   "Ecuador is the world's largest exporter of bananas and, since the 2010s, of farmed shrimp, much of it shipped to China.",
+   "It adopted the US dollar as its currency in 2000 after a banking collapse, and has no national currency of its own.",
+   "Its 2008 constitution was the first in the world to grant legal rights to nature, which courts have used to halt mining projects.",
+   "The summit of Chimborazo volcano, because of Earth's equatorial bulge, is the point on the planet's surface farthest from its centre."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil from the Amazon basin, piped over the Andes to the port of Esmeraldas, has been the largest single export since the 1970s, though output is declining and voters in 2023 chose to stop drilling in part of Yasuní National Park. Agriculture and aquaculture have grown: shrimp ponds around the Gulf of Guayaquil, banana plantations on the coastal plain, fine-flavour cocoa and roses from highland greenhouses near Quito. Dollarisation keeps inflation low but means the government cannot devalue or print money, so it relies on oil revenue, borrowing and IMF programmes. A 2024 drought caused months of rolling power cuts because the grid relies on hydropower. Insecurity, debt and a large informal economy weigh on growth."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Ecuadorians are mestizo, with Indigenous peoples, especially Kichwa speakers in the highlands and Shuar and other nations in the Amazon, plus Afro-Ecuadorian communities in Esmeraldas and the Chota Valley, and the coastal montubio people. The population is split between the hot coast centred on Guayaquil, the biggest city and main port, and the Andean Sierra centred on Quito and Cuenca; the regions differ in accent, politics and food. Ecuador absorbed many Venezuelan migrants while sending its own emigrants to Spain, Italy and the United States. Since about 2020, gang warfare tied to cocaine shipments through Guayaquil's ports has driven homicide rates to among the highest in Latin America, with prison massacres and extortion."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Ecuador is a presidential republic with a single-chamber National Assembly. A 'cross-death' clause lets the president dissolve the assembly and trigger new elections, which happened in 2023. Politics swings between the left-populist Citizen Revolution movement and centre-right business-oriented leaders, while the Indigenous confederation CONAIE can paralyse the country with protests. In 2024 the government declared an 'internal armed conflict' against gangs and deployed the military. It has sought closer security ties with the United States, although voters in 2025 rejected allowing foreign military bases. Ecuador owns the Galápagos Islands, a strictly protected UNESCO site in the Pacific."
+    },
+    {
+     "title": "How it got here",
+     "text": "The northern Inca Empire had a second capital in Quito before Spanish conquest in 1534. Colonial Quito was a centre of religious art. Ecuador broke from Spain in 1822 as part of Gran Colombia and became independent in 1830. Rivalry between conservative Quito and liberal Guayaquil shaped the nineteenth century, and a cocoa boom, then bananas, then oil from 1972 drove the economy. A long border dispute with Peru led to wars in 1941 and 1995 before a 1998 peace deal. A late-1990s banking crash and dollarisation brought instability; Rafael Correa's decade in power (2007-17) brought a commodity-funded state expansion before the recent security crisis."
+    }
+   ]
+  }
+ },
+ {
+  "id": "304",
+  "name": "Greenland",
+  "official": "Greenland (Kalaallit Nunaat)",
+  "status": "territory",
+  "capital": {
+   "name": "Nuuk",
+   "lon": -51.74,
+   "lat": 64.18
+  },
+  "government": "Self-governing parliamentary territory within the Kingdom of Denmark",
+  "languages": [
+   "Greenlandic (Kalaallisut)",
+   "Danish",
+   "English"
+  ],
+  "religions": "Lutheran Christianity (Church of Greenland) ~95%, Inuit traditional beliefs",
+  "currency": "Danish krone (DKK)",
+  "line": "The world's largest island is a self-governing territory of Denmark, mostly ice-covered, home to Inuit, and now a focus of US strategic and mineral interest.",
+  "industries": [
+   "Fishing (shrimp, Greenland halibut)",
+   "Seafood processing",
+   "Public administration funded by Danish block grant",
+   "Tourism",
+   "Mineral exploration"
+  ],
+  "exports": [
+   "Cold-water shrimp",
+   "Greenland halibut",
+   "Cod",
+   "Snow crab"
+  ],
+  "notes": [
+   "About four-fifths of Greenland is covered by an ice sheet up to about 3 km thick; if it all melted, global sea level would rise by around 7 m.",
+   "There are no roads between towns: people travel by boat, plane, helicopter, snowmobile or dog sled.",
+   "The US Pituffik Space Base (formerly Thule Air Base) in the northwest is the northernmost US military installation.",
+   "Greenland left the European Economic Community in 1985, mainly over fishing rights, the only territory ever to leave."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Fishing is the private-sector backbone: cold-water shrimp and Greenland halibut make up the vast majority of exports, much of it handled by the government-owned company Royal Greenland. An annual block grant from Denmark funds a large part of the public budget, which in turn employs a large share of workers. Greenland holds deposits of rare earths, uranium, zinc, gold, graphite and other minerals, but harsh conditions, lack of infrastructure and a 2021 ban on uranium mining have kept large mines rare. New international airports at Nuuk (opened 2024) and Ilulissat aim to expand tourism to icebergs and fjords. The economy is small and vulnerable to fish stocks and prices."
+    },
+    {
+     "title": "People and society",
+     "text": "Nearly nine in ten residents are Inuit (Kalaallit), with the rest mostly Danes. People live in small towns and settlements along the ice-free coast, mostly in the southwest; Nuuk is by far the largest, followed by Sisimiut and Ilulissat. Kalaallisut is the sole official language, though Danish is widely used in education and administration. Hunting and fishing remain culturally central, including seals, whales and musk oxen. Society faces serious challenges: high suicide rates, alcohol problems and housing shortages, and many young Greenlanders study in Denmark. The legacy of Danish colonial policies, such as forced contraception campaigns in the 1960s-70s, is a live political issue."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Under the 2009 Self-Government Act, Greenland's parliament, the Inatsisartut, and government control most domestic matters, including natural resources, while Denmark handles foreign policy, defence and the currency. Greenland elects two members to the Danish parliament. The act recognises the right to independence, which most parties support in principle, though they differ on the pace given dependence on Danish funds. Its location between North America and Europe and along new Arctic shipping routes makes it strategically valuable; US interest in acquiring or controlling Greenland, revived in 2019 and 2025, has strained relations with Copenhagen and been rejected by Greenlanders."
+    },
+    {
+     "title": "How it got here",
+     "text": "Inuit ancestors, the Thule culture, arrived from Canada around 1200 AD. Norse settlers led by Erik the Red founded colonies in the southwest around 985 that vanished by the 1400s. The Lutheran missionary Hans Egede arrived in 1721, beginning Danish-Norwegian colonisation and a trade monopoly. During the Second World War, with Denmark occupied, the United States took over Greenland's defence and stayed during the Cold War. Greenland became an integral county of Denmark in 1953, gained home rule in 1979 and expanded self-government in 2009."
+    }
+   ]
+  }
+ },
+ {
+  "id": "170",
+  "name": "Colombia",
+  "official": "Republic of Colombia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bogotá",
+   "lon": -74.07,
+   "lat": 4.71
+  },
+  "government": "Unitary presidential republic",
+  "languages": [
+   "Spanish",
+   "Wayuunaiki",
+   "English (San Andrés Creole)"
+  ],
+  "religions": "Catholicism ~65%, Protestantism/Evangelical ~20%, no religion ~12%",
+  "currency": "Colombian peso (COP)",
+  "line": "South America's oldest continuous democracy and a major oil, coal and coffee exporter, still working to end decades of armed conflict tied to the cocaine trade.",
+  "industries": [
+   "Oil and natural gas",
+   "Coal mining",
+   "Coffee",
+   "Cut flowers",
+   "Gold mining",
+   "Business services and tourism"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Coal",
+   "Coffee",
+   "Gold",
+   "Cut flowers"
+  ],
+  "notes": [
+   "Colombia is the world's second-largest exporter of cut flowers, mostly grown on the savannah around Bogotá and flown out for Valentine's Day and Mother's Day.",
+   "It has the most bird species of any country, over 1,900.",
+   "Colombia produces most of the world's cocaine, despite decades of US-backed eradication programmes.",
+   "It is the only South American country with coastlines on both the Pacific Ocean and the Caribbean Sea."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Oil from the eastern Llanos and coal from the giant Cerrejón mine in La Guajira provide over half of goods exports, while coffee from the Andean 'coffee axis', flowers and bananas are traditional agricultural strengths. Colombia's economy is relatively diversified, with manufacturing and services in Bogotá and Medellín, a growing tech and outsourcing sector, and rising tourism to Cartagena and the coffee region. Prudent macroeconomic management long earned investment-grade ratings, though they were lost in 2021. Policy debates centre on how to move away from oil and coal, and the halting of new exploration contracts worries investors. Inequality, informality and a large illicit economy of cocaine and illegal gold mining are persistent problems."
+    },
+    {
+     "title": "People and society",
+     "text": "Colombians are mostly mestizo and white, with a large Afro-Colombian population on the Pacific coast and the Caribbean, and over a hundred Indigenous peoples including the Wayuu, Nasa and the Kogi and Arhuaco of the Sierra Nevada de Santa Marta. Bogotá, high on an Andean plateau, is the largest city, followed by Medellín, Cali and Barranquilla. Decades of conflict displaced millions internally, and since 2015 Colombia has taken in more Venezuelan migrants than any other country, nearly three million, granting many temporary protection. Culturally it is known for cumbia, vallenato and reggaeton artists, the novels of Gabriel García Márquez, and cycling and football."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Colombia is a presidential republic with a single-term president, a bicameral Congress and an influential Constitutional Court created by the 1991 constitution. Coups have been rare. A peace deal with the FARC guerrillas in 2016 brought them into politics, but other armed groups, including the ELN, FARC dissidents and the Gulf Clan, still fight over drug routes, and 'total peace' negotiations have had limited success. The country elected its first left-wing government in 2022. Colombia has long been the closest US security partner in South America and is a NATO global partner, though relations with Washington have been strained over drug policy."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Muisca of the Bogotá plateau inspired the El Dorado legend. Spain made New Granada a viceroyalty, and Simón Bolívar's Gran Colombia won independence in 1819 before splitting in 1830. The nineteenth century saw repeated civil wars between Liberals and Conservatives, and Panama broke away with US backing in 1903. The assassination of Jorge Eliécer Gaitán in 1948 unleashed La Violencia. Guerrillas such as the FARC emerged in the 1960s, and cocaine cartels led by Pablo Escobar's Medellín cartel waged war in the 1980s-90s. Plan Colombia from 2000 strengthened the state, setting up the 2016 peace agreement."
+    }
+   ]
+  }
+ },
+ {
+  "id": "152",
+  "name": "Chile",
+  "official": "Republic of Chile",
+  "status": "sovereign",
+  "capital": {
+   "name": "Santiago",
+   "lon": -70.65,
+   "lat": -33.45
+  },
+  "government": "Unitary presidential republic",
+  "languages": [
+   "Spanish",
+   "Mapudungun"
+  ],
+  "religions": "Catholicism ~45%, no religion ~30%, Protestantism/Evangelical ~15%",
+  "currency": "Chilean peso (CLP)",
+  "line": "The world's largest copper producer and one of Latin America's richest, most open economies, Chile is stretched along a ribbon of land between the Andes and the Pacific.",
+  "industries": [
+   "Copper mining",
+   "Lithium",
+   "Salmon farming",
+   "Fruit and wine",
+   "Forestry and pulp",
+   "Finance and retail"
+  ],
+  "exports": [
+   "Copper ore and refined copper",
+   "Lithium carbonate",
+   "Salmon",
+   "Cherries and other fruit",
+   "Wood pulp"
+  ],
+  "notes": [
+   "Chile averages about 4,300 km long but under 180 km wide, spanning from the Atacama Desert, one of the driest places on Earth, to Patagonian glaciers.",
+   "The clear, dry skies of the Atacama host a large share of the world's leading astronomical observatories, including ALMA and the Extremely Large Telescope under construction.",
+   "Chile experienced the strongest earthquake ever recorded, magnitude 9.5, at Valdivia in 1960.",
+   "Chile ships most of its fresh cherries to China, where they are prized gifts around Chinese New Year."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Copper is Chile's lifeblood: it produces around a quarter of the world's supply, from mines like Escondida in the Atacama and state-owned Codelco's El Teniente. The Salar de Atacama also makes Chile the second-largest lithium producer, with a new public-private model being set up for it. Agricultural exports such as cherries, grapes, avocados and wine, farmed salmon in the southern fjords, and forestry diversify income. Free-trade agreements with most of the world, a fiscal rule and an independent central bank have kept the economy stable. A private pension system, created in 1981, is the focus of reform debates. Weaknesses include dependence on copper prices and China, slowing productivity, water scarcity and high inequality."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Chileans are of mixed Spanish and Indigenous descent. The Mapuche, concentrated in Araucanía and Santiago, are the largest Indigenous people, alongside Aymara in the north and Rapa Nui on Easter Island. Around 40% of the population lives in greater Santiago, with Valparaíso, Concepción and Antofagasta the next largest cities. Fertility has fallen to among the lowest in the Americas and the population is ageing. Immigration rose sharply after 2015, chiefly from Venezuela, Peru, Haiti and Colombia, creating political tension, particularly over irregular crossings in the north. Chile is socially conservative in tradition but is liberalising fast: divorce was legalised only in 2004, same-sex marriage in 2021."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Chile is a presidential republic with a bicameral Congress; presidents cannot serve consecutive terms. Institutions are strong and corruption comparatively low. Mass protests in 2019 against inequality led to two constitutional rewrite attempts, a left-leaning draft rejected in 2022 and a right-leaning one rejected in 2023, leaving the 1980 constitution, much amended, in place. Politics has since polarised over crime and immigration, and power has alternated between left and right. Chile is a free-trade champion, a member of the OECD and the Pacific Alliance, and claims a slice of Antarctica. Bolivia's demand for sovereign access to the sea through Chilean territory, rejected by the International Court of Justice in 2018, still sours relations."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Incas reached central Chile, but Mapuche resistance halted both them and the Spanish at the Biobío River for three centuries. Independence came in 1818 under Bernardo O'Higgins with José de San Martín. Victory over Peru and Bolivia in the War of the Pacific (1879-84) gave Chile the nitrate-rich Atacama and cut Bolivia off from the sea. Copper replaced nitrate in the twentieth century. Salvador Allende's socialist government nationalised copper in 1971 and was overthrown in a 1973 coup led by Augusto Pinochet, whose dictatorship imposed free-market reforms and killed or disappeared thousands. Democracy returned after a 1988 plebiscite."
+    }
+   ]
+  }
+ },
+ {
+  "id": "124",
+  "name": "Canada",
+  "official": "Canada",
+  "status": "sovereign",
+  "capital": {
+   "name": "Ottawa",
+   "lon": -75.7,
+   "lat": 45.42
+  },
+  "government": "Federal parliamentary constitutional monarchy",
+  "languages": [
+   "English",
+   "French",
+   "Punjabi",
+   "Mandarin",
+   "Cantonese"
+  ],
+  "religions": "Christianity ~53% (Catholic ~29%), no religion ~35%, Islam ~5%, Hinduism ~2%, Sikhism ~2%",
+  "currency": "Canadian dollar (CAD)",
+  "line": "The world's second-largest country by area, Canada is a resource-rich, high-immigration democracy whose economy is tightly bound to the United States.",
+  "industries": [
+   "Oil and gas (Alberta oil sands)",
+   "Finance, insurance and real estate",
+   "Automotive manufacturing",
+   "Mining (potash, gold, uranium, nickel)",
+   "Forestry and lumber",
+   "Aerospace"
+  ],
+  "exports": [
+   "Crude petroleum",
+   "Cars and auto parts",
+   "Natural gas",
+   "Gold",
+   "Lumber and potash"
+  ],
+  "notes": [
+   "Canada is the world's largest producer of potash, mined mainly in Saskatchewan, a key fertiliser ingredient.",
+   "About three-quarters of Canadians live within roughly 160 km of the US border.",
+   "It has the longest coastline of any country, mostly in the Arctic Archipelago, and more lakes than the rest of the world combined.",
+   "Canada's head of state is the British monarch, represented by a Governor General."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Canada is an advanced economy built on services with a large natural-resource base. Alberta's oil sands give it the third-largest proven oil reserves in the world, and almost all crude exports go south to the US; the Trans Mountain pipeline expansion opened in 2024 to reach Pacific markets. Ontario's car plants are integrated with Detroit's industry, and Quebec has aerospace firms and cheap hydropower used for aluminium smelting. Banks based in Toronto are among the most stable in the world. Around three-quarters of exports go to the US, so American tariffs imposed since 2025 hit hard and prompted a push to diversify trade and build interprovincial links. Weak productivity growth and very high housing costs are chronic concerns."
+    },
+    {
+     "title": "People and society",
+     "text": "Canada takes in more immigrants relative to its population than almost any large country, and about a quarter of residents were born abroad, most recently from India, China and the Philippines. Toronto, Montreal and Vancouver are among the most multicultural cities in the world. French is the majority language in Quebec and spoken by communities in New Brunswick, Ontario and Manitoba. First Nations, Inuit and Métis make up about 5% of the population and are the fastest-growing group. A surge in temporary residents after 2021 strained housing and prompted immigration cuts. Public healthcare is a core part of national identity, as is ice hockey."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Canada is a federal parliamentary democracy on the Westminster model: the prime minister leads the party with the confidence of the elected House of Commons, while the Senate is appointed. Ten provinces hold extensive powers over health, education and resources, and three northern territories have growing self-government. Liberals and Conservatives alternate in power, with the New Democrats and the Quebec-based Bloc Québécois also important. Quebec voted narrowly against sovereignty in 1980 and 1995. Canada is a founding NATO member and part of the G7, the Five Eyes intelligence alliance and the Commonwealth. US tariff threats and annexation talk since 2025 have strained its closest relationship."
+    },
+    {
+     "title": "How it got here",
+     "text": "Indigenous peoples have lived in the territory for thousands of years. French explorers founded Quebec City in 1608, building New France along the St Lawrence; Britain conquered it in 1759-63 but let French Canadians keep their language, religion and civil law. Loyalists fleeing the American Revolution settled Ontario and the Maritimes. Confederation in 1867 united the colonies, and a transcontinental railway linked British Columbia by 1885. Residential schools forcibly assimilated Indigenous children for over a century. Canada fought in both world wars, gained full legal independence by stages, and patriated its constitution with a Charter of Rights in 1982."
+    }
+   ]
+  }
+ },
+ {
+  "id": "076",
+  "name": "Brazil",
+  "official": "Federative Republic of Brazil",
+  "status": "sovereign",
+  "capital": {
+   "name": "Brasília",
+   "lon": -47.88,
+   "lat": -15.79
+  },
+  "government": "Federal presidential republic",
+  "languages": [
+   "Portuguese"
+  ],
+  "religions": "Catholicism ~57%, Protestantism/Evangelical ~27%, no religion ~9%, Spiritism ~2%",
+  "currency": "Brazilian real (BRL)",
+  "line": "Latin America's largest country and economy, an agricultural superpower that holds most of the Amazon rainforest and seeks a bigger voice in world affairs.",
+  "industries": [
+   "Soybeans, maize and sugarcane",
+   "Beef and chicken",
+   "Iron ore mining",
+   "Offshore oil (pre-salt)",
+   "Aircraft manufacturing (Embraer)",
+   "Banking and fintech"
+  ],
+  "exports": [
+   "Soybeans",
+   "Crude petroleum",
+   "Iron ore",
+   "Sugar",
+   "Coffee and beef"
+  ],
+  "notes": [
+   "Brazil is the world's largest exporter of soybeans, coffee, sugar, orange juice, beef and chicken.",
+   "Most of its oil comes from 'pre-salt' fields found in 2006 deep beneath the Atlantic seabed off Rio de Janeiro, under a thick layer of salt.",
+   "Petrol stations sell pure ethanol from sugarcane, and most cars sold are 'flex-fuel', able to run on any mix of ethanol and petrol.",
+   "Brazil's instant-payment system Pix, launched by the central bank in 2020, is used by the large majority of adults and has largely replaced cash and cards."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Brazil's economy is large and diversified. Agribusiness has transformed the cerrado savannah of Mato Grosso and Goiás into one of the world's top grain belts, and the country leads exports of soy, coffee, sugar, beef and poultry, mainly to China. Vale's mines at Carajás and in Minas Gerais make it a top iron ore exporter, and Petrobras's pre-salt fields have made oil the leading export product. Industry centred on São Paulo includes cars, machinery and Embraer jets. Electricity is mostly renewable, from hydropower, wind and solar. Persistent problems include high interest rates, a complex tax system (being simplified by a 2023 reform), heavy public debt, poor infrastructure and low productivity."
+    },
+    {
+     "title": "People and society",
+     "text": "Brazilians are a mixture of Indigenous, Portuguese, African, Italian, German, Japanese, Lebanese and other origins; since the 2022 census people identifying as mixed race (pardo) outnumber those identifying as white. Brazil has the largest population of African descent outside Africa, and the largest Japanese diaspora. Most people live near the Atlantic coast, in megacities like São Paulo, Rio de Janeiro, Belo Horizonte, Salvador and Fortaleza; the Amazon is sparsely populated. Inequality remains among the highest in the world, though cash-transfer programmes like Bolsa Família cut extreme poverty. Evangelical churches are growing fast. Football, carnival, samba, telenovelas and huge social-media use are part of daily life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Brazil is a federation of 26 states plus the Federal District with a powerful president, a fragmented Congress where shifting coalitions trade support for budget amendments, and an assertive Supreme Court. Politics is polarised between the left-wing Workers' Party and a broad right; after the 2022 election rioters stormed government buildings in Brasília on 8 January 2023, and a former president was later convicted of plotting a coup. Brazil is a founding member of BRICS and Mercosur, pursues non-alignment, seeks a permanent UN Security Council seat and hosted the G20 in 2024 and the COP30 climate summit at Belém in 2025."
+    },
+    {
+     "title": "How it got here",
+     "text": "Portugal claimed Brazil in 1500 and built a colony on sugar, then gold from Minas Gerais, worked by some four million enslaved Africans, more than any other country in the Americas. Fleeing Napoleon, the Portuguese court moved to Rio in 1808, and in 1822 the prince declared Brazil an independent empire. Slavery ended only in 1888, and a republic followed in 1889. Getúlio Vargas's rule from 1930 built industry and labour laws. A military dictatorship ruled from 1964 to 1985. The 1988 constitution and the 1994 Real Plan ended hyperinflation, followed by a commodity boom, a deep recession in 2015-16 and the sprawling 'Car Wash' corruption investigation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "068",
+  "name": "Bolivia",
+  "official": "Plurinational State of Bolivia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Sucre",
+   "lon": -65.26,
+   "lat": -19.03
+  },
+  "government": "Unitary presidential republic",
+  "languages": [
+   "Spanish",
+   "Quechua",
+   "Aymara",
+   "Guaraní"
+  ],
+  "religions": "Catholicism ~70%, Protestantism/Evangelical ~20%, Andean traditional practices often blended",
+  "currency": "Boliviano (BOB)",
+  "line": "A landlocked Andean and Amazonian country with a large Indigenous majority, Bolivia is reckoning with the end of its gas boom and two decades of MAS-party rule.",
+  "industries": [
+   "Natural gas",
+   "Zinc, silver and tin mining",
+   "Soybeans and agribusiness (Santa Cruz)",
+   "Gold mining",
+   "Lithium (early stage)",
+   "Coca and quinoa farming"
+  ],
+  "exports": [
+   "Gold",
+   "Natural gas",
+   "Zinc ore",
+   "Soybean products",
+   "Silver ore"
+  ],
+  "notes": [
+   "Sucre is the constitutional capital, but the government, congress and most embassies sit in La Paz, the highest seat of government in the world.",
+   "The Salar de Uyuni, the world's largest salt flat, holds one of the largest lithium resources on Earth.",
+   "Chewing coca leaf is legal and traditional, and Bolivia won an exception for it under the UN drug conventions in 2013.",
+   "Bolivia still has a navy, which trains on Lake Titicaca, and marks an annual Day of the Sea to press its claim to a Pacific coastline lost to Chile."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Bolivia has always lived from extraction: silver from Potosí, then tin, then natural gas from the Chaco fields of Tarija exported by pipeline to Brazil and Argentina. Gas was nationalised in 2006, and the 2000s price boom funded public investment, cash transfers and large currency reserves, sharply reducing poverty. But with little new exploration, gas output and exports have fallen since about 2014, reserves were spent defending the fixed exchange rate, and by 2023-24 the country faced dollar and fuel shortages and a parallel currency market. Gold, much of it from informal cooperatives, is now a top export. Lithium in the Uyuni salt flat has huge potential but production remains small."
+    },
+    {
+     "title": "People and society",
+     "text": "Bolivia has one of the highest Indigenous shares in the Americas, mostly Quechua and Aymara in the highlands and smaller lowland peoples such as the Guaraní; the constitution recognises Spanish and 36 Indigenous languages as official. A long-standing divide separates the Altiplano and highland cities of La Paz, El Alto, Cochabamba, Oruro and Potosí from the more mestizo, agribusiness-driven eastern lowlands centred on Santa Cruz, now the largest and fastest-growing city. El Alto, a sprawling Aymara city above La Paz, is linked to it by the world's largest urban cable-car network. Andean customs such as offerings to Pachamama coexist with Catholicism, and Oruro's Carnival is a UNESCO-listed masterpiece."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Bolivia's 2009 constitution refounded it as a 'plurinational state' with Indigenous autonomy and a president elected for five years. The Movement for Socialism (MAS) governed for most of 2006-2025, but a contested 2019 election and the president's resignation under pressure, an interim government, and a later bitter split within MAS weakened the party. In 2025 voters elected a centre-right president, ending its era. Relations with Chile are shaped by the demand for sea access, rejected by the International Court of Justice in 2018. Bolivia has been closer to Russia, China and Iran than most neighbours, a stance under review."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Tiwanaku civilisation near Lake Titicaca flourished before the Incas absorbed the Altiplano. Spanish discovery of silver at Potosí's Cerro Rico in 1545 made it one of the largest cities in the world, built on forced Indigenous labour. Independence came in 1825, and the country was named after Simón Bolívar. Wars cost Bolivia its coast to Chile (1879-84), Acre to Brazil and the Chaco to Paraguay (1932-35). The 1952 revolution brought universal suffrage, land reform and tin nationalisation, followed by decades of coups. Democracy returned in 1982, and water and gas wars in the 2000s led to the election of Evo Morales, the first Indigenous president."
+    }
+   ]
+  }
+ },
+ {
+  "id": "032",
+  "name": "Argentina",
+  "official": "Argentine Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Buenos Aires",
+   "lon": -58.38,
+   "lat": -34.6
+  },
+  "government": "Federal presidential republic",
+  "languages": [
+   "Spanish"
+  ],
+  "religions": "Catholicism ~62%, no religion ~19%, Protestantism/Evangelical ~15%",
+  "currency": "Argentine peso (ARS)",
+  "line": "Once among the world's richest nations, Argentina is a food and energy powerhouse trapped in cycles of inflation and debt crisis, now under radical free-market austerity.",
+  "industries": [
+   "Soybeans and oilseed crushing",
+   "Maize and wheat",
+   "Beef",
+   "Shale oil and gas (Vaca Muerta)",
+   "Lithium mining",
+   "Automotive manufacturing and software services"
+  ],
+  "exports": [
+   "Soybean meal and oil",
+   "Maize",
+   "Crude petroleum",
+   "Wheat",
+   "Beef"
+  ],
+  "notes": [
+   "Argentina is the world's leading exporter of soybean meal and oil, crushed in vast plants along the Paraná River around Rosario.",
+   "The Vaca Muerta shale formation in Neuquén is one of the world's largest shale resources and has turned Argentina into a net energy exporter.",
+   "Argentina has defaulted on its sovereign debt nine times, most recently in 2020, and is the IMF's largest debtor.",
+   "It claims the Falkland Islands (Malvinas), held by Britain, and fought a war over them in 1982."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "The fertile Pampas make Argentina one of the world's top exporters of soy products, maize, wheat and beef, and agribusiness earns most foreign currency. Shale oil and gas from Vaca Muerta are booming, and the northwestern salt flats of Jujuy, Salta and Catamarca are making it a major lithium producer. Industry around Buenos Aires and Córdoba makes cars and machinery, and firms like Mercado Libre lead a strong software sector. Chronic fiscal deficits financed by money printing produced repeated bouts of high inflation, capital controls and defaults. Since late 2023 a libertarian government has slashed spending, achieved a budget surplus, devalued the peso and cut inflation sharply, at the cost of recession and hardship for many."
+    },
+    {
+     "title": "People and society",
+     "text": "Argentina is largely a country of European descent, after huge waves of Italian and Spanish immigration between the 1870s and 1930s, with mestizo and Indigenous populations in the north and significant communities from Paraguay, Bolivia and Peru. About a third of the population lives in greater Buenos Aires; Córdoba, Rosario and Mendoza follow, while Patagonia is thinly settled. Education levels are high and public universities are free. Many people are middle class but poverty rises sharply in each crisis. Argentines save in US dollars when they can. Culture includes tango, asado, mate, a strong psychoanalysis tradition and passion for football, with three World Cup wins."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Argentina is a federal republic of 23 provinces and the autonomous city of Buenos Aires, with a president elected for four years. For decades politics revolved around Peronism, a broad movement mixing nationalism, labour unions and welfare, versus its opponents. The 2023 election of a libertarian outsider broke this pattern. Provincial governors wield real power in Congress. Argentina is a founding member of Mercosur and a G20 member; it declined to join BRICS in 2023 and has aligned closely with the United States and Israel. Its claims to the Falklands, South Georgia and part of Antarctica remain central to national identity."
+    },
+    {
+     "title": "How it got here",
+     "text": "Spanish settlers founded Buenos Aires, which became capital of the Viceroyalty of the Río de la Plata in 1776. Independence was declared in 1816. After civil wars between Buenos Aires and the provinces and the 'Conquest of the Desert' against Indigenous peoples in Patagonia, a grain and beef export boom with British investment and mass immigration made Argentina one of the richest countries by 1914. From the 1930s coups and economic decline set in; Juan Perón's rule (1946-55) built a powerful labour movement. The 1976-83 military dictatorship disappeared up to 30,000 people and lost the Falklands War. Democracy returned in 1983, through hyperinflation, the 2001 collapse and repeated crises."
+    }
+   ]
+  }
+ }
+]

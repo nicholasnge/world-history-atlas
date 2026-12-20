@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "833",
+  "name": "Isle of Man",
+  "official": "Isle of Man",
+  "status": "territory",
+  "capital": {
+   "name": "Douglas",
+   "lon": -4.48,
+   "lat": 54.15
+  },
+  "government": "Self-governing British Crown dependency, parliamentary democracy",
+  "languages": [
+   "English",
+   "Manx Gaelic"
+  ],
+  "religions": "Christianity (mostly Anglican) ~55%, no religion ~40%",
+  "currency": "Pound sterling (GBP), with locally issued Manx notes and coins",
+  "line": "A self-governing British Crown dependency in the Irish Sea, neither part of the UK nor the EU, living off finance, insurance and online gambling.",
+  "industries": [
+   "Insurance and life assurance",
+   "Online gambling and e-gaming",
+   "Banking and fund administration",
+   "Ship and aircraft registration",
+   "Tourism and motorsport",
+   "Beef, lamb and fishing"
+  ],
+  "exports": [
+   "Insurance and financial services",
+   "E-gaming services",
+   "Queen scallops and seafood",
+   "Beef and lamb"
+  ],
+  "notes": [
+   "Tynwald, the island's parliament, claims to be the oldest continuous parliament in the world; each 5 July new laws are still proclaimed in English and Manx at an open-air ceremony on Tynwald Hill at St John's.",
+   "In 1881 the island gave property-owning women the vote in a national election, decades before Britain did.",
+   "The last native speaker of Manx died in 1974, but the language has been revived and a primary school, the Bunscoill Ghaelgagh, teaches entirely in it.",
+   "The TT motorcycle races, run on public roads since 1907, are among the most dangerous in motorsport and fill the island every June."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "With no corporation tax for most companies and a top income tax rate well below Britain's, the island turned itself from a fading seaside resort into an offshore finance centre from the 1960s onward. Life insurance and wealth management for expatriates are the biggest earners, followed by online gambling: many betting and casino firms are licensed and hosted in Douglas. Ship and aircraft registries, film production incentives and tech start-ups add to the mix. Farming and fishing, especially queen scallops, survive on a small scale. The model depends on access to UK markets and on staying off international tax blacklists, which has pushed the island to sign transparency agreements and adopt economic-substance rules."
+    },
+    {
+     "title": "People and society",
+     "text": "Roughly half the population was born on the island; most of the rest came from England, with smaller groups from Ireland, Scotland, Latvia, the Philippines and elsewhere, many working in finance, healthcare and gaming. Douglas holds about a third of residents, with Ramsey, Peel and Castletown the other towns. The population is ageing, and the government actively recruits younger workers. Manx identity is expressed through the triskelion flag, the tailless Manx cat, the Manx language revival and the TT. Daily life is small-town and rural, with ferries to Liverpool and Heysham and flights to British and Irish cities as the links outward."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The island is a possession of the British Crown, with the monarch styled Lord of Mann, but it is not part of the United Kingdom. Tynwald makes domestic law and sets taxes, and a Chief Minister leads a Council of Ministers; most members of the House of Keys sit as independents rather than for parties. The UK handles defence and foreign relations and the island pays a contribution for them. It was never in the EU, though it was in its customs area until Brexit, and now sits inside the UK's customs arrangements."
+    },
+    {
+     "title": "How it got here",
+     "text": "Celtic-speaking people settled the island early, and Norse raiders took it in the ninth century, folding it into the Kingdom of Mann and the Isles; Tynwald descends from their assembly. Scotland and England fought over it in the Middle Ages until it passed to English lords, the Stanleys, and in 1765 the British Crown bought back its rights, partly to end a thriving smuggling trade. Victorian steamships made Douglas a resort for workers from Lancashire. As tourism declined after the 1950s, the island used its fiscal autonomy to reinvent itself as a low-tax financial centre."
+    }
+   ]
+  }
+ },
+ {
+  "id": "826",
+  "name": "United Kingdom",
+  "official": "United Kingdom of Great Britain and Northern Ireland",
+  "status": "sovereign",
+  "capital": {
+   "name": "London",
+   "lon": -0.13,
+   "lat": 51.51
+  },
+  "government": "Parliamentary constitutional monarchy with devolved governments",
+  "languages": [
+   "English",
+   "Welsh",
+   "Scots",
+   "Scottish Gaelic",
+   "Irish"
+  ],
+  "religions": "Christianity ~46%, no religion ~37%, Islam ~6%, Hinduism ~2%, Sikhism ~1%",
+  "currency": "Pound sterling (GBP)",
+  "line": "A union of four nations whose economy now runs mainly on services centred on London, still redefining its place in the world after leaving the EU in 2020.",
+  "industries": [
+   "Financial services and insurance",
+   "Professional and legal services",
+   "Pharmaceuticals and life sciences",
+   "Aerospace and defence",
+   "Car manufacturing",
+   "Film, music and games"
+  ],
+  "exports": [
+   "Financial and business services",
+   "Non-monetary gold",
+   "Cars",
+   "Pharmaceuticals",
+   "Aircraft engines"
+  ],
+  "notes": [
+   "The UK has no single written constitution; its rules are spread across Acts of Parliament, court rulings and unwritten conventions, so Parliament can in principle change almost anything by ordinary law.",
+   "The Bank of England's vaults hold one of the world's largest stores of gold, much of it owned by foreign central banks, which is why gold often shows up among Britain's top exports.",
+   "Since Brexit, Northern Ireland follows EU rules for goods under the Windsor Framework, so there are checks on goods crossing the Irish Sea from Great Britain rather than at the land border with Ireland.",
+   "English law is chosen to govern a large share of international commercial contracts, and London's courts and arbitration bodies handle disputes between parties with no other link to Britain."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Services dominate: banking, insurance, asset management, law, accounting, consulting, higher education and creative industries. The City of London and Canary Wharf form Europe's largest financial centre, and services exports outweigh goods. Manufacturing is smaller than in Germany but strong in high-value niches: jet engines from Rolls-Royce in Derby, Airbus wings in Broughton, pharmaceuticals from AstraZeneca and GSK, and car plants run by Nissan, Toyota, BMW and Jaguar Land Rover. North Sea oil and gas are declining as offshore wind expands. Weak points include slow productivity growth since 2008, low business investment, a large gap in output between London and the south-east and the rest of the country, and new trade friction with the EU, still the largest market."
+    },
+    {
+     "title": "People and society",
+     "text": "England holds most of the population, followed by Scotland, Wales and Northern Ireland. Post-war migration from the Caribbean, South Asia and Africa, followed by EU free movement and more recent arrivals from India, Nigeria, Pakistan, Hong Kong and Ukraine, has made cities such as London, Birmingham, Leicester and Manchester very diverse. London is among the world's most international cities. Welsh is spoken by a sizeable minority, especially in the north and west of Wales, and Gaelic survives in the Hebrides. The population is ageing, and immigration accounts for most growth. Debates about housing costs, the strained National Health Service, regional inequality and the level of migration dominate domestic politics."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The monarch is head of state; power lies with a Prime Minister who commands the House of Commons, elected by first-past-the-post. The House of Lords is appointed. Scotland, Wales and Northern Ireland have devolved parliaments, and Northern Ireland's executive requires power-sharing between unionist and nationalist parties. Scottish independence remains a live question after a 2014 referendum voted to stay. Abroad, the UK is a permanent member of the UN Security Council, a nuclear power, a leading NATO member and part of the Five Eyes intelligence alliance, and it has been one of Ukraine's main backers."
+    },
+    {
+     "title": "How it got here",
+     "text": "England absorbed Wales in the Middle Ages, joined Scotland under one crown in 1603 and one parliament in 1707, and united with Ireland in 1801. The Industrial Revolution began here in the late 1700s, and by the nineteenth century Britain ran the largest empire in history. Two world wars drained it; most of Ireland left in 1922, and India's independence in 1947 began rapid decolonisation. Post-war Britain built the welfare state and the NHS, joined the European Community in 1973, and under Thatcher in the 1980s shifted toward privatisation and finance. In 2016 voters chose to leave the EU, completed in 2020."
+    }
+   ]
+  }
+ },
+ {
+  "id": "756",
+  "name": "Switzerland",
+  "official": "Swiss Confederation",
+  "status": "sovereign",
+  "capital": {
+   "name": "Bern",
+   "lon": 7.45,
+   "lat": 46.95
+  },
+  "government": "Federal republic with a collective executive and direct democracy",
+  "languages": [
+   "German",
+   "French",
+   "Italian",
+   "Romansh"
+  ],
+  "religions": "Catholicism ~32%, no religion ~34%, Protestantism ~21%, Islam ~6%",
+  "currency": "Swiss franc (CHF)",
+  "line": "A neutral, multilingual Alpine confederation where citizens vote on national questions several times a year and high-value pharmaceuticals, finance and precision goods sustain very high wages.",
+  "industries": [
+   "Pharmaceuticals and chemicals",
+   "Private banking and wealth management",
+   "Watchmaking and precision instruments",
+   "Commodity trading",
+   "Machinery and medical technology",
+   "Food processing"
+  ],
+  "exports": [
+   "Pharmaceuticals",
+   "Refined gold",
+   "Watches",
+   "Medical and precision instruments",
+   "Machinery"
+  ],
+  "notes": [
+   "There is no single head of government: a seven-member Federal Council rules collectively, and the largely ceremonial presidency rotates among its members every year.",
+   "Women won the vote in federal elections only in 1971, and the canton of Appenzell Innerrhoden held out until the Federal Supreme Court forced it in 1990.",
+   "Refineries in Ticino and Neuchâtel process a large share of the world's gold, which is why gold rivals pharmaceuticals in Switzerland's trade figures.",
+   "Switzerland only joined the United Nations in 2002, after a popular vote; an earlier attempt was rejected in 1986."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Switzerland has few natural resources and makes its living from specialised, high-margin products. Basel is home to Roche and Novartis, whose drugs are the largest export. Zurich and Geneva manage a large slice of the world's cross-border private wealth, though the 2023 collapse of Credit Suisse and its takeover by UBS dented confidence. Geneva, Zug and Lugano host commodity traders such as Glencore, Vitol and Trafigura. Watchmaking in the Jura arc, medical devices, machinery and Nestlé round out the picture. The strong franc keeps inflation low but squeezes exporters and tourism, and access to the EU single market depends on a web of bilateral treaties that both sides keep renegotiating."
+    },
+    {
+     "title": "People and society",
+     "text": "German speakers form the majority in the north and centre, French speakers live in the west (Romandy), Italian speakers in Ticino and parts of Graubünden, and Romansh survives in Alpine valleys of Graubünden. About a quarter of residents are foreign nationals, notably Italians, Germans, Portuguese and French, partly because citizenship is hard to obtain and is granted at municipal and cantonal level. Zurich, Geneva, Basel, Lausanne and Bern are the main cities. Housing is expensive and most people rent. Militia traditions persist: most men do military or civilian service, and many keep a service rifle at home."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Power is spread across 26 cantons and thousands of communes. The bicameral Federal Assembly elects the Federal Council, which since 1959 has broadly represented the main parties in fixed proportions, so government is by permanent coalition. Citizens can force referendums on laws and propose constitutional amendments, keeping politics consensual and slow-moving. Switzerland is neutral, outside NATO and the EU, but in the Schengen area and closely tied to the EU by treaty. Geneva hosts the UN's European headquarters, the Red Cross and many international organisations, and Swiss diplomats often act as go-betweens for states without relations."
+    },
+    {
+     "title": "How it got here",
+     "text": "The confederation traditionally dates from a 1291 pact between the forest cantons of Uri, Schwyz and Unterwalden against Habsburg rule. Over centuries other cantons joined, and Swiss mercenaries became famous across Europe. The Reformation split the cantons between Protestant and Catholic. The Congress of Vienna in 1815 recognised Swiss neutrality, and after a brief civil war in 1847 the 1848 constitution created a federal state. Switzerland stayed out of both world wars, though its banks' dealings with Nazi Germany later caused controversy. Post-war prosperity rested on finance, chemicals and engineering."
+    }
+   ]
+  }
+ },
+ {
+  "id": "752",
+  "name": "Sweden",
+  "official": "Kingdom of Sweden",
+  "status": "sovereign",
+  "capital": {
+   "name": "Stockholm",
+   "lon": 18.07,
+   "lat": 59.33
+  },
+  "government": "Parliamentary constitutional monarchy",
+  "languages": [
+   "Swedish",
+   "Finnish",
+   "Meänkieli",
+   "Sami",
+   "Arabic"
+  ],
+  "religions": "Church of Sweden (Lutheran) members ~52%, most of them non-practising; Islam ~8%; large non-religious share",
+  "currency": "Swedish krona (SEK)",
+  "line": "A Nordic industrial and tech powerhouse with a large welfare state that ended two centuries of military non-alignment by joining NATO in 2024.",
+  "industries": [
+   "Trucks and cars",
+   "Telecom equipment",
+   "Forestry, pulp and paper",
+   "Iron ore mining and steel",
+   "Pharmaceuticals",
+   "Software and music streaming"
+  ],
+  "exports": [
+   "Road vehicles and parts",
+   "Industrial machinery",
+   "Paper and pulp",
+   "Pharmaceuticals",
+   "Iron and steel"
+  ],
+  "notes": [
+   "The Arctic mining town of Kiruna is being moved several kilometres east, church and all, because the state miner LKAB's iron ore workings are undermining the old centre.",
+   "Allemansrätten, the right of public access, lets anyone walk, camp for a night or pick berries on most private land as long as they do no damage.",
+   "Sweden's Freedom of the Press Act of 1766 is considered the first law in the world to abolish censorship and guarantee public access to official documents.",
+   "Projects in Norrbotten such as HYBRIT in Luleå and Stegra in Boden aim to make steel with hydrogen instead of coal."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Sweden has an unusually large number of multinational firms for its size: Volvo and Scania trucks, Volvo Cars (Chinese-owned), Ericsson, IKEA, H&M, Atlas Copco, Sandvik and AstraZeneca's Swedish arm. Forests and iron ore from Norrbotten supply long-standing export industries, and cheap hydro and nuclear power attract energy-hungry plants and data centres. Stockholm has produced Spotify, Klarna and Skype, making it one of Europe's busiest start-up hubs. Strengths are high skills, strong exporters and sound public finances; vulnerabilities include dependence on global demand, high household debt tied to housing, and a wide gap in employment between native-born and immigrant residents."
+    },
+    {
+     "title": "People and society",
+     "text": "Around a fifth of residents were born abroad, after decades of labour migration from Finland and southern Europe and later refugee intake from the former Yugoslavia, Iraq, Iran, Somalia, Syria and Afghanistan. Finns and the Tornedalians (Meänkieli speakers) form historic minorities, and the Sami live across the north. Stockholm, Gothenburg and Malmö hold a large share of the population, while much of the interior is thinly settled. Society is highly secular, gender equality and generous parental leave are core values, and the welfare state is funded by high taxes. Gang violence in some suburbs has become a central political issue."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The monarch is purely ceremonial; the Riksdag is elected by proportional representation and governments usually rely on coalitions or support deals. The Social Democrats dominated for much of the twentieth century, but politics has become more fragmented, with the Sweden Democrats rising on immigration concerns. Sweden joined the EU in 1995 but kept the krona after a 2003 referendum. Russia's 2022 invasion of Ukraine led it to apply for NATO, and it became a member in March 2024, giving the alliance near-total control of the Baltic Sea coast with Finland."
+    },
+    {
+     "title": "How it got here",
+     "text": "Viking-era Swedes traded and raided east into Russia. A unified kingdom emerged in the Middle Ages, broke from the Danish-led Kalmar Union in 1523 under Gustav Vasa, and became a great power in the seventeenth century, ruling Finland, Estonia and parts of northern Germany. Defeat by Russia in the Great Northern War ended that era, and Finland was lost in 1809. Since 1814 Sweden has avoided war, staying neutral in both world wars. Late industrialisation, mass emigration to America and then rapid growth built the welfare state model of the mid-twentieth century."
+    }
+   ]
+  }
+ },
+ {
+  "id": "578",
+  "name": "Norway",
+  "official": "Kingdom of Norway",
+  "status": "sovereign",
+  "capital": {
+   "name": "Oslo",
+   "lon": 10.75,
+   "lat": 59.91
+  },
+  "government": "Parliamentary constitutional monarchy",
+  "languages": [
+   "Norwegian (Bokmål and Nynorsk)",
+   "Sami",
+   "Kven"
+  ],
+  "religions": "Church of Norway (Lutheran) members ~63%, other Christian ~7%, Islam ~3%, many non-religious",
+  "currency": "Norwegian krone (NOK)",
+  "line": "An oil and gas exporter that has saved its petroleum income in the world's largest sovereign wealth fund, while running almost entirely on hydropower at home.",
+  "industries": [
+   "Offshore oil and gas",
+   "Salmon farming",
+   "Shipping and maritime services",
+   "Hydropower and aluminium smelting",
+   "Fishing and seafood processing",
+   "Offshore and marine engineering"
+  ],
+  "exports": [
+   "Natural gas",
+   "Crude oil",
+   "Salmon and other fish",
+   "Aluminium",
+   "Refined petroleum"
+  ],
+  "notes": [
+   "The Government Pension Fund Global owns small stakes in thousands of companies worldwide, and a fiscal rule limits how much of its returns the government may spend each year.",
+   "Electric cars now make up nearly all new car sales, helped by tax exemptions, even though the country's wealth comes from oil.",
+   "Norwegians twice voted against joining the EU, in 1972 and 1994, but the country is in the single market through the European Economic Area and in Schengen.",
+   "Under the 1920 Svalbard Treaty, citizens of signatory countries may live and work on the Arctic archipelago, which is why a Russian coal town, Barentsburg, still operates there."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Petroleum from the North Sea, Norwegian Sea and Barents Sea is the largest export, run mostly by the majority state-owned Equinor. Since Russian supplies were cut in 2022, Norway has become Europe's main gas supplier through pipelines to Germany, Britain, Belgium and France. Fish farming along the fjords makes it the world's largest producer of Atlantic salmon. Cheap hydroelectricity powers aluminium smelters run by Hydro and others. The state owns large stakes in many big companies. Living standards and wages are very high, so non-oil industries struggle to compete; long-term challenges are managing the decline of oil, growing salmon sustainably, and high costs."
+    },
+    {
+     "title": "People and society",
+     "text": "Most people live in the south, around Oslo, Bergen, Trondheim and Stavanger, while the long northern coast is thinly settled. The Sami, an indigenous people, live mainly in Finnmark and have their own elected parliament at Karasjok. Immigration has grown since the 1990s from Poland, Lithuania, Sweden, Somalia, Syria and elsewhere. Two written standards of Norwegian coexist, Bokmål and Nynorsk, and spoken dialects are used everywhere, including on television. Outdoor life (friluftsliv), cabins in the mountains and cross-country skiing are central to culture. The population is ageing, but less quickly than in much of Europe."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The monarch is ceremonial; the Storting, elected by proportional representation, holds power, and minority governments are common. Politics is consensual about the welfare state and the oil fund. Norway was a founding member of NATO in 1949 and shares a land border with Russia in the far north, making it NATO's watchtower in the Arctic. It is outside the EU but follows most EU single-market law via the EEA. Norway is a large aid donor and a frequent peace mediator, as in the 1993 Oslo Accords and talks in Colombia and Sri Lanka."
+    },
+    {
+     "title": "How it got here",
+     "text": "Norse seafarers from Norway raided and settled across the North Atlantic, reaching Iceland, Greenland and Vinland. After the medieval kingdom weakened, Norway spent four centuries under Danish rule, then was handed to Sweden in 1814, though it adopted its own liberal constitution at Eidsvoll that year. Full independence came peacefully in 1905. Germany occupied the country from 1940 to 1945, which drove Norway into NATO. Oil was found at the Ekofisk field in 1969, and the decision to keep the revenue under state control and invest it abroad transformed a modest fishing and shipping nation into one of the richest in the world."
+    }
+   ]
+  }
+ },
+ {
+  "id": "528",
+  "name": "Netherlands",
+  "official": "Kingdom of the Netherlands",
+  "status": "sovereign",
+  "capital": {
+   "name": "Amsterdam",
+   "lon": 4.9,
+   "lat": 52.37
+  },
+  "government": "Parliamentary constitutional monarchy",
+  "languages": [
+   "Dutch",
+   "West Frisian",
+   "Low Saxon",
+   "Papiamento",
+   "English"
+  ],
+  "religions": "No religion ~57%, Catholicism ~18%, Protestantism ~13%, Islam ~5%",
+  "currency": "Euro (EUR); US dollar in the Caribbean Netherlands",
+  "line": "A crowded delta country, much of it below sea level, that serves as Europe's main gateway for goods through Rotterdam and makes the world's most advanced chipmaking machines.",
+  "industries": [
+   "Semiconductor equipment",
+   "Port logistics and trade",
+   "Agri-food and horticulture",
+   "Chemicals and oil refining",
+   "Financial and business services",
+   "Offshore engineering and dredging"
+  ],
+  "exports": [
+   "Lithography and other machinery",
+   "Refined petroleum",
+   "Pharmaceuticals and medical goods",
+   "Flowers, plants and vegetables",
+   "Computers and electronics"
+  ],
+  "notes": [
+   "ASML in Veldhoven is the only company in the world that makes extreme-ultraviolet lithography machines, which are needed for the most advanced chips; their export to China is restricted.",
+   "Despite its small size, the Netherlands is the world's second-largest exporter of agricultural products by value, after the United States, thanks to greenhouses in the Westland and re-exports of food.",
+   "The Groningen gas field, once one of the largest in the world, was closed in 2024 after gas extraction caused thousands of small earthquakes that damaged homes.",
+   "The Kingdom of the Netherlands also includes Aruba, Curaçao and Sint Maarten as self-governing countries in the Caribbean, plus Bonaire, Sint Eustatius and Saba as special municipalities."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Trade is the backbone. Rotterdam is Europe's largest port, feeding the Rhine valley and the Ruhr, and Schiphol is a major cargo and passenger hub, so much Dutch trade is goods passing through. High-tech manufacturing centres on the Eindhoven region, where Philips spun off ASML and NXP. Shell and Unilever have Dutch roots, the chemical cluster around Rotterdam and Antwerp is one of the world's largest, and Wageningen leads agricultural research. Low corporate tax rules made the country a base for holding companies, now under EU pressure. Vulnerabilities include a severe housing shortage, nitrogen pollution limits that have stalled farming and construction, and exposure to US-China tech restrictions."
+    },
+    {
+     "title": "People and society",
+     "text": "The Randstad, a ring of cities including Amsterdam, Rotterdam, The Hague and Utrecht, holds a large share of the population in one of the most crowded parts of Europe. Large communities trace their roots to Indonesia, Suriname, the Caribbean, Turkey and Morocco, and more recently Poland and other EU states. Friesland has its own language. English is spoken almost universally, and many university courses are taught in it. Cycling is a normal way to get around, part-time work is very common, and society is highly secular, with liberal policies on drugs, euthanasia and same-sex marriage, which the Netherlands legalised first in the world in 2001."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The monarch is ceremonial; parliament sits in The Hague, which is also the seat of government, while Amsterdam is the constitutional capital. Proportional representation with a very low threshold produces many parties and long coalition negotiations, and governments have often fallen early. Immigration and housing are dominant issues, and anti-immigration parties have grown. The Netherlands was a founding member of NATO and the European communities and is a firm Atlanticist. The Hague hosts the International Court of Justice and the International Criminal Court."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Dutch provinces revolted against Habsburg Spain in 1568 and formed a republic that became the seventeenth century's leading commercial power, with the Dutch East India Company trading across Asia and colonies from New Amsterdam to the Cape. Land was reclaimed from the sea with dikes and windmills. Decline followed wars with Britain and France, and the modern kingdom dates from 1815; Belgium broke away in 1830. Nazi occupation from 1940 to 1945 was devastating. Indonesia won independence in 1949, the 1953 flood led to the Delta Works, and post-war prosperity built a large welfare state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "492",
+  "name": "Monaco",
+  "official": "Principality of Monaco",
+  "status": "sovereign",
+  "capital": {
+   "name": "Monaco",
+   "lon": 7.42,
+   "lat": 43.74
+  },
+  "government": "Constitutional monarchy (principality)",
+  "languages": [
+   "French",
+   "Monegasque",
+   "Italian",
+   "English"
+  ],
+  "religions": "Catholicism (state religion) ~85%, other Christian ~5%, others",
+  "currency": "Euro (EUR)",
+  "line": "The world's second-smallest country, a tax-free enclave of the wealthy on the French Riviera, ruled by the Grimaldi family for more than seven centuries.",
+  "industries": [
+   "Real estate and construction",
+   "Banking and wealth management",
+   "Tourism and casinos",
+   "Luxury retail",
+   "Events and yachting",
+   "Cosmetics and light manufacturing"
+  ],
+  "exports": [
+   "Tourism and casino services",
+   "Financial services",
+   "Cosmetics and perfumes",
+   "Pharmaceuticals and plastics"
+  ],
+  "notes": [
+   "Residents pay no personal income tax, except French nationals, who have been taxed by France under a 1963 convention after Charles de Gaulle threatened a blockade.",
+   "Monegasque citizens are a minority in their own country and are not allowed to gamble in the Monte Carlo casino.",
+   "Monaco keeps growing into the sea: the Fontvieille district was reclaimed in the 1970s-80s and the Mareterra extension was completed in 2024.",
+   "The Grimaldis seized the Rock of Monaco in 1297 when Francesco Grimaldi entered disguised as a friar, which is why two sword-bearing monks appear on the coat of arms."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Monaco has no agriculture or natural resources and lives from attracting money and visitors. The Société des Bains de Mer, majority owned by the state, runs the casino, luxury hotels and many restaurants. Banks and family offices manage the fortunes of wealthy residents, and property prices are among the highest in the world, so construction is a major activity. Events such as the Formula One Grand Prix, the Monaco Yacht Show and the tennis Masters draw visitors. The state relies largely on VAT and business taxes, and tens of thousands of workers commute daily from France and Italy."
+    },
+    {
+     "title": "People and society",
+     "text": "Only a fifth or so of residents are Monegasque citizens; the rest are mostly French, Italian and British, with many other nationalities among the wealthy. The territory is fully urban and packed onto steep slopes, divided into quarters such as Monte Carlo, La Condamine, Fontvieille and Monaco-Ville on the Rock. Citizens enjoy reserved state housing and priority for jobs. The population is old on average, life is safe and policed heavily, and the Monegasque language, a Ligurian dialect, is taught in schools to preserve it. Many employees cannot afford to live there and cross daily from Beausoleil, Menton or Nice."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Sovereign Prince holds executive power and appoints a Minister of State; the elected National Council, chosen only by citizens, passes laws and the budget. France is responsible for defence under treaty and must be consulted on key matters. Monaco is not in the EU but uses the euro by agreement and is effectively inside the EU customs territory through France. It has been pressed to improve transparency on money laundering and was placed on the FATF grey list in 2024."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Genoese Grimaldi family took the Rock in 1297 and, after long struggles, secured it as a lordship and later a principality, at times under Spanish, then French, protection. In 1861 Monaco gave up Menton and Roquebrune to France in exchange for recognised independence, losing most of its territory and its farmland. Prince Charles III then founded the casino at Monte Carlo, served by the new railway, and gambling revenue let him abolish income tax. A 1918 treaty tied Monaco to France, and in the twentieth century glamour, banking and celebrity marriage turned it into a byword for wealth."
+    }
+   ]
+  }
+ },
+ {
+  "id": "442",
+  "name": "Luxembourg",
+  "official": "Grand Duchy of Luxembourg",
+  "status": "sovereign",
+  "capital": {
+   "name": "Luxembourg",
+   "lon": 6.13,
+   "lat": 49.61
+  },
+  "government": "Parliamentary constitutional monarchy (grand duchy)",
+  "languages": [
+   "Luxembourgish",
+   "French",
+   "German",
+   "Portuguese",
+   "English"
+  ],
+  "religions": "Christianity (mostly Catholic) ~70%, no religion ~25%, Islam ~2%",
+  "currency": "Euro (EUR)",
+  "line": "A small, trilingual grand duchy that turned from steel to finance and now hosts major EU institutions and one of the world's biggest investment-fund industries.",
+  "industries": [
+   "Investment funds and private banking",
+   "Steel and metals",
+   "Satellite communications",
+   "EU institutions and public administration",
+   "Air cargo and logistics",
+   "Tech and e-commerce headquarters"
+  ],
+  "exports": [
+   "Financial services",
+   "Steel products",
+   "Machinery and equipment",
+   "Rubber tyres and plastics"
+  ],
+  "notes": [
+   "Close to half of everyone working in Luxembourg commutes daily from France, Belgium or Germany, so the workforce is much larger than the resident population would suggest.",
+   "In 2020 Luxembourg became the first country to make all public transport, including trains, buses and trams, free nationwide.",
+   "The Schengen Agreement, which removed border checks across much of Europe, is named after a Luxembourg wine village on the Moselle where it was signed in 1985.",
+   "Foreign nationals make up nearly half the resident population, and Portuguese immigrants and their descendants form the largest group."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Finance is the core: Luxembourg is Europe's largest domicile for investment funds and the second largest in the world after the United States, and hosts private banks, insurers and the European Investment Bank. Many multinationals, including Amazon and PayPal, base their EU operations here, drawn by tax rulings and EU passports, though EU rules have curbed the most aggressive arrangements. ArcelorMittal keeps its headquarters in the capital, SES operates satellites from Betzdorf, and Cargolux flies freight from Findel. The economy depends heavily on cross-border workers and financial markets, and housing costs have soared."
+    },
+    {
+     "title": "People and society",
+     "text": "Luxembourgers live alongside large Portuguese, French, Italian, Belgian and German communities, plus EU officials of every nationality. Luxembourgish is the everyday language of natives, German is used in early schooling and the press, French in law and administration, and many people switch among all three, plus English and Portuguese. Most people live in the capital and the southern former steel towns such as Esch-sur-Alzette, while the northern Ardennes (Oesling) is rural. Wages and living costs are high, and daily traffic from the borders is heavy. Many Luxembourgers themselves now buy homes across the border, where property is cheaper."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Grand Duke is head of state with limited powers; the elected Chamber of Deputies passes laws, and governments are coalitions, often led by the Christian Social People's Party. A founding member of the EU and NATO, Luxembourg punches above its weight in Brussels and has supplied several presidents of the European Commission. It hosts the Court of Justice of the European Union, the European Court of Auditors and parts of the Commission and Parliament secretariats. Benelux cooperation with Belgium and the Netherlands remains close."
+    },
+    {
+     "title": "How it got here",
+     "text": "The fortress of Luxembourg, founded in 963, gave rise to a county whose rulers produced Holy Roman Emperors. The territory passed among Burgundy, Spain, Austria and France, and in 1815 became a grand duchy in personal union with the Netherlands; Belgium took its western, French-speaking half in 1839. Full independence came in 1867, with the fortress dismantled and neutrality guaranteed. Iron ore in the south built a steel boom from the late nineteenth century. German occupation in both world wars ended neutrality, and when steel declined in the 1970s the state deliberately built a financial centre."
+    }
+   ]
+  }
+ },
+ {
+  "id": "440",
+  "name": "Lithuania",
+  "official": "Republic of Lithuania",
+  "status": "sovereign",
+  "capital": {
+   "name": "Vilnius",
+   "lon": 25.28,
+   "lat": 54.69
+  },
+  "government": "Semi-presidential parliamentary republic",
+  "languages": [
+   "Lithuanian",
+   "Russian",
+   "Polish"
+  ],
+  "religions": "Catholicism ~74%, Orthodoxy ~4%, no religion ~6%, others",
+  "currency": "Euro (EUR)",
+  "line": "The largest Baltic state, first to declare independence from the Soviet Union, now a fast-growing EU and NATO frontline member bordering Belarus and Russia's Kaliningrad exclave.",
+  "industries": [
+   "Transport and logistics",
+   "Oil refining",
+   "Furniture and wood products",
+   "Food processing",
+   "Lasers and optics",
+   "Fintech and IT services"
+  ],
+  "exports": [
+   "Refined petroleum",
+   "Furniture",
+   "Fertilisers",
+   "Plastics",
+   "Wheat"
+  ],
+  "notes": [
+   "Lithuanian is one of the most archaic living Indo-European languages, keeping grammatical features close to those reconstructed for the ancestral language and studied by linguists alongside Sanskrit.",
+   "Lithuanian firms such as Light Conversion and Ekspla supply a large share of the world's ultrafast scientific lasers.",
+   "Opening the Klaipėda LNG terminal, a floating ship aptly named Independence, in 2014 broke Gazprom's monopoly, and Lithuania stopped importing Russian gas entirely in 2022.",
+   "In the fourteenth and fifteenth centuries the Grand Duchy of Lithuania was the largest state in Europe, stretching from the Baltic toward the Black Sea."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Lithuania has grown steadily since joining the EU in 2004. The Orlen Lietuva refinery at Mažeikiai is the single largest exporter, Achema makes fertilisers, and furniture plants supply IKEA. Trucking firms carry goods across Europe, and the port of Klaipėda handles Baltic trade. The Bank of Lithuania's easy licensing made Vilnius a hub for fintech and e-money firms, including Revolut's banking arm, and laser and biotech companies grew out of Vilnius University. Vulnerabilities include the loss of Russian and Belarusian transit after sanctions, energy dependence that it has worked to remove, and a shrinking workforce."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethnic Lithuanians form a large majority, with Polish communities around Vilnius and Russian speakers mainly in Vilnius and Visaginas. The population fell sharply after independence through emigration to Britain, Ireland, Norway and Germany and low birth rates, though some return migration and arrivals from Ukraine and Belarus have slowed the decline. Vilnius, Kaunas and Klaipėda are the main cities. Catholicism shapes holidays and identity, basketball is a near-religion, and the Hill of Crosses near Šiauliai is a pilgrimage site. Vilnius, once called the Jerusalem of the North, was a major centre of Jewish learning before the Holocaust."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The directly elected president leads on foreign and defence policy, while a prime minister chosen by the Seimas runs the government; coalitions shift frequently. Lithuania joined NATO and the EU in 2004 and the euro in 2015. It is among the most hawkish states on Russia, spends heavily on defence, and hosts a permanently stationed German brigade. The Suwałki Gap, a narrow strip of border with Poland between Belarus and Kaliningrad, is seen as a NATO weak point. In 2021 it let Taiwan open a representative office under its own name, prompting Chinese trade sanctions."
+    },
+    {
+     "title": "How it got here",
+     "text": "Lithuania was the last pagan state in Europe, converting only in 1387 when its grand duke married into the Polish crown. The Polish-Lithuanian Commonwealth, formalised in 1569, was a major power until it was partitioned in the 1790s, leaving Lithuania under Russia, which banned Lithuanian in Latin script for decades. Independence came in 1918, with Vilnius held by Poland between the wars. The Soviet Union annexed Lithuania in 1940, Nazi occupation destroyed its Jewish community, and Soviet rule brought deportations. On 11 March 1990 Lithuania declared independence, and Soviet troops killed civilians at the Vilnius TV tower in January 1991."
+    }
+   ]
+  }
+ },
+ {
+  "id": "438",
+  "name": "Liechtenstein",
+  "official": "Principality of Liechtenstein",
+  "status": "sovereign",
+  "capital": {
+   "name": "Vaduz",
+   "lon": 9.52,
+   "lat": 47.14
+  },
+  "government": "Constitutional monarchy with direct democracy",
+  "languages": [
+   "German"
+  ],
+  "religions": "Catholicism ~73%, Protestantism ~8%, Islam ~6%, no religion ~8%",
+  "currency": "Swiss franc (CHF)",
+  "line": "A tiny Alpine principality between Switzerland and Austria whose prince holds real political power and whose economy rests on specialised manufacturing and private banking.",
+  "industries": [
+   "Precision manufacturing and tools",
+   "Dental products",
+   "Private banking and trusts",
+   "Automotive components",
+   "Machinery and vacuum technology",
+   "Food processing"
+  ],
+  "exports": [
+   "Machinery and power tools",
+   "Dental materials and prostheses",
+   "Vehicle parts",
+   "Precision instruments"
+  ],
+  "notes": [
+   "There are more jobs than residents: more than half of the workforce commutes in daily from Switzerland and Austria.",
+   "Liechtenstein abolished its army in 1868 and has had none since.",
+   "Hilti, the construction-tool maker, and Ivoclar, one of the world's largest makers of dental materials and false teeth, are both based in the principality.",
+   "Liechtenstein is doubly landlocked, surrounded only by landlocked countries; the only other such country is Uzbekistan."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Industry is surprisingly important for such a small place. Hilti in Schaan, Ivoclar, the thyssenkrupp Presta steering plant, Oerlikon Balzers coatings and Hilcona foods export worldwide. Private banking and trusts, centred on LGT, owned by the princely family, form the other pillar; the old image of secretive foundations was dismantled after a 2008 tax-data scandal, and the country now exchanges tax information internationally. A customs and currency union with Switzerland and membership of the European Economic Area give access to both markets. Low taxes and political stability are strengths; dependence on cross-border workers and on a few large firms are weaknesses."
+    },
+    {
+     "title": "People and society",
+     "text": "About two-thirds of residents are citizens, and many of the rest are Swiss, Austrian, German or Italian. Citizenship is very hard to acquire and can require a vote of the local commune. People speak Alemannic dialects related to Swiss German. Settlement is spread along the Rhine valley in villages such as Schaan, Vaduz and Triesen, with the Alpine uplands lightly populated. Women gained the national vote only in 1984. Society is conservative and Catholic, and abortion remains largely illegal. The princely castle above Vaduz is still the family's home, and the national day on 15 August ends with a reception in its gardens open to all residents."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Prince is head of state with powers unusual in modern Europe: he can veto laws, dismiss the government and appoint judges, rights confirmed in a 2003 referendum. Voters can call referendums and initiatives, and even vote to abolish the monarchy. The elected Landtag and a government drawn from it handle day-to-day policy, usually through a coalition of the two main conservative parties. Switzerland represents Liechtenstein abroad in many places and handles customs. It joined the UN in 1990 and the EEA in 1995, and is in Schengen, but not the EU."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Liechtenstein family, Austrian nobles with estates in Moravia, bought the lordships of Schellenberg and Vaduz around 1700 to gain a seat among the princes of the Holy Roman Empire, which became the Principality of Liechtenstein in 1719. It gained sovereignty in 1806 and stayed tied to Austria until 1918, then turned to Switzerland, adopting its franc in 1924. The princes only moved to Vaduz in 1938, as the family lost its Czech estates after 1945. A poor farming country until the mid-twentieth century, it industrialised and became a financial centre after the Second World War."
+    }
+   ]
+  }
+ },
+ {
+  "id": "428",
+  "name": "Latvia",
+  "official": "Republic of Latvia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Riga",
+   "lon": 24.11,
+   "lat": 56.95
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Latvian",
+   "Russian",
+   "Latgalian",
+   "Livonian"
+  ],
+  "religions": "Lutheranism ~25%, Catholicism ~20%, Orthodoxy ~19%, large unaffiliated share",
+  "currency": "Euro (EUR)",
+  "line": "The central Baltic state, heavily forested and with a large Russian-speaking minority, an EU and NATO member whose population has shrunk markedly since independence.",
+  "industries": [
+   "Timber and wood products",
+   "Ports and transit logistics",
+   "Food and drink processing",
+   "Pharmaceuticals",
+   "IT and business services",
+   "Electrical equipment"
+  ],
+  "exports": [
+   "Sawn wood and wood products",
+   "Electrical machinery",
+   "Spirits and beverages",
+   "Pharmaceuticals",
+   "Cereals"
+  ],
+  "notes": [
+   "Forests cover more than half the country, and wood is Latvia's largest export, from sawn timber and plywood to wood pellets.",
+   "Riga has one of the largest concentrations of Art Nouveau buildings in the world, many designed by Mikhail Eisenstein, father of the film director Sergei Eisenstein.",
+   "Many Soviet-era Russian-speaking settlers and their descendants were not automatically granted citizenship in 1991 and still hold grey 'non-citizen' passports.",
+   "The Song and Dance Festival, held every five years in Riga with tens of thousands of singers, is recognised by UNESCO and helped sustain national identity under Soviet rule."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Latvia's open economy relies on forestry, food processing, pharmaceuticals (Grindeks and Olainfarm), and services such as IT outsourcing and shared business centres in Riga. Its ports at Riga, Ventspils and Liepāja once earned heavily from transit of Russian oil, coal and fertiliser, a business that sanctions and politics have largely ended. Air Baltic connects Riga to much of Europe. The 2008 crisis brought one of the sharpest recessions in Europe, followed by harsh austerity and recovery, and a 2018 scandal closed ABLV bank over money laundering. Emigration, low investment and a shrinking workforce are the main constraints."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethnic Latvians make up a clear majority, with Russians a large minority, especially in Riga and in Daugavpils in the east, plus Belarusians, Ukrainians and Poles. Latgale in the east has its own written language, Latgalian, and a Catholic tradition, while the west is historically Lutheran. Livonian, a Finnic language of the Courland coast, lost its last native speaker in 2013. Riga holds about a third of the population. Emigration to Britain, Ireland and Germany after 2004 and low birth rates have hollowed out rural areas. Midsummer (Jāņi) is the main festival."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Saeima, elected by proportional representation, chooses the president and approves the government; coalitions are fragmented and party systems change often. Language policy is a recurring issue, and since 2022 Latvia has moved schools to Latvian-only instruction and required language tests for some Russian citizens. It joined the EU and NATO in 2004 and the euro in 2014, and it hosts a NATO multinational brigade led by Canada. Relations with Russia and Belarus are hostile, and the border with Belarus has seen pressure from organised migrant crossings."
+    },
+    {
+     "title": "How it got here",
+     "text": "German crusaders conquered the region in the thirteenth century, and a Baltic German nobility owned the land for centuries under Livonian, Polish, Swedish and finally Russian rule. Riga grew as a Hanseatic port. Latvian national awakening came in the nineteenth century, and independence was declared in 1918. The Soviet Union annexed Latvia in 1940, followed by Nazi occupation and the Holocaust, then renewed Soviet rule with deportations and large-scale Russian-speaking immigration. The Baltic Way human chain of 1989 and barricades in Riga in 1991 preceded restored independence that year."
+    }
+   ]
+  }
+ },
+ {
+  "id": "372",
+  "name": "Ireland",
+  "official": "Ireland (Éire)",
+  "status": "sovereign",
+  "capital": {
+   "name": "Dublin",
+   "lon": -6.26,
+   "lat": 53.35
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "English",
+   "Irish"
+  ],
+  "religions": "Catholicism ~69%, no religion ~14%, other Christian ~6%, Islam ~2%",
+  "currency": "Euro (EUR)",
+  "line": "An English-speaking EU member that hosts the European headquarters of many US tech and pharmaceutical firms, so its headline economic figures overstate what is earned locally.",
+  "industries": [
+   "Pharmaceuticals and medical devices",
+   "Software and internet services",
+   "Aircraft leasing",
+   "Dairy and beef",
+   "Funds and financial services",
+   "Semiconductors"
+  ],
+  "exports": [
+   "Pharmaceuticals",
+   "Computer and information services",
+   "Medical devices",
+   "Integrated circuits",
+   "Dairy products"
+  ],
+  "notes": [
+   "Because multinational profits inflate GDP, the Central Statistics Office publishes a special measure, modified gross national income (GNI*), to show the real size of the domestic economy; a 2015 jump in GDP from moving intellectual property was nicknamed 'leprechaun economics'.",
+   "Companies based in Ireland own or manage a large share of the world's leased commercial aircraft, a business that grew out of Shannon airport.",
+   "Ireland's population passed five million in 2022 for the first time since the 1850s; the island still has fewer people than before the Great Famine.",
+   "In 2015 Ireland became the first country to legalise same-sex marriage by popular vote, and in 2018 it voted to repeal its constitutional ban on abortion."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Low corporation tax, an English-speaking workforce and EU membership drew Apple to Cork, Google, Meta and Microsoft to Dublin, Intel to Leixlip, and Pfizer, Eli Lilly and many others to plants across the country. Corporate tax receipts have produced large budget surpluses, but they are concentrated in a handful of firms, a vulnerability the state addresses by saving windfalls in sovereign funds. Agriculture, especially grass-fed dairy and beef, remains important to rural Ireland but conflicts with climate targets. The International Financial Services Centre hosts funds and aircraft lessors. Housing shortages, high rents and strained infrastructure are the biggest domestic problems."
+    },
+    {
+     "title": "People and society",
+     "text": "Centuries of emigration have reversed: Ireland now attracts migrants from Poland, Lithuania, Brazil, India, the UK and Ukraine, and about one in five residents was born abroad. Dublin dominates, with Cork, Limerick and Galway the other cities. Irish is a compulsory school subject but spoken daily mainly in Gaeltacht areas of Donegal, Galway and Kerry. The Catholic Church's authority collapsed after abuse scandals, and society liberalised rapidly. Gaelic football and hurling, organised by the amateur GAA, are central to local life, and the global Irish diaspora, especially in the United States, Britain and Australia, is vast."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Dáil is elected by single transferable vote, which favours coalitions; the two centre-right parties born of the civil war, Fianna Fáil and Fine Gael, long alternated and now govern together, while Sinn Féin has become a major force. The directly elected president is largely ceremonial. Ireland is militarily neutral and outside NATO, though it cooperates with EU defence. Brexit made the land border with Northern Ireland a central EU concern, and the Good Friday Agreement provides for a future unification referendum if a majority appears to want it."
+    },
+    {
+     "title": "How it got here",
+     "text": "Anglo-Norman invasion in 1169 began centuries of English involvement, deepened by Tudor conquest and the plantation of Protestant settlers in Ulster in the 1600s. Ireland joined the United Kingdom in 1801. The Great Famine of 1845-52 killed about a million and drove mass emigration. After the 1916 Easter Rising and a war of independence, 26 counties became the Irish Free State in 1922, followed by civil war, while six northern counties stayed British. Ireland became a republic in 1949, joined the European Community in 1973, and boomed as the Celtic Tiger in the 1990s before a severe crash in 2008."
+    }
+   ]
+  }
+ },
+ {
+  "id": "352",
+  "name": "Iceland",
+  "official": "Iceland (Ísland)",
+  "status": "sovereign",
+  "capital": {
+   "name": "Reykjavík",
+   "lon": -21.94,
+   "lat": 64.15
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Icelandic",
+   "English",
+   "Polish"
+  ],
+  "religions": "Church of Iceland (Lutheran) members ~58%, other Christian ~10%, others and unaffiliated ~30%",
+  "currency": "Icelandic króna (ISK)",
+  "line": "A volcanic North Atlantic island that runs almost entirely on renewable geothermal and hydro energy and lives from fishing, tourism and aluminium smelting.",
+  "industries": [
+   "Tourism",
+   "Fishing and fish processing",
+   "Aluminium smelting",
+   "Geothermal and hydroelectric power",
+   "Fish farming",
+   "Biotech and pharmaceuticals"
+  ],
+  "exports": [
+   "Aluminium",
+   "Fish and seafood",
+   "Tourism services",
+   "Farmed salmon",
+   "Ferrosilicon"
+  ],
+  "notes": [
+   "The Althing, founded in 930 at Þingvellir, is one of the oldest parliaments in the world; the site sits in a rift valley where the North American and Eurasian plates pull apart.",
+   "Most Icelanders use patronymics rather than family names, so a brother and sister have different surnames, and new first names must be approved by a naming committee.",
+   "Iceland has no army, yet it was a founding member of NATO in 1949; the US kept an air base at Keflavík until 2006.",
+   "Since late 2023 repeated eruptions on the Reykjanes peninsula have forced the evacuation of the fishing town of Grindavík and threatened the Svartsengi power station and the Blue Lagoon."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Fishing built modern Iceland, managed through a tradable quota system that made the industry profitable but concentrated ownership. Cheap renewable electricity attracted aluminium smelters, run by Alcoa, Rio Tinto and Century Aluminum, which consume most of the country's power, and more recently data centres. Tourism exploded after the 2010 Eyjafjallajökull eruption put the country in the news and is now the largest export earner. Biotech firms such as Alvotech and deCODE genetics add a high-tech element. The small currency makes the economy prone to inflation and boom-bust swings, as the 2008 banking collapse showed dramatically."
+    },
+    {
+     "title": "People and society",
+     "text": "Around two-thirds of the population lives in and around Reykjavík; the rest is spread along the coast, with Akureyri the main town in the north, while the interior is uninhabited highland and glacier. Icelandic has changed little since the sagas, and new words are coined from native roots rather than borrowed. Immigration, especially from Poland, has grown quickly, and Polish is now widely spoken. Society is egalitarian, gender equality ranks among the highest in the world, and geothermal water heats most homes and outdoor swimming pools, a centre of social life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Althing holds power, governments are coalitions, and the elected president is mostly ceremonial but can refer laws to a referendum, as happened twice over repaying foreign depositors after the banking crash. Iceland is in NATO and the European Economic Area and Schengen, but not the EU; it applied in 2009 and froze the bid in 2013, largely over fisheries. It fought the Cod Wars with Britain in the 1950s-70s to extend its fishing limits. Arctic shipping routes and Chinese and American interest in the region raise its strategic profile."
+    },
+    {
+     "title": "How it got here",
+     "text": "Norse settlers, many from Norway and with Gaelic slaves, arrived from about 874 and set up a commonwealth without a king, governed through the Althing. Civil strife led Iceland to accept Norwegian rule in 1262, and it later passed to Denmark. Volcanic disasters, notably the Laki eruption of 1783, and trade monopolies kept it poor. A nationalist movement won home rule in 1904 and sovereignty in 1918, and Iceland became a republic in 1944 while Denmark was occupied. Wartime British and American occupation, Marshall aid and fishing limits drove rapid modernisation."
+    }
+   ]
+  }
+ },
+ {
+  "id": "276",
+  "name": "Germany",
+  "official": "Federal Republic of Germany",
+  "status": "sovereign",
+  "capital": {
+   "name": "Berlin",
+   "lon": 13.4,
+   "lat": 52.52
+  },
+  "government": "Federal parliamentary republic",
+  "languages": [
+   "German",
+   "Turkish",
+   "Low German",
+   "Danish",
+   "Sorbian"
+  ],
+  "religions": "No religion ~43%, Catholicism ~24%, Protestantism ~22%, Islam ~6%",
+  "currency": "Euro (EUR)",
+  "line": "Europe's largest economy and manufacturing powerhouse, now struggling with expensive energy, Chinese competition in cars and an ageing workforce.",
+  "industries": [
+   "Automotive manufacturing",
+   "Mechanical engineering and machinery",
+   "Chemicals",
+   "Electrical equipment and automation",
+   "Pharmaceuticals",
+   "Business software"
+  ],
+  "exports": [
+   "Cars and car parts",
+   "Machinery",
+   "Pharmaceuticals",
+   "Electrical equipment",
+   "Chemicals"
+  ],
+  "notes": [
+   "Much of Germany's export strength comes from the Mittelstand, thousands of family-owned mid-sized firms, many world leaders in narrow niches such as industrial pumps, screws or dental drills, often based in small towns.",
+   "Germany shut its last three nuclear power stations in April 2023, completing a phase-out decided after the Fukushima disaster, while renewables became the largest source of electricity.",
+   "Its dual vocational system combines classroom teaching with paid apprenticeships in companies, and a large share of school-leavers train this way rather than going to university.",
+   "The constitution's 'constructive vote of no confidence' means a chancellor can only be removed if parliament elects a successor at the same time, a lesson drawn from Weimar instability."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Germany is an export economy built on engineering: Volkswagen, BMW and Mercedes-Benz, Bosch, Siemens, BASF and Bayer, and SAP in software. Industrial regions stretch from Bavaria and Baden-Württemberg to the Rhine-Ruhr. For years cheap Russian gas, Chinese demand and a stable euro served it well. Since 2022 all three supports have weakened: energy costs jumped, Chinese carmakers compete hard in electric vehicles, and exports to China fell. Output stagnated, and carmakers and chemical firms have cut jobs. In 2025 the constitution's debt brake was loosened to allow large borrowing for defence and infrastructure. Bureaucracy, slow digitalisation and skilled-labour shortages are chronic complaints."
+    },
+    {
+     "title": "People and society",
+     "text": "Germany has become one of the world's main immigration countries: about a quarter of residents have a migrant background, including people with roots in Turkey, Poland, Russia, Syria, Romania and Ukraine. Berlin, Hamburg, Munich, Cologne and Frankfurt are the largest cities, but the population is spread across many mid-sized cities. Danish, Sorbian, Frisian and Romani speakers are recognised minorities. The population is old, with a low birth rate, and pensions and care are pressing issues. Differences remain between the former East and West in wages, religion, age structure and voting patterns."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Sixteen states (Länder) share power with the federal government, represented in the Bundesrat. The Bundestag, elected by a mixed proportional system, chooses the chancellor; coalitions are the norm. The traditional centre-right CDU/CSU and centre-left SPD have weakened, while the far-right AfD has grown, especially in the east, and is kept out of government by other parties. Germany is a founding EU member and a NATO pillar, and after Russia's 2022 invasion it announced a 'Zeitenwende', a turning point toward rearmament, becoming one of Ukraine's largest backers."
+    },
+    {
+     "title": "How it got here",
+     "text": "For centuries the German lands were a patchwork of states within the Holy Roman Empire. Prussia unified most of them in 1871, and the new empire industrialised rapidly. Defeat in the First World War led to the unstable Weimar Republic, the Nazi seizure of power in 1933, the Holocaust and the Second World War, which ended in total defeat and occupation in 1945. Germany was divided into a democratic, capitalist West and a communist East, and the West's 'economic miracle' rebuilt it. The Berlin Wall fell in 1989 and the country reunified in 1990."
+    }
+   ]
+  }
+ },
+ {
+  "id": "250",
+  "name": "France",
+  "official": "French Republic",
+  "status": "sovereign",
+  "capital": {
+   "name": "Paris",
+   "lon": 2.35,
+   "lat": 48.86
+  },
+  "government": "Semi-presidential republic",
+  "languages": [
+   "French",
+   "Occitan",
+   "Breton",
+   "Alsatian",
+   "Corsican"
+  ],
+  "religions": "Christianity (mostly Catholic) ~50%, no religion ~35%, Islam ~8%, Judaism ~1% (no official statistics)",
+  "currency": "Euro (EUR); CFP franc in Pacific territories",
+  "line": "A nuclear-armed founding EU member with a centralised state, global reach through overseas territories, and an economy strong in aerospace, luxury goods and nuclear power.",
+  "industries": [
+   "Aerospace and defence",
+   "Luxury goods and cosmetics",
+   "Nuclear power and electricity",
+   "Tourism",
+   "Wine and agri-food",
+   "Pharmaceuticals"
+  ],
+  "exports": [
+   "Aircraft and parts",
+   "Pharmaceuticals",
+   "Wine and spirits",
+   "Perfumes and cosmetics",
+   "Electricity"
+  ],
+  "notes": [
+   "Nuclear reactors produce around two-thirds of France's electricity, making it one of the lowest-carbon power systems in Europe and a large exporter of electricity.",
+   "Because of French Guiana, France's longest land border is with Brazil, and thanks to its overseas territories it has one of the largest maritime zones in the world.",
+   "France receives more international tourists than any other country.",
+   "A 1905 law separating church and state underpins laïcité, the strict secularism that bans religious symbols such as headscarves for pupils in state schools."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "France combines large global firms with a big public sector. Airbus assembles aircraft in Toulouse, Safran and Thales lead in engines and defence electronics, and LVMH, Hermès, Kering and L'Oréal dominate luxury and beauty. EDF runs the nuclear fleet, TotalEnergies is an oil major, and Sanofi a drug maker. Agriculture is the EU's largest, with wine from Bordeaux, Burgundy and Champagne a major export. Tourism spreads income beyond Paris. Public spending and debt are high and deficits persistent, which keeps budget fights at the centre of politics, while unemployment is stubborn among young people in deprived suburbs."
+    },
+    {
+     "title": "People and society",
+     "text": "Greater Paris dominates economically and culturally, followed by Lyon, Marseille, Toulouse, Lille and Nice. France does not collect ethnic statistics, but immigration from North and West Africa, Portugal, Italy and Spain has shaped society, and France has Europe's largest Muslim and Jewish populations. Regional languages such as Breton, Occitan, Alsatian and Corsican survive mostly among older speakers. The birth rate, long Europe's highest, has fallen. Food, café life, long summer holidays in August, a strong attachment to public services, and frequent protests over pensions and fuel taxes are features of national life."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Fifth Republic gives a directly elected president wide powers over foreign policy and defence, while a prime minister answerable to the National Assembly runs domestic policy. Since the 2024 snap election the Assembly has been split among left, centre and far-right blocs, making governments short-lived. France is a permanent member of the UN Security Council, a nuclear power, a NATO member with an independent streak, and with Germany the core of the EU. Its influence in West Africa has waned as military juntas expelled French forces."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Frankish kingdom grew into a centralised monarchy that peaked under Louis XIV. The Revolution of 1789 abolished the monarchy and spread ideas of citizenship and rights, and Napoleon's empire remade Europe's map and law. The nineteenth century alternated between monarchies, empires and republics while France built a vast colonial empire in Africa and Indochina. It was devastated in the First World War and occupied in the Second. Wars in Indochina and Algeria ended empire, and the 1958 constitution created the Fifth Republic. Reconciliation with Germany anchored European integration."
+    }
+   ]
+  }
+ },
+ {
+  "id": "246",
+  "name": "Finland",
+  "official": "Republic of Finland",
+  "status": "sovereign",
+  "capital": {
+   "name": "Helsinki",
+   "lon": 24.94,
+   "lat": 60.17
+  },
+  "government": "Parliamentary republic with a directly elected president",
+  "languages": [
+   "Finnish",
+   "Swedish",
+   "Sami"
+  ],
+  "religions": "Evangelical Lutheran Church members ~62%, Orthodox ~1%, no religious affiliation ~35%",
+  "currency": "Euro (EUR)",
+  "line": "A forested Nordic republic with a long border with Russia that abandoned decades of non-alignment to join NATO in 2023.",
+  "industries": [
+   "Forestry, pulp and paper",
+   "Telecom equipment",
+   "Machinery, engines and elevators",
+   "Stainless steel and metals",
+   "Shipbuilding",
+   "Mobile games and software"
+  ],
+  "exports": [
+   "Paper, pulp and board",
+   "Stainless steel and metals",
+   "Machinery",
+   "Refined and renewable fuels",
+   "Sawn wood"
+  ],
+  "notes": [
+   "At Onkalo, near the Olkiluoto nuclear plant, Finland has built the world's first deep geological repository for spent nuclear fuel, carved into bedrock to hold waste for 100,000 years.",
+   "Since the 1930s the state has given every expectant mother a 'baby box' of clothes and supplies, whose cardboard box can double as a first bed.",
+   "Finland closed all crossing points on its border with Russia in late 2023, saying Moscow was steering migrants toward it.",
+   "Saunas are so common that there is roughly one for every two or three people, and Finnish sauna culture is on UNESCO's intangible heritage list."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Forests supply Stora Enso, UPM and Metsä, making pulp, paper, packaging and timber the classic exports. Engineering firms such as Kone (elevators), Wärtsilä (marine engines), Valmet and Metso are world leaders, and Outokumpu produces stainless steel. Nokia's collapse in phones after 2010 hit hard, but it remains a network-equipment maker, and its alumni helped seed a games industry including Supercell and Rovio. Neste refines renewable diesel and jet fuel. The loss of Russian trade after 2022, weak construction and an ageing population have kept growth slow, while clean, cheap electricity from nuclear, hydro and wind attracts data centres and green industry."
+    },
+    {
+     "title": "People and society",
+     "text": "Most Finns speak Finnish, a Uralic language unrelated to its Scandinavian neighbours, while a Swedish-speaking minority lives along the west and south coasts and makes up nearly the whole population of Åland. The Sami live in Lapland. Helsinki and its neighbours Espoo and Vantaa, Tampere, Turku and Oulu are the main cities. The population is ageing quickly and birth rates are among Europe's lowest, so immigration is growing. Schools are well known for equity and highly trained teachers with master's degrees, and Finland tops the World Happiness Report year after year."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Parliament (Eduskunta) is elected by proportional representation and governments are broad coalitions. The directly elected president leads foreign policy together with the government and commands the armed forces. Finland joined the EU in 1995 and is the only Nordic country to use the euro. Russia's invasion of Ukraine ended long-standing military non-alignment, and Finland joined NATO in April 2023, roughly doubling the alliance's land border with Russia. It keeps conscription and a large reserve force, and has an extensive network of civil-defence shelters."
+    },
+    {
+     "title": "How it got here",
+     "text": "Finland was part of Sweden for some six centuries until Russia took it in 1809 as an autonomous grand duchy, during which Finnish national culture, including the epic Kalevala, flourished. It declared independence in 1917 during the Russian Revolution, and a brief civil war followed. In the Winter War of 1939-40 and the Continuation War Finland fought the Soviet Union, lost territory in Karelia, but kept its independence. During the Cold War it stayed neutral and careful toward Moscow, called Finlandisation, while building a Nordic welfare state."
+    }
+   ]
+  }
+ },
+ {
+  "id": "233",
+  "name": "Estonia",
+  "official": "Republic of Estonia",
+  "status": "sovereign",
+  "capital": {
+   "name": "Tallinn",
+   "lon": 24.75,
+   "lat": 59.44
+  },
+  "government": "Parliamentary republic",
+  "languages": [
+   "Estonian",
+   "Russian"
+  ],
+  "religions": "No religion ~58%, Orthodoxy ~16%, Lutheranism ~8%, others",
+  "currency": "Euro (EUR)",
+  "line": "The northernmost Baltic state, known for running almost every public service online and producing an outsized number of tech start-ups.",
+  "industries": [
+   "Software and IT services",
+   "Electronics manufacturing",
+   "Timber and prefabricated wooden houses",
+   "Oil shale energy",
+   "Transport and logistics",
+   "Food processing"
+  ],
+  "exports": [
+   "Electrical equipment",
+   "Wood and timber products",
+   "Prefabricated buildings",
+   "Mineral fuels and shale oil",
+   "Machinery"
+  ],
+  "notes": [
+   "Estonia has allowed online voting in national elections since 2005, and its X-Road data-exchange system links nearly all government and many private databases.",
+   "Since 2014 its e-residency programme has let foreigners obtain an Estonian digital identity to set up and run an EU company remotely.",
+   "Skype, Wise, Bolt and Playtech were founded or co-founded by Estonians, giving it one of the highest numbers of billion-dollar start-ups per person in the world.",
+   "The border city of Narva, facing the Russian town of Ivangorod across the Narva river, has an overwhelmingly Russian-speaking population."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "After 1991 Estonia adopted flat taxes, quick privatisation and a currency board, and later joined the euro in 2011. Its economy now mixes digital services, electronics assembly (Ericsson has a large plant near Tallinn), timber and wooden prefab houses, where it is a leading European exporter, and logistics through the port of Muuga. Oil shale in Ida-Viru county has long provided electricity and shale oil but is being phased down for climate reasons, posing problems for the Russian-speaking north-east. Inflation surged after 2022 and growth stalled for several years; high wages relative to neighbours and a small labour pool are constraints."
+    },
+    {
+     "title": "People and society",
+     "text": "Ethnic Estonians are about two-thirds of the population; most of the rest are Russian speakers who arrived during the Soviet era and their descendants, concentrated in Tallinn and Ida-Viru county. Estonian is a Finnic language close to Finnish. Tallinn holds about a third of the population, with Tartu the university city. Estonia is one of the least religious countries in the world. Forests and bogs cover much of the land, and choral singing, celebrated at the Song Festival, is central to national identity. The population is ageing, partly offset by Ukrainian refugees."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Riigikogu, elected proportionally, chooses the government, and a president elected indirectly has limited powers. Coalitions have been led mainly by the liberal Reform Party. Estonia joined NATO and the EU in 2004, hosts a British-led NATO battlegroup and NATO's cyber-defence centre in Tallinn, and is among the strongest supporters of Ukraine relative to its size. A 2007 Russian cyber-attack after a Soviet war memorial was moved shaped its focus on digital security. Citizenship and Russian-language schooling remain sensitive issues."
+    },
+    {
+     "title": "How it got here",
+     "text": "Danish and German crusaders conquered Estonia in the thirteenth century, and Baltic German nobles dominated the land and towns such as Reval (Tallinn) for centuries under Danish, Swedish and then Russian rule. A national awakening in the nineteenth century led to independence in 1918 after a war against both Soviet Russia and German forces. The Soviet Union annexed Estonia in 1940, and after Nazi occupation returned in 1944, deporting thousands and settling Russian speakers. The 'Singing Revolution' of mass song gatherings led to independence in 1991."
+    }
+   ]
+  }
+ },
+ {
+  "id": "234",
+  "name": "Faroe Islands",
+  "official": "Faroe Islands (Føroyar)",
+  "status": "territory",
+  "capital": {
+   "name": "Tórshavn",
+   "lon": -6.77,
+   "lat": 62.01
+  },
+  "government": "Self-governing territory within the Danish Realm, parliamentary democracy",
+  "languages": [
+   "Faroese",
+   "Danish"
+  ],
+  "religions": "Church of the Faroe Islands (Lutheran) ~75%, other Christian ~10%, others",
+  "currency": "Faroese króna (local issue of the Danish krone, DKK)",
+  "line": "A self-governing archipelago of the Kingdom of Denmark between Iceland and Scotland, living almost entirely from the sea and outside the European Union.",
+  "industries": [
+   "Salmon farming",
+   "Pelagic fishing",
+   "Fish processing",
+   "Tourism",
+   "Shipping and maritime services"
+  ],
+  "exports": [
+   "Farmed salmon",
+   "Mackerel and herring",
+   "Cod and other whitefish",
+   "Fishmeal and fish oil"
+  ],
+  "notes": [
+   "Although Denmark is in the EU, the Faroes chose to stay out in 1973, mainly to keep control of their fishing grounds.",
+   "Subsea road tunnels link several islands; the Eysturoy tunnel, opened in 2020, contains an undersea roundabout lit with coloured lights around a steel sculpture.",
+   "The traditional grindadráp, a communal drive hunt of pilot whales, still takes place and draws international criticism.",
+   "The Løgting, the islands' parliament, traces its origins to a Viking-age assembly at Tinganes in Tórshavn."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Fish and fish products make up nearly all goods exports. Salmon farms in the fjords, run by firms such as Bakkafrost, are the biggest earner, and pelagic trawlers catch mackerel, herring and blue whiting. Exports to Russia continued after 2022 under a long-standing fisheries deal, which drew criticism. Tourism has grown fast thanks to dramatic cliffs, and a small number of visitor quotas and fees manage pressure on sites. Denmark pays an annual block grant, though its relative importance has shrunk. Exploration for oil found nothing commercial. Unemployment is very low, and labour shortages in fish processing and care are met partly by immigrant workers."
+    },
+    {
+     "title": "People and society",
+     "text": "The population is concentrated in Tórshavn and on Streymoy and Eysturoy, with tiny villages on the outlying islands. Faroese, descended from Old Norse and close to Icelandic and western Norwegian dialects, is the everyday language; Danish is taught in school. Society is close-knit, religious and conservative by Nordic standards, though same-sex marriage was legalised in 2017. Young people often leave to study in Denmark, but many return, and immigration from the Philippines, Thailand and elsewhere is growing. Chain dancing to medieval ballads, some telling of Norse heroes, is a living tradition at festivals such as Ólavsøka."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Faroes govern almost all domestic affairs, including fisheries and taxes, through the Løgting and a government led by a prime minister (løgmaður). Denmark handles defence, foreign policy and the currency, though the islands negotiate their own trade and fisheries deals. Independence is a long-running debate, and parties divide as much on that question as on left and right. The Faroes elect two members to the Danish parliament and sit in the Nordic Council in their own right."
+    },
+    {
+     "title": "How it got here",
+     "text": "Irish monks may have lived on the islands before Norse settlers arrived around 800. The Faroes came under Norway, then passed with Norway into the Danish-Norwegian union, and stayed with Denmark when Norway was separated in 1814. Britain occupied the islands during the Second World War while Denmark was under German control, and the experience of self-rule led to a narrow 1946 vote for independence that Denmark annulled. Home rule followed in 1948. A banking and fishing collapse in the early 1990s caused heavy emigration before recovery."
+    }
+   ]
+  }
+ },
+ {
+  "id": "208",
+  "name": "Denmark",
+  "official": "Kingdom of Denmark",
+  "status": "sovereign",
+  "capital": {
+   "name": "Copenhagen",
+   "lon": 12.57,
+   "lat": 55.68
+  },
+  "government": "Parliamentary constitutional monarchy",
+  "languages": [
+   "Danish",
+   "Faroese",
+   "Greenlandic",
+   "German"
+  ],
+  "religions": "Evangelical Lutheran Church members ~72%, Islam ~5%, others and unaffiliated",
+  "currency": "Danish krone (DKK)",
+  "line": "A small, wealthy Nordic kingdom whose economy is led by pharmaceuticals, shipping and wind power, and which also includes self-governing Greenland and the Faroe Islands.",
+  "industries": [
+   "Pharmaceuticals",
+   "Container shipping and logistics",
+   "Wind turbines and offshore wind",
+   "Pork and dairy",
+   "Hearing aids and medical devices",
+   "Toys and design"
+  ],
+  "exports": [
+   "Pharmaceuticals",
+   "Machinery including wind turbines",
+   "Pork and meat products",
+   "Medical instruments",
+   "Shipping services"
+  ],
+  "notes": [
+   "Novo Nordisk, maker of the diabetes and weight-loss drugs Ozempic and Wegovy, grew so large that its sales measurably lifted Danish economic growth.",
+   "Wind turbines generate over half of Denmark's electricity, and Danish firms Vestas and Ørsted are among the world's leading turbine maker and offshore wind developer.",
+   "The 'flexicurity' model lets employers hire and fire easily while the state provides generous unemployment benefits and retraining.",
+   "Denmark has opted out of the euro since voters rejected it in 2000, but has pegged the krone tightly to it."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Denmark has a small number of globally dominant firms: Novo Nordisk and Novonesis in biotech, Maersk in container shipping, Vestas and Ørsted in wind, Carlsberg in beer, Lego in toys, and GN, Demant and WS Audiology in hearing aids. Intensive farming makes pork and dairy (through the cooperative Arla) major exports, though nutrient pollution of coastal waters is a concern. Public finances are strong, unemployment low and the welfare state funded by high taxes. Heavy reliance on a few companies, especially Novo Nordisk, is a growing risk, as is pressure to cut agricultural emissions."
+    },
+    {
+     "title": "People and society",
+     "text": "Copenhagen and its suburbs hold about a third of the population, with Aarhus, Odense and Aalborg the other main cities. The country spans the Jutland peninsula and hundreds of islands, linked by bridges such as the Great Belt and Øresund bridges. Immigrants and their descendants, from Turkey, Syria, Poland, Iraq, Romania and elsewhere, are a growing share. Danish society values trust, consensus and informality, summed up in hygge. Cycling is a standard way to commute in Copenhagen. Denmark has some of Europe's strictest asylum and integration policies, backed across much of the political spectrum."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The Folketing, elected proportionally, chooses governments that are usually minority coalitions governing by negotiated deals. Denmark was a founding NATO member, joined the European Community in 1973 with Britain, and keeps opt-outs on the euro and justice cooperation, though it dropped its defence opt-out in 2022. The Danish Realm includes Greenland and the Faroe Islands, both self-governing. Renewed US interest in acquiring Greenland in 2025 strained relations with Washington and pushed Copenhagen to invest more in Arctic defence."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Danes were among the Viking peoples, and under Cnut the Great in the eleventh century ruled England and Norway. The Kalmar Union of 1397 put Denmark at the head of all Scandinavia. Sweden broke away in 1523 and later took Skåne, and Norway was lost in 1814. Defeat by Prussia in 1864 cost Schleswig-Holstein and shrank Denmark to a small state, which turned inward to cooperatives and folk high schools. It was occupied by Germany in 1940-45, when most Danish Jews were ferried to safety in Sweden. The post-war welfare state was built largely by the Social Democrats."
+    }
+   ]
+  }
+ },
+ {
+  "id": "056",
+  "name": "Belgium",
+  "official": "Kingdom of Belgium",
+  "status": "sovereign",
+  "capital": {
+   "name": "Brussels",
+   "lon": 4.35,
+   "lat": 50.85
+  },
+  "government": "Federal parliamentary constitutional monarchy",
+  "languages": [
+   "Dutch",
+   "French",
+   "German"
+  ],
+  "religions": "Catholicism ~50%, no religion ~35%, Islam ~7%, others",
+  "currency": "Euro (EUR)",
+  "line": "A federal kingdom split between Dutch-speaking Flanders and French-speaking Wallonia, whose capital Brussels hosts the main institutions of the EU and NATO.",
+  "industries": [
+   "Chemicals and pharmaceuticals",
+   "Port logistics",
+   "Diamond trading and cutting",
+   "Food and beverages",
+   "Vehicle assembly",
+   "Steel and metals"
+  ],
+  "exports": [
+   "Pharmaceuticals and vaccines",
+   "Organic chemicals",
+   "Cars",
+   "Refined petroleum",
+   "Diamonds"
+  ],
+  "notes": [
+   "Voting is compulsory, a rule in place since 1893.",
+   "After the 2010 election Belgium went 541 days without a fully formed government, a world record at the time, while regional governments and civil servants kept the country running.",
+   "Antwerp's diamond district near the central station has been one of the world's main hubs for trading rough diamonds for centuries.",
+   "Euroclear, the Brussels-based securities depository, holds most of the Russian central bank assets frozen in Europe after the 2022 invasion of Ukraine."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Belgium sits at the heart of Europe's industrial corridor. The port of Antwerp-Bruges is Europe's second largest and anchors a huge petrochemical cluster. Pharmaceuticals are the largest export: Pfizer's Puurs plant produced Covid vaccines for much of the world, GSK makes vaccines in Wavre, and UCB and Janssen are major research firms. AB InBev, the world's largest brewer, is based in Leuven, and chocolate makers include Callebaut. Flanders has become richer than Wallonia, where old coal and steel industries declined. High taxes on labour, high public debt and a complex state are weaknesses; a skilled, multilingual workforce is a strength."
+    },
+    {
+     "title": "People and society",
+     "text": "Flanders in the north speaks Dutch, Wallonia in the south speaks French, and a small German-speaking community lives in the east around Eupen. Brussels, officially bilingual but mostly French-speaking, is very international, with large Moroccan, Turkish, Congolese and EU-expatriate populations; a majority of its residents have foreign roots. Antwerp, Ghent, Charleroi and Liège are other main cities. Each language community runs its own schools and media, so Flemings and Walloons often consume different news and vote for different parties. Comics, from Tintin to the Smurfs, are a national art form."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "The king is ceremonial. Since the 1970s Belgium has devolved power to three regions (Flanders, Wallonia, Brussels) and three language communities, each with its own parliament and government. National parties split along language lines, and federal coalitions need parties from both sides, making formation slow. Flemish nationalist parties, some favouring independence, are the largest in Flanders. Brussels hosts the European Commission, Council and part of the Parliament, as well as NATO headquarters, so lobbying and diplomacy are major activities."
+    },
+    {
+     "title": "How it got here",
+     "text": "The territory was ruled by Burgundy, Spain, Austria and France, and became part of the Netherlands in 1815. Catholic and French-speaking elites revolted in 1830, and independence was recognised with guaranteed neutrality. Belgium was the first industrialised country on the Continent, built on Walloon coal and steel. King Leopold II ran the Congo Free State as personal property with atrocious brutality until the state took it over in 1908; Congo became independent in 1960. Germany invaded in both world wars. Flemish demands for equal status drove the federalisation that reshaped the state from 1970 onward."
+    }
+   ]
+  }
+ },
+ {
+  "id": "040",
+  "name": "Austria",
+  "official": "Republic of Austria",
+  "status": "sovereign",
+  "capital": {
+   "name": "Vienna",
+   "lon": 16.37,
+   "lat": 48.21
+  },
+  "government": "Federal parliamentary republic",
+  "languages": [
+   "German",
+   "Croatian",
+   "Slovene",
+   "Hungarian",
+   "Turkish"
+  ],
+  "religions": "Catholicism ~52%, no religion ~22%, Islam ~8%, Orthodoxy ~5%, Protestantism ~4%",
+  "currency": "Euro (EUR)",
+  "line": "A permanently neutral, largely Alpine EU member whose prosperity rests on specialised manufacturing, tourism and Vienna's role as a host of international organisations.",
+  "industries": [
+   "Machinery and metal products",
+   "Automotive parts and contract assembly",
+   "Tourism and winter sports",
+   "Steel",
+   "Wood, paper and timber",
+   "Chemicals and pharmaceuticals"
+  ],
+  "exports": [
+   "Machinery",
+   "Vehicles and parts",
+   "Pharmaceuticals",
+   "Iron and steel",
+   "Wood and paper"
+  ],
+  "notes": [
+   "Austria built a nuclear power plant at Zwentendorf but never switched it on after voters rejected nuclear power in a 1978 referendum.",
+   "Its neutrality dates from 1955, when the four occupying powers withdrew under the Austrian State Treaty on condition that Austria never join a military alliance.",
+   "Vienna hosts UN offices along with OPEC, the OSCE and the International Atomic Energy Agency.",
+   "A large share of Viennese live in subsidised municipal or cooperative housing, a tradition dating from 'Red Vienna' in the 1920s, which keeps rents unusually low for a capital."
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "Economy",
+     "text": "Austria's economy is built on mid-sized industrial specialists and close links with Germany, its largest trading partner. Voestalpine in Linz makes high-grade steel, Magna Steyr in Graz assembles cars for other brands, and firms such as Andritz, Doppelmayr (ski lifts) and Red Bull trade worldwide. OMV is the oil and gas group, and hydropower supplies most electricity. Alpine tourism in Tyrol, Salzburg and Vorarlberg is a big earner in both winter and summer. Austrian banks expanded heavily into Central and Eastern Europe. Recent weaknesses include several years of recession, high energy costs and long dependence on Russian gas, ended only in 2025."
+    },
+    {
+     "title": "People and society",
+     "text": "Vienna holds about a fifth of the population and is by far the largest city, followed by Graz, Linz, Salzburg and Innsbruck. About a quarter of residents have a migrant background, notably from Germany, the former Yugoslavia, Turkey, Romania, Syria and Afghanistan. Croats, Slovenes and Hungarians are recognised minorities in Burgenland and Carinthia. The population is ageing steadily. Coffee-house culture, classical music, skiing and regional identities in each state remain strong, and Vienna regularly tops global liveability rankings. Rural Alpine valleys keep a more conservative, Catholic character than the cities."
+    },
+    {
+     "title": "Politics and place in the world",
+     "text": "Nine federal states share power with the national government. The National Council, elected proportionally, chooses governments, usually coalitions. For decades the centre-left SPÖ and centre-right ÖVP shared power through a consensual system known as Proporz and social partnership with unions and employers. The right-wing populist FPÖ has grown to become a leading party. Austria joined the EU in 1995 and the euro in 1999, but remains neutral and outside NATO, though it takes part in EU defence cooperation. It stands between Germany and the Balkans and Central Europe."
+    },
+    {
+     "title": "How it got here",
+     "text": "The Habsburgs ruled from Vienna for over six centuries, building a multinational empire across Central Europe that twice repelled Ottoman sieges of Vienna. The Austro-Hungarian monarchy's ultimatum to Serbia after the assassination in Sarajevo in 1914 triggered the First World War, and defeat broke up the empire in 1918, leaving a small German-speaking republic. Civil strife in the 1930s ended with Nazi Germany's annexation in 1938. After 1945 Austria was occupied by the four Allies until the 1955 State Treaty restored independence on the basis of permanent neutrality."
+    }
+   ]
+  }
+ }
+]
