@@ -566,13 +566,11 @@ function showPlace(i, fly) {
     k.append('text').attr('x', 10).attr('y', -9);
     return k;
   }).select('text').text(d => d.n);
-  const v = visRect(), sx = T.applyX(xy[0]), sy = T.applyY(xy[1]);
-  if (fly) {
+  if (fly) {   // only a click moves the view; hovering just marks the place
+    const v = visRect();
     const rr = (g.r || 60) / 111.2 * (W0 / 360) * 1.6;
     const k = clamp(Math.min(v.x1 - v.x0, v.y1 - v.y0) / (rr * 2 + 40), k0 * 1.5, k0 * 9);
     svg.transition().duration(800).call(zoom.transform, d3.zoomIdentity.translate((v.x0 + v.x1) / 2 - xy[0] * k, (v.y0 + v.y1) / 2 - xy[1] * k).scale(k));
-  } else if (sx < v.x0 + 30 || sx > v.x1 - 30 || sy < v.y0 + 20 || sy > v.y1 - 20) {
-    svg.transition().duration(500).call(zoom.translateBy, ((v.x0 + v.x1) / 2 - sx) / T.k, ((v.y0 + v.y1) / 2 - sy) / T.k);
   }
   placeOverlay();
 }
