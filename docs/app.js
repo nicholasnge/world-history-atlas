@@ -219,7 +219,7 @@ function wheelTime(ev) {
   if (ev.ctrlKey) return;
   ev.preventDefault();
   const d = ev.deltaMode === 1 ? ev.deltaY * 33 : ev.deltaY;
-  setY(f2y(y2f(Y) + d * (ev.shiftKey ? .00016 : .00004)));
+  setY(f2y(y2f(Y) + d * (ev.shiftKey ? .00012 : .000013)));
 }
 $('map').addEventListener('wheel', wheelTime, {passive: false});
 $('track').addEventListener('wheel', wheelTime, {passive: false});
