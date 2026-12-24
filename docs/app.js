@@ -359,13 +359,21 @@ function placeOverlay() {
     const a = m.area * T.k * T.k; if (a < 250) continue;
     const x = X(m.c), y = Yp(m.c), w = m.name.length * 6.2 + 4;
     if (x < 0 || y < 0 || x > st.width || y > st.height) continue;
-    const box = [x - w / 2, y - 7, x + w / 2, y + 7];
+    // colouring by a measure: its figure goes on a second line, nudged up or down to fit, dropped where only the name fits
+    const mt = MET(metric), v = isToday() && mt.l ? m.s?.[mt.k] : null;
+    let sub = v != null ? mt.l(v) : '';
+    const w2 = Math.max(w, sub.length * 6.6 + 4);
+    const two = dy => [x - w2 / 2, y + dy - 13, x + w2 / 2, y + dy + 13];
+    const dy = sub ? [0, -6, 6, -12, 12].find(d => fits(two(d))) : null;
+    if (dy == null) sub = '';
+    const box = sub ? two(dy) : [x - w / 2, y - 7, x + w / 2, y + 7];
     if (!fits(box)) continue;
-    placed.push(box); labs.push({id: m.id, name: m.name, x, y, big: false, extra: isToday() ? '' : ' ml'});
+    placed.push(box); labs.push({id: m.id, name: m.name, sub, x, y: sub ? y + dy - 6.5 : y, big: false, extra: isToday() ? '' : ' ml'});
   }
   gLab.selectAll('text').data(labs, d => d.id).join('text')
     .attr('class', d => 'lab' + (d.big ? ' big' : '') + d.extra).attr('x', d => d.x).attr('y', d => d.y + 4)
-    .style('font-style', d => d.extra === ' rl' ? 'italic' : null).text(d => d.name);
+    .style('font-style', d => d.extra === ' rl' ? 'italic' : null).text(d => d.name)
+    .filter(d => d.sub).append('tspan').attr('class', 'sub').attr('x', d => d.x).attr('dy', 13).text(d => d.sub);
   gPin.selectAll('g.pin').attr('transform', d => `translate(${X(d.xy)},${Yp(d.xy)})`);
   gPlace.selectAll('g').attr('transform', d => `translate(${X(d.xy)},${Yp(d.xy)})`);
   gQuiz.selectAll('[data-xy]').each(function () {
@@ -782,20 +790,28 @@ const fmtMoney = n => n >= 1e12 ? '$' + (n / 1e12).toFixed(n >= 1e13 ? 0 : 1) + 
   : n >= 1e6 ? '$' + Math.round(n / 1e6) + ' million' : '$' + Math.round(n).toLocaleString('en-US');
 const short$ = n => n >= 1e12 ? '$' + n / 1e12 + 'T' : n >= 1e9 ? '$' + n / 1e9 + 'B' : n >= 1e3 ? '$' + n / 1e3 + 'k' : '$' + n;
 const shortN = n => n >= 1e9 ? n / 1e9 + 'B' : n >= 1e6 ? n / 1e6 + 'M' : n >= 1e3 ? n / 1e3 + 'k' : String(n);
+// compact figures for map labels: 176M, 1.42B, 8.3k
+const compact = n => {
+  for (const [d, u] of [[1e12, 'T'], [1e9, 'B'], [1e6, 'M'], [1e3, 'k']]) if (n >= d * .9995) {
+    const q = n / d; return q.toFixed(d >= 1e9 ? (q < 9.995 ? 2 : q < 99.95 ? 1 : 0) : q < 9.95 ? 1 : 0) + u;
+  }
+  return String(Math.round(n));
+};
+const compact$ = n => '$' + compact(n);
 const pct = n => (Math.abs(n) < 10 ? n.toFixed(1) : Math.round(n)) + '%';
 const sgn = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toFixed(1) + '%';
 const METRICS = [
   {k: 'none', n: 'Region (political map)'},
-  {k: 'pop', n: 'Population', b: [1e6, 5e6, 1e7, 3e7, 1e8, 3e8], v: n => fmtPop(n), s: shortN},
-  {k: 'gdp', n: 'GDP (size of economy)', b: [1e10, 3e10, 1e11, 3e11, 1e12, 5e12], v: fmtMoney, s: short$},
-  {k: 'gdppc', n: 'GDP per person', b: [1000, 2500, 5000, 10000, 25000, 50000], v: fmtMoney, s: short$},
-  {k: 'gdppc_ppp', n: 'GDP per person, price-adjusted (PPP)', b: [2500, 5000, 10000, 20000, 40000, 70000], v: fmtMoney, s: short$},
-  {k: 'growth', n: 'Economic growth (last year)', b: [-2, 0, 2, 4, 6], cols: [RED2, RED1, MID, BL1, BL2, BL3], v: sgn, s: n => n + '%'},
-  {k: 'popgrowth', n: 'Population growth per year', b: [-0.5, 0.5, 1.5, 2.5], cols: [RED1, MID, BL1, BL2, BL3], v: sgn, s: n => n + '%'},
-  {k: 'fertility', n: 'Children per woman', b: [1.3, 1.8, 2.4, 3.5, 5], cols: [RED2, RED1, MID, BL1, BL2, BL3], v: n => n.toFixed(1), s: String, note: '≈2.1 keeps a population stable'},
-  {k: 'life', n: 'Life expectancy', b: [60, 65, 70, 75, 80], v: n => n.toFixed(1) + ' years', s: String},
-  {k: 'urban', n: 'Share living in cities', b: [20, 35, 50, 65, 80], v: pct, s: n => n + '%'},
-  {k: 'agri', n: 'Farming share of the economy', b: [2, 5, 10, 20, 30], v: pct, s: n => n + '%'},
+  {k: 'pop', n: 'Population', b: [1e6, 5e6, 1e7, 3e7, 1e8, 3e8], v: n => fmtPop(n), s: shortN, l: compact},
+  {k: 'gdp', n: 'GDP (size of economy)', b: [1e10, 3e10, 1e11, 3e11, 1e12, 5e12], v: fmtMoney, s: short$, l: compact$},
+  {k: 'gdppc', n: 'GDP per person', b: [1000, 2500, 5000, 10000, 25000, 50000], v: fmtMoney, s: short$, l: compact$},
+  {k: 'gdppc_ppp', n: 'GDP per person, price-adjusted (PPP)', b: [2500, 5000, 10000, 20000, 40000, 70000], v: fmtMoney, s: short$, l: compact$},
+  {k: 'growth', n: 'Economic growth (last year)', b: [-2, 0, 2, 4, 6], cols: [RED2, RED1, MID, BL1, BL2, BL3], v: sgn, s: n => n + '%', l: sgn},
+  {k: 'popgrowth', n: 'Population growth per year', b: [-0.5, 0.5, 1.5, 2.5], cols: [RED1, MID, BL1, BL2, BL3], v: sgn, s: n => n + '%', l: sgn},
+  {k: 'fertility', n: 'Children per woman', b: [1.3, 1.8, 2.4, 3.5, 5], cols: [RED2, RED1, MID, BL1, BL2, BL3], v: n => n.toFixed(1), s: String, l: n => n.toFixed(1), note: '≈2.1 keeps a population stable'},
+  {k: 'life', n: 'Life expectancy', b: [60, 65, 70, 75, 80], v: n => n.toFixed(1) + ' years', s: String, l: n => n.toFixed(1)},
+  {k: 'urban', n: 'Share living in cities', b: [20, 35, 50, 65, 80], v: pct, s: n => n + '%', l: pct},
+  {k: 'agri', n: 'Farming share of the economy', b: [2, 5, 10, 20, 30], v: pct, s: n => n + '%', l: pct},
 ];
 const MET = k => METRICS.find(m => m.k === k) || METRICS[0];
 const metCols = m => m.cols || SEQ.slice(SEQ.length - m.b.length - 1);
