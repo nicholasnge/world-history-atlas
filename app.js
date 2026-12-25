@@ -800,9 +800,11 @@ const compact = n => {
 const compact$ = n => '$' + compact(n);
 const pct = n => (Math.abs(n) < 10 ? n.toFixed(1) : Math.round(n)) + '%';
 const sgn = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toFixed(1) + '%';
+const fmtDens = n => (n < 10 ? n.toFixed(1) : Math.round(n).toLocaleString('en-US')) + ' people per km²';
 const METRICS = [
   {k: 'none', n: 'Region (political map)'},
-  {k: 'pop', n: 'Population', b: [1e6, 5e6, 1e7, 3e7, 1e8, 3e8], v: n => fmtPop(n), s: shortN, l: compact},
+  // labels and ranking show the head count; the colour shows density (ck = the stat that sets the colour)
+  {k: 'pop', n: 'Population', ck: 'density', cv: n => fmtDens(n), b: [10, 30, 75, 150, 300, 600], v: n => fmtPop(n), s: String, l: compact, note: 'Colour: people per km² of land. Figures on the map: total population.'},
   {k: 'gdp', n: 'GDP (size of economy)', b: [1e10, 3e10, 1e11, 3e11, 1e12, 5e12], v: fmtMoney, s: short$, l: compact$},
   {k: 'gdppc', n: 'GDP per person', b: [1000, 2500, 5000, 10000, 25000, 50000], v: fmtMoney, s: short$, l: compact$},
   {k: 'gdppc_ppp', n: 'GDP per person, price-adjusted (PPP)', b: [2500, 5000, 10000, 20000, 40000, 70000], v: fmtMoney, s: short$, l: compact$},
@@ -822,7 +824,8 @@ function metColour(m, v) {
 }
 function ctryFill(c) {
   if (metric === 'none') return c.s || c.pf ? c.col : null;
-  return metColour(MET(metric), c.s?.[metric]);
+  const m = MET(metric);
+  return metColour(m, c.s?.[m.ck || m.k]);
 }
 
 function prepCountries(topo, stats, profiles) {
@@ -841,6 +844,8 @@ function prepCountries(topo, stats, profiles) {
     let best = null, ba = 0, tot = 0;
     for (const p of g.polys) { const gg = {type: 'Polygon', coordinates: p}, a = path.area(gg); tot += a; if (a > ba) { ba = a; best = gg; } }
     const s = stats[g.key], prof = pf.get(g.key);
+    // Taiwan and Kosovo have no land area in the source: measure the map shape instead
+    if (s?.pop) s.density = s.pop / (s.area || d3.geoArea(f) * 6371 ** 2);
     const c = {id: 'm:' + g.key, key: g.key, t: 'c', name: prof?.name || g.nm, f, d: path(f) || '', b: path.bounds(f),
       c: best ? path.centroid(best) : [0, 0], area: tot, s, pf: prof, region: s?.region || 'oceania'};
     c.col = colour({id: c.key, region: c.region});
@@ -921,7 +926,7 @@ function drawCountries() {
 }
 function ctryTip(c) {
   const m = MET(metric), v = c.s?.[m.k];
-  const line = m.k === 'none' ? (c.pf?.line ? '' : RNAME[c.region] || '') : v != null ? `${m.n}: ${m.v(v)}` : `${m.n}: no data`;
+  const line = m.k === 'none' ? (c.pf?.line ? '' : RNAME[c.region] || '') : v != null ? `${m.n}: ${m.v(v)}${m.ck && c.s[m.ck] != null ? ' · ' + m.cv(c.s[m.ck]) : ''}` : `${m.n}: no data`;
   return `<b>${esc(c.name)}</b>${esc(line || (c.s ? 'Population ' + fmtPop(c.s.pop) : ''))}`;
 }
 function drawTodayKey() {
@@ -998,7 +1003,7 @@ function countryCard(c) {
 }
 function openCountryReader(c) {
   const pf = c.pf || {}, s = c.s || {}, dp = pf.deep || {}, r = $('reader'), h = historyOf(c);
-  const rows = [['Population', 'pop', fmtPop], ['Population growth', 'popgrowth', sgn], ['GDP', 'gdp', fmtMoney], ['GDP per person', 'gdppc', fmtMoney], ['GDP per person, price-adjusted (PPP)', 'gdppc_ppp', fmtMoney],
+  const rows = [['Population', 'pop', fmtPop], ['Population density', 'density', fmtDens], ['Population growth', 'popgrowth', sgn], ['GDP', 'gdp', fmtMoney], ['GDP per person', 'gdppc', fmtMoney], ['GDP per person, price-adjusted (PPP)', 'gdppc_ppp', fmtMoney],
     ['Economic growth', 'growth', sgn], ['Farming / industry / services', 'agri', () => [s.agri, s.industry, s.services].map(v => v == null ? '–' : pct(v)).join(' / ')],
     ['Life expectancy', 'life', v => v.toFixed(1) + ' years'], ['Children per woman', 'fertility', v => v.toFixed(2)], ['Living in cities', 'urban', pct], ['Land area', 'area', v => Math.round(v).toLocaleString('en-US') + ' km²']].filter(x => s[x[1]] != null);
   const facts = [['Official name', pf.official], ['Capital', pf.capital?.name], ['Government', pf.government], ['Languages', pf.languages?.join(', ')], ['Religion', pf.religions], ['Currency', pf.currency]].filter(f => f[1]);
