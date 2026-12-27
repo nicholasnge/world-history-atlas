@@ -3,12 +3,17 @@
 - merges data/today-part-*.json (present-day country profiles) into today.json
 - rounds coordinates to 0.01 deg (~1 km) and minifies JSON
 """
-import glob, json, os, shutil
+import glob, hashlib, json, os, shutil
 ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, "docs")
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(os.path.join(OUT, "data"))
 for f in ("index.html", "app.js"):
     shutil.copy(os.path.join(ROOT, f), OUT)
 open(os.path.join(OUT, ".nojekyll"), "w").close()
+# stamp the script URL with its content hash, so browsers never pair a new page with a cached old script
+ver = hashlib.sha1(open(os.path.join(ROOT, "app.js"), "rb").read()).hexdigest()[:8]
+page = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+assert page.count('src="app.js"') == 1
+with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f: f.write(page.replace('src="app.js"', f'src="app.js?v={ver}"'))
 
 def rnd(x):
     if isinstance(x, float): return round(x, 2)
