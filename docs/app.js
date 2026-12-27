@@ -997,8 +997,39 @@ function drawTodayPanel() {
 
 // ---------- today's major cities: more appear as you zoom in ----------
 let CT = [], gTCity;
+// 6 cities for big countries, 3 for mid-sized, 2 for small; capital first, then Natural Earth's importance order
+const cityCap = s => !s ? 2 : s.pop > 1e8 || s.area > 1.8e6 ? 6 : s.pop > 1e7 ? 3 : 2;
+// hand-picked where the automatic order chooses oddly
+const CITY_PICK = {
+  '156': 'Beijing|Shanghai|Guangzhou|Shenzhen|Chengdu|Wuhan',
+  '356': 'New Delhi|Mumbai|Kolkata|Bengaluru|Chennai|Hyderabad',
+  '250': 'Paris|Lyon|Marseille',
+  '756': 'Bern|Zürich|Geneva',
+  '643': 'Moscow|St. Petersburg|Novosibirsk|Yekaterinburg|Kazan|Vladivostok',
+  '392': 'Tokyo|Ōsaka|Nagoya|Sapporo|Fukuoka|Hiroshima',
+  '818': 'Cairo|Alexandria|Luxor|Aswan|Suez',
+  '566': 'Abuja|Lagos|Kano|Ibadan|Port Harcourt',
+  '586': 'Islamabad|Karachi|Lahore|Multan|Peshawar',
+  '840': 'Washington, D.C.|New York|Los Angeles|Chicago|Houston|San Francisco',
+  '036': 'Canberra|Sydney|Melbourne|Brisbane|Perth|Adelaide',
+  '276': 'Berlin|Hamburg|Munich',
+  '826': 'London|Birmingham|Edinburgh',
+  '076': 'Brasília|São Paulo|Rio de Janeiro|Salvador|Recife|Manaus',
+};
+function topCities(all) {
+  const keep = new Set();
+  for (const [k, cs] of d3.group(all, c => c.ctry)) {
+    const pick = CITY_PICK[k]?.split('|');
+    if (pick) { cs.filter(c => pick.includes(c.name)).forEach(c => keep.add(c)); continue; }
+    cs.slice().sort((a, b) => b.cap - a.cap || a.id - b.id).slice(0, cityCap(CBY.get(k)?.s)).forEach(c => keep.add(c));
+  }
+  return all.filter(c => keep.has(c));
+}
 function prepCities(rows) {
   CT = (Array.isArray(rows) ? rows : []).map(([name, lon, lat, z, cap, ctry], i) => ({t: 'u', id: i, name, z, cap, ctry, lon, lat, xy: proj([lon, lat])})).filter(c => c.xy);
+  // Hidden for now to keep the map calm: only each country's top few cities stay (map and search).
+  // To bring back all ~1,200, comment out the next line.
+  CT = topCities(CT);
 }
 function placeTodayCities(st, X, Yp, placed, fits) {
   const out = [];
