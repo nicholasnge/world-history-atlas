@@ -184,6 +184,7 @@ function buildMap() {
   gRoute = zg.append('g');
   gPlaceZ = zg.append('g');
   gCity = ov.append('g');
+  gTCity = ov.append('g');
   gStop = ov.append('g');
   gLab = ov.append('g');
   gPin = ov.append('g');
@@ -191,13 +192,16 @@ function buildMap() {
   gPlace = ov.append('g');
 }
 
-const zoom = d3.zoom().scaleExtent([1, 1]).filter(ev => ev.type === 'wheel' ? ev.ctrlKey : !ev.button)
+// Today: plain scroll zooms. wheelHold swallows the rest of the scroll that carried you in from the past.
+let wheelHold = 0;
+const zoom = d3.zoom().scaleExtent([1, 1]).filter(ev => ev.type === 'wheel' ? ev.ctrlKey || (isToday() && performance.now() > wheelHold) : !ev.button)
   .on('zoom', ev => { T = ev.transform; zg.attr('transform', T); placeOverlay(); });
 svg.call(zoom).on('dblclick.zoom', null);
 
 let k0 = 1;
+const inset = () => innerWidth <= 900 ? 0 : isToday() ? 30 : 101;   // map height hidden behind the timeline
 function fit() {
-  const st = $('stage').getBoundingClientRect();
+  const r = $('stage').getBoundingClientRect(), st = {width: r.width, height: r.height - inset(), top: r.top};
   k0 = Math.min(st.width / W0, (st.height - 40) / H0) * .98;
   zoom.scaleExtent([k0 * .9, k0 * 16]).translateExtent([[-200, -150], [W0 + 200, H0 + 150]]);
   const top = $('top').getBoundingClientRect().bottom - st.top + 8;
@@ -219,10 +223,16 @@ function wheelTime(ev) {
   if (ev.ctrlKey) return;
   ev.preventDefault();
   const d = ev.deltaMode === 1 ? ev.deltaY * 33 : ev.deltaY;
+  if (isToday()) {   // on the map only the tail of the arriving scroll gets here; on the timeline, scrolling up leaves
+    if (ev.currentTarget.id === 'map') wheelHold = performance.now() + 250;
+    else if (d < 0) setY(TODAY0 - 1);
+    return;
+  }
   setY(f2y(y2f(Y) + d * (ev.shiftKey ? .00012 : .000013)));
+  if (isToday()) wheelHold = performance.now() + 400;
 }
 $('map').addEventListener('wheel', wheelTime, {passive: false});
-$('track').addEventListener('wheel', wheelTime, {passive: false});
+$('tl').addEventListener('wheel', wheelTime, {passive: false});
 
 const alive = o => o.start <= Y && Y < o.end;
 function shapeAt(o, y = Y) { let s = o.shapes[0]; for (const x of o.shapes) if (x.year <= y) s = x; return s; }
@@ -291,7 +301,7 @@ function drawLayers() {
     .attr('stroke-dasharray', o => o.it.animate ? `${o.prog} 1` : null);
   g.select('.routehit').attr('d', o => o.d);
 
-  curCities = on.has('cities') ? (L.cities || []).filter(it => alive(it) && (vis(it) || it === sel)).map(it => ({it, pop: popAt(it)})).filter(o => o.pop > 0) : [];
+  curCities = on.has('cities') ? (L.cities || []).filter(it => alive(it) && (isToday() ? it === sel : vis(it) || it === sel)).map(it => ({it, pop: popAt(it)})).filter(o => o.pop > 0) : [];
   curCities.sort((a, b) => b.pop - a.pop);
 }
 function popAt(it, y = Y) {
@@ -370,6 +380,7 @@ function placeOverlay() {
     if (!fits(box)) continue;
     placed.push(box); labs.push({id: m.id, name: m.name, sub, x, y: sub ? y + dy - 6.5 : y, big: false, extra: isToday() ? '' : ' ml'});
   }
+  placeTodayCities(st, X, Yp, placed, fits);
   gLab.selectAll('text').data(labs, d => d.id).join('text')
     .attr('class', d => 'lab' + (d.big ? ' big' : '') + d.extra).attr('x', d => d.x).attr('y', d => d.y + 4)
     .style('font-style', d => d.extra === ' rl' ? 'italic' : null).text(d => d.name)
@@ -387,7 +398,7 @@ const winYears = () => Math.max(2, yrsPerFrac(Y) * .014);
 function drawPins() {
   if (quiz && quiz.phase === 'ask') { curEv = []; gPin.selectAll('g.pin').remove(); return; }
   const w = winYears();
-  curEv = E.filter(e => e.year <= Y && e.year > Y - w && vis(e));
+  curEv = isToday() ? [] : E.filter(e => e.year <= Y && e.year > Y - w && vis(e));
   if (sel?.t === 'e' && !curEv.includes(sel)) curEv.push(sel);
   gPin.selectAll('g.pin').data(curEv, e => e.id).join(en => {
     const g = en.append('g').attr('class', 'pin')
@@ -404,12 +415,9 @@ const chapterAt = y => CH.find(c => c.start <= y && y < c.end) || CH[CH.length -
 let lastSig = '';
 const evRow = (e, i, k) => `<li class="${k}"><button data-${k}="${i}"><span class="y">${esc(fmt(e.year))}</span><span><span class="t">${esc(e.title)}</span>${lvl > 1 || k === 'now' ? `<br><span class="c">${PL(e.text)}</span>` : ''}</span></button></li>`;
 function drawPanel() {
-  const c = chapterAt(Y), td = isToday(), rk = td ? rankRows() : null;
-  if (td) {
-    $('chap').textContent = 'Today view · the world now';
-    $('chTitle').textContent = 'The world today';
-    $('chSpan').textContent = 'Figures: World Bank, with IMF filling gaps · 2024–25';
-  } else if (c) {
+  if (isToday()) return drawTodayPanel();
+  const c = chapterAt(Y);
+  if (c) {
     $('chap').textContent = c.title;
     $('chTitle').textContent = c.title;
     $('chSpan').textContent = fmtSpan(c.start, c.end);
@@ -421,21 +429,13 @@ function drawPanel() {
   const nxt = E.filter(e => vis(e) && e.year > Y).slice(0, lvl === 1 ? 2 : 4);
   const ppl = PP.filter(q => vis(q) && q.born <= Y && Y <= q.died).slice(0, lvl === 1 ? 5 : 16);
   const cities = curCities.slice(0, lvl === 1 ? 5 : 10);
-  const sig = [td ? 'today:' + metric : c?.title, lvl, act.map(p => p.id).join(), evs.map(e => e.id).join(), nxt.map(e => e.id).join(), ppl.map(q => q.id).join(), cities.map(o => o.it.id + Math.round(Math.log(o.pop) * 10)).join()].join('|');
+  const sig = [c?.title, lvl, act.map(p => p.id).join(), evs.map(e => e.id).join(), nxt.map(e => e.id).join(), ppl.map(q => q.id).join(), cities.map(o => o.it.id + Math.round(Math.log(o.pop) * 10)).join()].join('|');
   if (sig === lastSig) return;
   lastSig = sig;
-  $('chDeep').hidden = td || !c?.deep;
-  $('polT').textContent = td ? 'Ranking · ' + rk.m.n : 'On the map';
-  if (td) {
-    $('chText').innerHTML = PL(worldText());
-    $('nPol').textContent = `top ${rk.rows.length} of ${rk.n}`;
-    $('pollist').innerHTML = `<ol class="ev rk" style="width:100%">${rk.rows.map((o, i) => `<li><button data-rk="${i}"><span class="y">${i + 1}</span><span class="t">${esc(o.name)}</span><span class="v">${esc(rk.m.v(o.s[rk.m.k]))}</span></button></li>`).join('')}</ol>`;
-    $('pollist').onclick = ev => { const b = ev.target.closest('[data-rk]'); if (b) open(rk.rows[+b.dataset.rk]); };
-  } else {
+  $('chDeep').hidden = !c?.deep;
   $('nPol').textContent = act.length ? act.length + ' lit' : '';
   $('pollist').innerHTML = act.length ? act.map((p, i) => `<button class="chip" data-p="${i}"><i style="background:${p.col}"></i>${esc(shapeAt(p).nm)}</button>`).join('') : '<div class="empty">Nothing recorded on the map at this moment.</div>';
   $('pollist').onclick = ev => { const b = ev.target.closest('[data-p]'); if (b) open(act[+b.dataset.p]); };
-  }
   $('evlist').innerHTML = evs.length ? evs.map((e, i) => evRow(e, i, 'now')).join('') : '<li class="empty">A quiet stretch. Scroll on to see what comes next.</li>';
   $('nextlist').innerHTML = nxt.map((e, i) => evRow(e, i, 'next')).join('');
   $('evlist').onclick = ev => { const b = ev.target.closest('[data-now]'); if (b) open(evs[+b.dataset.now]); };
@@ -449,8 +449,8 @@ function drawPanel() {
 }
 
 // ---------- selection, detail card, reader ----------
-const kindOf = o => o.t === 'c' ? (o.pf?.status === 'territory' ? 'territory today' : 'country today') : o.t === 'p' ? `${o.kind} · ${RNAME[o.region] || o.region}` : o.t === 'e' ? o.category : o.t === 'q' ? o.role : LAYERS.find(l => l.k === o.layer)?.n.replace(/s$/, '') || '';
-const spanOf = o => o.t === 'c' ? RNAME[o.region] || 'Today' : o.t === 'e' ? fmt(o.year) : o.t === 'q' ? (o.living ? `born ${fmt(o.born)}` : `${fmt(o.born)} – ${fmt(o.died)}`) : o.kind === 'city' ? `founded c. ${fmt(o.start)}${o.end < 2027 ? ', abandoned ' + fmt(o.end) : ''}` : fmtSpan(o.start, o.end);
+const kindOf = o => o.t === 'u' ? (o.cap ? 'capital today' : 'city today') : o.t === 'c' ? (o.pf?.status === 'territory' ? 'territory today' : 'country today') : o.t === 'p' ? `${o.kind} · ${RNAME[o.region] || o.region}` : o.t === 'e' ? o.category : o.t === 'q' ? o.role : LAYERS.find(l => l.k === o.layer)?.n.replace(/s$/, '') || '';
+const spanOf = o => o.t === 'u' ? CBY.get(o.ctry)?.name || 'Today' : o.t === 'c' ? RNAME[o.region] || 'Today' : o.t === 'e' ? fmt(o.year) : o.t === 'q' ? (o.living ? `born ${fmt(o.born)}` : `${fmt(o.born)} – ${fmt(o.died)}`) : o.kind === 'city' ? `founded c. ${fmt(o.start)}${o.end < 2027 ? ', abandoned ' + fmt(o.end) : ''}` : fmtSpan(o.start, o.end);
 const nameOf = o => o.title || o.name;
 const blurb = o => o.summary || o.text || o.pf?.line || '';
 function related(o) {
@@ -556,7 +556,7 @@ function openChapter() {
 // ---------- hovering a place name shows it on the map ----------
 function visRect() {   // part of the map not covered by the reader
   const st = $('stage').getBoundingClientRect(), r = $('reader');
-  let x1 = st.width, y1 = st.height;
+  let x1 = st.width, y1 = st.height - inset();
   if (!r.hidden) { const b = r.getBoundingClientRect(); if (b.left > st.left + 40) x1 = Math.min(x1, b.left - st.left); else y1 = Math.min(y1, b.top - st.top); }
   return {x0: 0, y0: 60, x1, y1, st};
 }
@@ -615,14 +615,22 @@ track.addEventListener('pointerup', () => { dragging = false; });
 
 // ---------- render loop ----------
 let pending = false;
-function setY(y) { Y = clamp(y, MINY, MAXY); render(); }
+function setY(y) {
+  Y = clamp(y, MINY, MAXY);
+  if (!quiz && isToday()) Y = MAXY;   // the present is one place, not six years of scrolling
+  render();
+}
 function render() {
   if (pending) return; pending = true;
   requestAnimationFrame(() => {
     pending = false;
     $('year').textContent = fmt(roundY(Y));
     $('todaybtn').classList.toggle('on', isToday());
-    $('todaybtn').textContent = isToday() ? (histY != null ? '← Back to ' + fmt(roundY(histY)) : '← Back in time') : 'Today';
+    const back = histY != null ? '← Back to ' + fmt(roundY(histY)) : '← Back in time';
+    $('todaybtn').textContent = isToday() ? back : 'Today';
+    $('backbtn').textContent = back;
+    if ($('app').classList.toggle('today', isToday() && !quiz)) $('chap').textContent = 'Today view · the world now';
+    $('hint').textContent = isToday() ? 'Scroll to zoom · drag to pan · click a country' : 'Scroll to travel through time (Shift = faster) · Ctrl+scroll or pinch to zoom · drag to pan';
     curAct = drawPolities();
     drawCountries();
     drawLayers();
@@ -669,9 +677,9 @@ function toggleLayer(k, v = !on.has(k)) { v ? on.add(k) : on.delete(k); drawLaye
 $('laybtn').onclick = () => { const p = $('laypop'); p.hidden = !p.hidden; $('laybtn').setAttribute('aria-expanded', String(!p.hidden)); };
 $('laypop').onchange = ev => { const k = ev.target.id.replace('ly-', ''); toggleLayer(k, ev.target.checked); };
 $('play').onclick = () => togglePlay();
-$('todaybtn').onclick = goToday;
+$('todaybtn').onclick = $('backbtn').onclick = goToday;
 $('speed').onchange = e => { speed = +e.target.value; };
-const step = dir => setY(f2y(y2f(Y) + dir * .004));
+const step = dir => setY(isToday() && dir < 0 ? TODAY0 - 1 : f2y(y2f(Y) + dir * .004));
 $('back').onclick = () => step(-1);
 $('fwd').onclick = () => step(1);
 $('zin').onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
@@ -699,7 +707,7 @@ let hits = [], hi = 0;
 $('search').addEventListener('input', ev => {
   const q = ev.target.value.trim().toLowerCase();
   if (q.length < 2) { $('results').classList.remove('on'); return; }
-  const all = [...C.filter(c => c.s || c.pf), ...P, ...PP, ...E, ...Object.entries(L).filter(([k]) => k !== 'modern').flatMap(([, v]) => v)];
+  const all = [...C.filter(c => c.s || c.pf), ...P, ...PP, ...E, ...Object.entries(L).filter(([k]) => k !== 'modern').flatMap(([, v]) => v), ...CT];
   hits = all.filter(o => nameOf(o).toLowerCase().includes(q))
     .sort((a, b) => nameOf(b).toLowerCase().startsWith(q) - nameOf(a).toLowerCase().startsWith(q) || (a.tier ?? 1) - (b.tier ?? 1)).slice(0, 14);
   hi = 0; showHits();
@@ -708,7 +716,7 @@ function showHits() {
   $('results').innerHTML = hits.length ? hits.map((o, i) => `<button data-h="${i}" class="${i === hi ? 'act' : ''}">${esc(nameOf(o))}<small>${esc(spanOf(o))} · ${esc(kindOf(o))}</small></button>`).join('') : '<div class="empty" style="padding:10px 12px">No matches</div>';
   $('results').classList.add('on');
 }
-function pick(o) { $('results').classList.remove('on'); $('search').value = ''; $('search').blur(); if (!vis(o)) setLvl(Math.max(lvl, o.tier)); open(o); }
+function pick(o) { $('results').classList.remove('on'); $('search').value = ''; $('search').blur(); if (o.t === 'u') return openCity(o, true); if (!vis(o)) setLvl(Math.max(lvl, o.tier)); open(o); }
 $('results').addEventListener('click', ev => { const b = ev.target.closest('[data-h]'); if (b) pick(hits[+b.dataset.h]); });
 $('search').addEventListener('keydown', ev => {
   if (!$('results').classList.contains('on')) return;
@@ -932,7 +940,7 @@ function ctryTip(c) {
 function drawTodayKey() {
   const k = $('todaykey'), show = isToday() && !quiz;
   k.hidden = !show;
-  $('legend').style.bottom = show ? (k.offsetHeight + 26) + 'px' : '';
+  $('legend').style.bottom = show ? 'calc(' + (k.offsetHeight + 26) + 'px + var(--tlh))' : '';
   if (!show || k.dataset.m === metric) return;
   k.dataset.m = metric;
   const m = MET(metric);
@@ -940,7 +948,7 @@ function drawTodayKey() {
   k.innerHTML = `<label>Colour by <select id="metsel" aria-label="Colour countries by">${METRICS.map(x => `<option value="${x.k}" ${x.k === metric ? 'selected' : ''}>${esc(x.n)}</option>`).join('')}</select></label>
     ${sw ? `<div class="sw">${sw}</div>` : ''}${m.note ? `<div class="note">${esc(m.note)}</div>` : ''}`;
   $('metsel').onchange = ev => setMetric(ev.target.value);
-  $('legend').style.bottom = (k.offsetHeight + 26) + 'px';
+  $('legend').style.bottom = `calc(${k.offsetHeight + 26}px + var(--tlh))`;
 }
 function setMetric(k) { metric = k; lastSig = ''; render(); snap(); }
 function goToday() {
@@ -948,23 +956,94 @@ function goToday() {
   else { histY = Y; togglePlay(false); setY(MAXY); }
 }
 
-// the panel's "world today" overview, written around live figures
-function worldText() {
-  const w = WORLD; if (!w) return 'Present-day figures did not load.';
-  const top = C.filter(c => c.s?.gdp).sort((a, b) => b.s.gdp - a.s.gdp).slice(0, 5).map(c => c.name);
-  const old = C.filter(c => c.s?.fertility != null && c.s.pop > 5e6).sort((a, b) => a.s.fertility - b.s.fertility).slice(0, 3).map(c => c.name);
-  return `About ${fmtPop(w.pop)} people now share a world economy of roughly ${fmtMoney(w.gdp)} a year, about ${fmtMoney(w.gdppc)} per person, an average that hides a gap of more than a hundredfold between the richest and poorest countries. The five largest economies are ${top.slice(0, 4).join(', ')} and ${top[4]}. ` +
-    `${pct(w.urban)} of humanity lives in cities. Women have ${w.fertility.toFixed(1)} children on average, near the level that keeps a population stable, but the spread is enormous: ${old.join(', ')} are far below it and ageing fast, while much of Africa is still young and growing. Life expectancy worldwide is ${Math.round(w.life)} years. ` +
-    `Pick a measure under "Colour by", or click any country for its numbers, what it makes, and the states that held its ground through history.`;
+// ---------- today panel: world figures, regions, ranking; all follow the chosen measure ----------
+let rkDir = 'hi';
+const ranked = m => C.filter(c => c.s?.[m.k] != null && (c.pf?.status !== 'territory' || c.s.pop > 1e6)).sort((a, b) => b.s[m.k] - a.s[m.k]);
+function regionRows(m) {
+  const by = d3.group(C.filter(c => c.s), c => c.s.region), out = [];
+  for (const [r, cs] of by) {
+    let v;
+    if (m.k === 'pop' || m.k === 'gdp') v = d3.sum(cs, c => c.s[m.k]);
+    else if (m.k === 'gdppc') { const q = cs.filter(c => c.s.gdp && c.s.pop); v = d3.sum(q, c => c.s.gdp) / d3.sum(q, c => c.s.pop); }
+    else {
+      const wt = m.k === 'growth' || m.k === 'agri' ? 'gdp' : 'pop', q = cs.filter(c => c.s[m.k] != null && c.s[wt]);
+      v = d3.sum(q, c => c.s[m.k] * c.s[wt]) / d3.sum(q, c => c.s[wt]);
+    }
+    if (isFinite(v)) out.push({r, v});
+  }
+  return out.sort((a, b) => b.v - a.v);
 }
-function rankRows() {
-  const m = metric === 'none' ? MET('pop') : MET(metric);
-  const rows = C.filter(c => c.s?.[m.k] != null && (c.pf?.status !== 'territory' || c.s.pop > 1e6)).sort((a, b) => b.s[m.k] - a.s[m.k]);
-  return {m, rows: rows.slice(0, lvl === 1 ? 10 : lvl === 2 ? 25 : rows.length), n: rows.length};
+function drawTodayPanel() {
+  const sig = ['today', metric, lvl, rkDir].join('|');
+  if (sig === lastSig) return;
+  lastSig = sig;
+  const m = metric === 'none' ? MET('pop') : MET(metric), w = WORLD || {};
+  $('wstats').innerHTML = [['pop', 'People'], ['gdp', 'World economy'], ['gdppc', 'GDP per person'], ['growth', 'Economic growth'], ['life', 'Life expectancy'], ['fertility', 'Children per woman'], ['urban', 'Living in cities'], ['popgrowth', 'Population growth']]
+    .filter(([k]) => w[k] != null).map(([k, n]) => `<button data-k="${k}" class="${k === metric ? 'on' : ''}" title="Colour the map by this"><small>${n}</small><b>${esc(MET(k).v(w[k]))}</b></button>`).join('') || '<div class="empty">Present-day figures did not load.</div>';
+  $('wstats').onclick = ev => { const b = ev.target.closest('[data-k]'); if (b) setMetric(b.dataset.k === metric ? 'none' : b.dataset.k); };
+
+  const rows = regionRows(m), mx = d3.max(rows, o => Math.abs(o.v)), sum = m.k === 'pop' || m.k === 'gdp' ? d3.sum(rows, o => o.v) : 0;
+  $('regT').textContent = m.n;
+  $('reglist').innerHTML = rows.map(o => `<div class="reg"><span>${esc(RNAME[o.r] || o.r)}</span><span class="v">${esc(m.v(o.v))}${sum ? ' · ' + pct(o.v / sum * 100) : ''}</span><div class="bar"><i style="width:${Math.abs(o.v) / mx * 100}%;background:hsl(${HUE[o.r] ?? 0} 65% 58%)"></i></div></div>`).join('');
+
+  const all = ranked(m), n = lvl === 1 ? 10 : lvl === 2 ? 25 : all.length, hi = rkDir === 'hi';
+  const show = hi ? all.slice(0, n) : all.slice(-n).reverse();
+  $('rkT').textContent = m.n;
+  $('rkN').textContent = `${show.length} of ${all.length}`;
+  document.querySelectorAll('.seg [data-dir]').forEach(b => { b.classList.toggle('on', b.dataset.dir === rkDir); b.onclick = () => { rkDir = b.dataset.dir; drawTodayPanel(); }; });
+  $('rklist').innerHTML = show.map((c, i) => `<li><button data-rk="${i}"><span class="y">${hi ? i + 1 : all.length - i}</span><span class="t">${esc(c.name)}</span><span class="v">${esc(m.v(c.s[m.k]))}</span></button></li>`).join('');
+  $('rklist').onclick = ev => { const b = ev.target.closest('[data-rk]'); if (b) open(show[+b.dataset.rk]); };
+}
+
+// ---------- today's major cities: more appear as you zoom in ----------
+let CT = [], gTCity;
+function prepCities(rows) {
+  CT = (Array.isArray(rows) ? rows : []).map(([name, lon, lat, z, cap, ctry], i) => ({t: 'u', id: i, name, z, cap, ctry, lon, lat, xy: proj([lon, lat])})).filter(c => c.xy);
+}
+function placeTodayCities(st, X, Yp, placed, fits) {
+  const out = [];
+  if (isToday() && !quiz) {
+    const z = Math.max(2.1, Math.log2(W0 * T.k / 256));   // web-map zoom level, the scale the city ranks are written for
+    const near = new Set(), cell = (x, y) => Math.round(x / 9) + ',' + Math.round(y / 9);
+    for (const c of CT) {
+      if (c.z > z + (sel?.t === 'c' && sel.key === c.ctry ? 1 : 0)) continue;
+      const x = X(c.xy), y = Yp(c.xy);
+      if (x < 0 || y < 0 || x > st.width || y > st.height || near.has(cell(x, y)) || !fits([x - 3, y - 3, x + 3, y + 3])) continue;
+      near.add(cell(x, y));
+      const o = {c, x, y}, w = c.name.length * 6.1;
+      // name goes right, left, above or below the dot, wherever there is room; otherwise dot only
+      for (const [dx, dy, an] of [[6, 4, 'start'], [-6, 4, 'end'], [0, -7, 'middle'], [0, 15, 'middle']]) {
+        const x0 = x + dx - (an === 'end' ? w : an === 'middle' ? w / 2 : 0), box = [x0, y + dy - 10, x0 + w, y + dy + 3];
+        if (fits(box)) { placed.push(box); o.lab = [dx, dy, an]; break; }
+      }
+      placed.push([x - 3, y - 3, x + 3, y + 3]);
+      out.push(o);
+    }
+  }
+  const g = gTCity.selectAll('g.tcity').data(out, o => o.c.id).join(en => {
+    const g = en.append('g').attr('class', o => 'tcity' + (o.c.cap ? ' iscap' : ''));
+    g.append('circle').attr('class', 'hit').attr('r', 9);
+    g.append('circle').attr('class', 'dot').attr('r', o => o.c.cap ? 3.4 : 2.6);
+    g.append('text').text(o => o.c.name);
+    return g.on('pointermove', (ev, o) => tipOn(ev, `<b>${esc(o.c.name)}</b>${esc((o.c.cap ? 'Capital · ' : '') + (CBY.get(o.c.ctry)?.name || ''))}`)).on('pointerleave', tipOff)
+      .on('click', (ev, o) => { ev.stopPropagation(); openCity(o.c); });
+  }).attr('transform', o => `translate(${o.x},${o.y})`);
+  g.select('text').style('display', o => o.lab ? null : 'none').attr('x', o => o.lab?.[0] ?? 0).attr('y', o => o.lab?.[1] ?? 0).attr('text-anchor', o => o.lab?.[2] ?? 'start');
+}
+// a city opens its country's card; only search moves the view
+function openCity(u, fly) {
+  if (!isToday()) { histY = Y; togglePlay(false); setY(MAXY); }
+  gQuiz.selectAll('.person').remove();
+  if (fly) { gQuiz.append('circle').attr('class', 'person csel').attr('r', 10).attr('data-xy', JSON.stringify(u.xy)); flyPoint(u.xy); }
+  const c = CBY.get(u.ctry);
+  if (c) { sel = c; showDetail(c); }
+  render();
 }
 
 // ---------- country card and full profile ----------
-const statYr = (s, k) => s?.[k + '_y'] ? `<small>${s[k + '_y']}</small>` : '';
+// year of the figure, and where the country stands in the world on it
+const rankOf = (s, k) => { const a = ranked(MET(k)), i = a.findIndex(c => c.s === s); return i < 0 ? '' : ` · #${i + 1} of ${a.length}`; };
+const statYr = (s, k) => s?.[k + '_y'] ? `<small>${s[k + '_y']}${rankOf(s, k)}</small>` : '';
 function statGrid(s) {
   if (!s) return '';
   const cell = (lab, k, f) => s[k] != null ? `<div><dt>${lab}</dt><dd>${esc(f(s[k]))}${statYr(s, k)}</dd></div>` : '';
@@ -1036,8 +1115,8 @@ addEventListener('claude:export', e => e.detail.setRows('#evlist', E.map(x => ({
 async function boot(saved) {
   try {
     const soft = u => load(u).catch(err => { console.warn(err.message); return {}; });
-    const [topo, ctry, tstats, tprof, ...rest] = await Promise.all([
-      load('data/land-50m.json'), soft('data/countries-50m.json'), soft('data/today-stats.json'), soft('data/today.json'),
+    const [topo, ctry, tstats, tprof, tcity, ...rest] = await Promise.all([
+      load('data/land-50m.json'), soft('data/countries-50m.json'), soft('data/today-stats.json'), soft('data/today.json'), soft('data/today-cities.json'),
       ...ERAS.map(k => soft(`data/era-${k}.json`)),
       ...ERAS.map(k => soft(`data/deep-${k}.json`)),
       ...LAYERS.filter(l => l.k !== 'modern').map(l => soft(`data/layer-${l.k}.json`)),
@@ -1049,6 +1128,7 @@ async function boot(saved) {
       borders = topojson.mesh(ctry, ctry.objects.countries, (a, b) => a !== b);
       prepCountries(ctry, tstats, tprof);
       L.modern = C;
+      prepCities(tcity);
     }
     const n = ERAS.length;
     prep(rest.slice(0, n), rest.slice(n, 2 * n), rest.slice(2 * n));
@@ -1067,6 +1147,7 @@ async function boot(saved) {
     // deep links: #y=2026&m=gdppc&c=702 (year, colour-by measure, country)
     const hp = new URLSearchParams(location.hash.slice(1));
     if (hp.has('y')) Y = clamp(+hp.get('y') || Y, MINY, MAXY);
+    if (isToday()) Y = MAXY;
     if (hp.has('m') && METRICS.some(m => m.k === hp.get('m'))) metric = hp.get('m');
     if (saved?.on) for (const k of saved.on) if (L[k]?.length) on.add(k);
     drawLayerUI();
