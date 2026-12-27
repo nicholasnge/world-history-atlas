@@ -1010,9 +1010,9 @@ function placeTodayCities(st, X, Yp, placed, fits) {
       const x = X(c.xy), y = Yp(c.xy);
       if (x < 0 || y < 0 || x > st.width || y > st.height || near.has(cell(x, y)) || !fits([x - 3, y - 3, x + 3, y + 3])) continue;
       near.add(cell(x, y));
-      const o = {c, x, y}, w = c.name.length * 6.1;
+      const o = {c, x, y}, w = c.name.length * 5.2;
       // name goes right, left, above or below the dot, wherever there is room; otherwise dot only
-      for (const [dx, dy, an] of [[6, 4, 'start'], [-6, 4, 'end'], [0, -7, 'middle'], [0, 15, 'middle']]) {
+      for (const [dx, dy, an] of [[5, 3, 'start'], [-5, 3, 'end'], [0, -5, 'middle'], [0, 12, 'middle']]) {
         const x0 = x + dx - (an === 'end' ? w : an === 'middle' ? w / 2 : 0), box = [x0, y + dy - 10, x0 + w, y + dy + 3];
         if (fits(box)) { placed.push(box); o.lab = [dx, dy, an]; break; }
       }
@@ -1023,7 +1023,7 @@ function placeTodayCities(st, X, Yp, placed, fits) {
   const g = gTCity.selectAll('g.tcity').data(out, o => o.c.id).join(en => {
     const g = en.append('g').attr('class', o => 'tcity' + (o.c.cap ? ' iscap' : ''));
     g.append('circle').attr('class', 'hit').attr('r', 9);
-    g.append('circle').attr('class', 'dot').attr('r', o => o.c.cap ? 3.4 : 2.6);
+    g.append('circle').attr('class', 'dot').attr('r', o => o.c.cap ? 2.5 : 1.8);
     g.append('text').text(o => o.c.name);
     return g.on('pointermove', (ev, o) => tipOn(ev, `<b>${esc(o.c.name)}</b>${esc((o.c.cap ? 'Capital · ' : '') + (CBY.get(o.c.ctry)?.name || ''))}`)).on('pointerleave', tipOff)
       .on('click', (ev, o) => { ev.stopPropagation(); openCity(o.c); });
