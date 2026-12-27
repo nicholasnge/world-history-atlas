@@ -997,9 +997,10 @@ function drawTodayPanel() {
 
 // ---------- today's major cities: more appear as you zoom in ----------
 let CT = [], gTCity;
-// 6 cities for big countries, 3 for mid-sized, 2 for small; capital first, then Natural Earth's importance order
-const cityCap = s => !s ? 2 : s.pop > 1e8 || s.area > 1.8e6 ? 6 : s.pop > 1e7 ? 3 : 2;
-// hand-picked where the automatic order chooses oddly
+// 9 cities for big countries, 5 for mid-sized, 3 for small; capital first, then Natural Earth's importance order
+const cityCap = s => !s ? 3 : s.pop > 1e8 || s.area > 1.8e6 ? 9 : s.pop > 1e7 ? 5 : 3;
+// these come first where the automatic order chooses oddly; the rest of the limit fills up automatically
+const CITY_SKIP = new Set(['Delhi', 'Cayenne']);   // Delhi doubles New Delhi; Cayenne is in French Guiana
 const CITY_PICK = {
   '156': 'Beijing|Shanghai|Guangzhou|Shenzhen|Chengdu|Wuhan',
   '356': 'New Delhi|Mumbai|Kolkata|Bengaluru|Chennai|Hyderabad',
@@ -1019,9 +1020,8 @@ const CITY_PICK = {
 function topCities(all) {
   const keep = new Set();
   for (const [k, cs] of d3.group(all, c => c.ctry)) {
-    const pick = CITY_PICK[k]?.split('|');
-    if (pick) { cs.filter(c => pick.includes(c.name)).forEach(c => keep.add(c)); continue; }
-    cs.slice().sort((a, b) => b.cap - a.cap || a.id - b.id).slice(0, cityCap(CBY.get(k)?.s)).forEach(c => keep.add(c));
+    const pick = CITY_PICK[k]?.split('|') || [];
+    cs.filter(c => !CITY_SKIP.has(c.name)).sort((a, b) => b.cap - a.cap || pick.includes(b.name) - pick.includes(a.name) || a.id - b.id).slice(0, cityCap(CBY.get(k)?.s)).forEach(c => keep.add(c));
   }
   return all.filter(c => keep.has(c));
 }
@@ -1034,7 +1034,7 @@ function prepCities(rows) {
 function placeTodayCities(st, X, Yp, placed, fits) {
   const out = [];
   if (isToday() && !quiz) {
-    const z = Math.max(2.1, Math.log2(W0 * T.k / 256));   // web-map zoom level, the scale the city ranks are written for
+    const z = Math.max(2.1, Math.log2(W0 * T.k / 256) + .7);   // web-map zoom level, the scale the city ranks are written for; +.7 shows them a little earlier
     const near = new Set(), cell = (x, y) => Math.round(x / 9) + ',' + Math.round(y / 9);
     for (const c of CT) {
       if (c.z > z + (sel?.t === 'c' && sel.key === c.ctry ? 1 : 0)) continue;
